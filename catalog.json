@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "packs": [
+  {
+   "id": "main",
+   "title": "Der Weg durch den Garten",
+   "file": "levels/main.json",
+   "kind": "main"
+  },
+  {
+   "id": "winterfest-2026",
+   "title": "Winterfest",
+   "text": "Eis und Schnee im Pavillon.",
+   "file": "levels/winterfest-2026.json",
+   "kind": "event",
+   "from": "2026-12-20",
+   "to": "2027-01-06"
+  }
+ ]
+}
