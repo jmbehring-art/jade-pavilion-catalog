@@ -169,8 +169,8 @@
  },
  {
   "id": 8,
-  "name": "Raute",
-  "layout": "raute",
+  "name": "Ring",
+  "layout": "ring",
   "faces": [
    "dots-5",
    "bamboo-5",
@@ -180,15 +180,14 @@
    "dots-9",
    "dots-8",
    "chars-7",
-   "dots-1",
-   "flowers"
+   "dots-1"
   ],
   "seed": 270398876,
   "open": 2,
   "spread": 0.3,
   "difficulty": "leicht",
   "winRate": 1,
-  "tiles": 28
+  "tiles": 26
  },
  {
   "id": 9,
@@ -555,8 +554,8 @@
  },
  {
   "id": 20,
-  "name": "Ring",
-  "layout": "ring",
+  "name": "Brücke",
+  "layout": "bruecke",
   "faces": [
    "bamboo-4",
    "dots-2",
@@ -567,10 +566,7 @@
    "chars-1",
    "seasons",
    "bamboo-1",
-   "dots-4",
-   "dots-7",
-   "bamboo-3",
-   "bamboo-7"
+   "dots-4"
   ],
   "specials": {
    "hidden": 1
@@ -579,8 +575,8 @@
   "open": 2,
   "spread": 0.3,
   "difficulty": "leicht",
-  "winRate": 1,
-  "tiles": 40
+  "winRate": 0.97,
+  "tiles": 32
  },
  {
   "id": 21,
@@ -729,8 +725,8 @@
  },
  {
   "id": 24,
-  "name": "Brücke",
-  "layout": "bruecke",
+  "name": "Raute",
+  "layout": "raute",
   "faces": [
    "dots-9",
    "bamboo-9",
@@ -742,11 +738,7 @@
    "bamboo-1",
    "dragons-2",
    "chars-4",
-   "chars-5",
-   "seasons",
-   "bamboo-4",
-   "dots-1",
-   "bamboo-5"
+   "chars-5"
   ],
   "specials": {
    "hidden": 1
@@ -756,7 +748,7 @@
   "spread": 0.3,
   "difficulty": "leicht",
   "winRate": 1,
-  "tiles": 40
+  "tiles": 28
  },
  {
   "id": 25,
@@ -913,8 +905,8 @@
  },
  {
   "id": 28,
-  "name": "Brücke",
-  "layout": "bruecke",
+  "name": "Raute",
+  "layout": "raute",
   "faces": [
    "dots-8",
    "chars-4",
@@ -924,21 +916,14 @@
    "dots-5",
    "winds-2",
    "dragons-1",
-   "chars-7",
-   "chars-9",
-   "dots-9",
-   "dots-2",
-   "chars-8"
+   "chars-7"
   ],
-  "specials": {
-   "lock": 1
-  },
   "seed": 418971354,
   "open": 2,
   "spread": 0.3,
   "difficulty": "leicht",
   "winRate": 1,
-  "tiles": 40
+  "tiles": 28
  },
  {
   "id": 29,
@@ -1093,37 +1078,36 @@
   "name": "Drache",
   "layout": "drache",
   "faces": [
-   "dragons-3",
-   "chars-5",
-   "bamboo-7",
-   "winds-2",
-   "chars-4",
+   "chars-3",
    "dragons-1",
-   "bamboo-4",
-   "winds-1",
+   "dragons-3",
+   "winds-3",
+   "bamboo-2",
+   "dots-8",
+   "dots-1",
+   "dots-4",
    "flowers",
+   "winds-2",
    "dragons-2",
-   "bamboo-9",
-   "dots-3",
    "dots-7",
-   "dots-6",
-   "bamboo-5",
-   "chars-6",
-   "chars-7",
+   "chars-8",
+   "dots-5",
    "seasons",
-   "winds-4",
-   "bamboo-1",
-   "dots-5"
+   "bamboo-4",
+   "bamboo-8",
+   "bamboo-5",
+   "dots-3",
+   "chars-1"
   ],
   "specials": {
    "lock": 1
   },
-  "seed": 282402779,
+  "seed": 570620032,
   "open": 3,
   "spread": 0.6000000000000001,
   "difficulty": "mittel",
-  "winRate": 0.83,
-  "tiles": 50
+  "winRate": 0.77,
+  "tiles": 44
  },
  {
   "id": 33,
@@ -1871,9 +1855,7 @@
    "bamboo-4",
    "chars-9",
    "winds-4",
-   "chars-3",
-   "dots-7",
-   "dots-5"
+   "chars-3"
   ],
   "specials": {
    "lock": 1,
@@ -1883,8 +1865,8 @@
   "open": 2,
   "spread": 0.3,
   "difficulty": "leicht",
-  "winRate": 0.87,
-  "tiles": 48
+  "winRate": 1,
+  "tiles": 42
  },
  {
   "id": 49,
@@ -2477,10 +2459,7 @@
    "chars-5",
    "chars-3",
    "dots-5",
-   "bamboo-7",
-   "chars-7",
-   "bamboo-8",
-   "bamboo-9"
+   "bamboo-7"
   ],
   "specials": {
    "hidden": 4,
@@ -2492,8 +2471,8 @@
   "open": 2,
   "spread": 0.3,
   "difficulty": "leicht",
-  "winRate": 1,
-  "tiles": 50
+  "winRate": 0.93,
+  "tiles": 44
  },
  {
   "id": 61,
@@ -2673,10 +2652,7 @@
    "bamboo-6",
    "dragons-2",
    "winds-4",
-   "bamboo-7",
-   "dots-3",
-   "dots-2",
-   "chars-7"
+   "bamboo-7"
   ],
   "specials": {
    "hidden": 4,
@@ -2688,8 +2664,8 @@
   "open": 2,
   "spread": 0.3,
   "difficulty": "leicht",
-  "winRate": 1,
-  "tiles": 50
+  "winRate": 0.9,
+  "tiles": 44
  },
  {
   "id": 65,
@@ -3266,43 +3242,40 @@
   "name": "Zwei Türme",
   "layout": "tuerme",
   "faces": [
-   "chars-2",
    "winds-2",
-   "bamboo-4",
-   "dots-6",
-   "dots-8",
-   "winds-4",
-   "bamboo-1",
    "chars-4",
-   "seasons",
    "chars-6",
-   "dots-3",
-   "chars-8",
+   "dots-4",
    "dragons-3",
-   "bamboo-6",
-   "chars-1",
-   "bamboo-3",
-   "dots-1",
-   "bamboo-2",
-   "bamboo-5",
-   "dragons-1",
-   "dots-2",
    "chars-7",
-   "chars-5",
+   "bamboo-1",
+   "dots-5",
+   "dragons-1",
+   "flowers",
+   "bamboo-5",
+   "winds-3",
+   "winds-1",
+   "bamboo-9",
+   "bamboo-7",
+   "winds-4",
+   "dots-6",
    "chars-3",
-   "winds-3"
+   "chars-8",
+   "seasons",
+   "chars-1",
+   "chars-2"
   ],
   "specials": {
    "hidden": 4,
    "crane": 1,
-   "chain": 2
+   "chain": 1
   },
-  "seed": 342697796,
+  "seed": 621821103,
   "open": 4,
   "spread": 0.8500000000000001,
   "difficulty": "schwer",
-  "winRate": 0.23,
-  "tiles": 48
+  "winRate": 0.5,
+  "tiles": 42
  },
  {
   "id": 77,
@@ -3487,24 +3460,20 @@
    "winds-4",
    "bamboo-4",
    "dragons-3",
-   "dots-3",
-   "bamboo-2",
-   "dots-9",
-   "bamboo-6"
+   "dots-3"
   ],
   "specials": {
-   "hidden": 5,
+   "hidden": 4,
    "lock": 1,
    "crane": 1,
-   "chain": 1,
-   "coin": 1
+   "chain": 1
   },
   "seed": 742408601,
   "open": 2,
   "spread": 0.3,
   "difficulty": "leicht",
   "winRate": 0.97,
-  "tiles": 50
+  "tiles": 44
  },
  {
   "id": 81,
@@ -4103,9 +4072,7 @@
    "chars-7",
    "chars-3",
    "bamboo-4",
-   "dots-4",
-   "dots-6",
-   "chars-5"
+   "dots-4"
   ],
   "specials": {
    "seal": 1
@@ -4114,8 +4081,8 @@
   "open": 3,
   "spread": 0.55,
   "difficulty": "mittel",
-  "winRate": 0.57,
-  "tiles": 48
+  "winRate": 0.5,
+  "tiles": 42
  },
  {
   "id": 93,
@@ -6177,20 +6144,17 @@
    "dots-1",
    "bamboo-1",
    "dots-9",
-   "chars-9",
-   "bamboo-7",
-   "bamboo-3"
+   "chars-9"
   ],
   "specials": {
-   "coin": 1,
    "seal": 1
   },
   "seed": 153330290,
   "open": 3,
   "spread": 0.6000000000000001,
   "difficulty": "mittel",
-  "winRate": 0.67,
-  "tiles": 50
+  "winRate": 0.77,
+  "tiles": 44
  },
  {
   "id": 133,
@@ -6580,36 +6544,36 @@
   "name": "Zwei Türme",
   "layout": "tuerme",
   "faces": [
-   "dots-1",
-   "bamboo-9",
-   "flowers",
-   "chars-5",
-   "dragons-3",
-   "dots-7",
-   "dragons-2",
-   "bamboo-1",
-   "bamboo-8",
-   "chars-8",
-   "chars-7",
-   "dots-4",
-   "bamboo-4",
+   "dots-2",
    "dots-9",
-   "dots-8",
-   "winds-3"
+   "winds-4",
+   "dots-5",
+   "dragons-1",
+   "dots-4",
+   "chars-6",
+   "chars-1",
+   "bamboo-9",
+   "chars-8",
+   "bamboo-7",
+   "bamboo-4",
+   "dots-7",
+   "chars-5",
+   "chars-9",
+   "chars-3"
   ],
   "specials": {
    "hidden": 4,
    "lock": 1,
    "crane": 1,
-   "chain": 2,
+   "chain": 1,
    "seal": 1
   },
-  "seed": 537605065,
+  "seed": 441284709,
   "open": 2,
-  "spread": 0.4,
+  "spread": 0.35,
   "difficulty": "leicht",
-  "winRate": 0.9,
-  "tiles": 48
+  "winRate": 1,
+  "tiles": 42
  },
  {
   "id": 141,
@@ -7191,35 +7155,35 @@
   "name": "Zwei Türme",
   "layout": "tuerme",
   "faces": [
-   "winds-4",
-   "dots-8",
-   "bamboo-1",
-   "dragons-3",
-   "chars-1",
-   "chars-6",
-   "bamboo-4",
    "dots-6",
+   "winds-4",
+   "dots-5",
+   "chars-7",
+   "bamboo-5",
+   "bamboo-3",
+   "flowers",
+   "dots-1",
    "dots-7",
    "dots-9",
-   "bamboo-3",
+   "dragons-3",
+   "bamboo-1",
+   "bamboo-4",
+   "chars-6",
+   "winds-3",
+   "bamboo-6",
+   "winds-2",
    "dragons-1",
-   "chars-9",
-   "chars-4",
-   "dots-3",
-   "chars-3",
-   "bamboo-9",
-   "bamboo-8",
    "dots-4"
   ],
   "specials": {
    "seal": 1
   },
-  "seed": 374900124,
+  "seed": 219356018,
   "open": 3,
-  "spread": 0.6000000000000001,
+  "spread": 0.65,
   "difficulty": "mittel",
   "winRate": 0.7,
-  "tiles": 48
+  "tiles": 42
  },
  {
   "id": 153,
@@ -7827,23 +7791,21 @@
    "bamboo-8",
    "dragons-2",
    "dots-1",
-   "chars-6",
-   "winds-1",
-   "dots-8"
+   "chars-6"
   ],
   "specials": {
    "hidden": 4,
    "lock": 1,
    "crane": 1,
-   "chain": 2,
+   "chain": 1,
    "seal": 1
   },
   "seed": 428238988,
   "open": 2,
   "spread": 0.3,
   "difficulty": "leicht",
-  "winRate": 0.97,
-  "tiles": 48
+  "winRate": 0.83,
+  "tiles": 42
  },
  {
   "id": 165,
@@ -8429,44 +8391,41 @@
   "name": "Drache",
   "layout": "drache",
   "faces": [
-   "chars-4",
-   "dots-4",
-   "bamboo-4",
+   "bamboo-9",
    "chars-7",
-   "winds-2",
-   "chars-9",
-   "winds-4",
-   "dots-2",
-   "bamboo-5",
-   "dots-1",
-   "winds-1",
-   "dragons-3",
-   "chars-3",
-   "chars-2",
-   "winds-3",
-   "bamboo-3",
-   "bamboo-8",
-   "chars-8",
+   "seasons",
    "dots-3",
-   "bamboo-2",
+   "winds-2",
    "bamboo-7",
-   "chars-1",
+   "chars-6",
+   "chars-8",
+   "chars-4",
+   "winds-4",
+   "chars-3",
+   "chars-9",
+   "chars-2",
+   "bamboo-3",
+   "dragons-1",
+   "chars-5",
+   "dots-5",
+   "dots-2",
    "dots-6",
-   "flowers",
-   "chars-5"
+   "dragons-2",
+   "dots-7",
+   "dots-9"
   ],
   "specials": {
-   "hidden": 5,
+   "hidden": 4,
    "crane": 1,
-   "chain": 2,
+   "chain": 1,
    "seal": 1
   },
-  "seed": 118106315,
+  "seed": 855828930,
   "open": 4,
-  "spread": 0.8500000000000001,
+  "spread": 0.8,
   "difficulty": "schwer",
-  "winRate": 0.6,
-  "tiles": 50
+  "winRate": 0.57,
+  "tiles": 44
  },
  {
   "id": 177,
@@ -9065,9 +9024,7 @@
    "dots-9",
    "dragons-1",
    "dots-3",
-   "chars-5",
-   "chars-3",
-   "chars-6"
+   "chars-5"
   ],
   "specials": {
    "lock": 1,
@@ -9077,8 +9034,8 @@
   "open": 2,
   "spread": 0.3,
   "difficulty": "leicht",
-  "winRate": 0.83,
-  "tiles": 48
+  "winRate": 0.9,
+  "tiles": 42
  },
  {
   "id": 189,
@@ -9251,36 +9208,34 @@
   "name": "Zwei Türme",
   "layout": "tuerme",
   "faces": [
-   "chars-1",
-   "chars-7",
-   "dots-4",
-   "bamboo-5",
-   "bamboo-2",
-   "chars-6",
-   "bamboo-9",
-   "dots-9",
-   "chars-4",
-   "dots-7",
-   "winds-2",
-   "seasons",
-   "dots-6",
-   "chars-8",
-   "bamboo-3",
    "bamboo-4",
+   "chars-6",
+   "chars-9",
+   "bamboo-3",
+   "chars-3",
+   "dots-7",
+   "chars-8",
+   "bamboo-2",
+   "dots-4",
    "dragons-1",
-   "dots-5",
-   "dots-2",
-   "dragons-2"
+   "dragons-2",
+   "winds-3",
+   "dots-6",
+   "winds-2",
+   "winds-4",
+   "bamboo-5",
+   "chars-2",
+   "chars-4"
   ],
   "specials": {
    "seal": 1
   },
-  "seed": 228588524,
+  "seed": 407328398,
   "open": 3,
-  "spread": 0.55,
+  "spread": 0.6000000000000001,
   "difficulty": "mittel",
-  "winRate": 0.53,
-  "tiles": 48
+  "winRate": 0.63,
+  "tiles": 42
  },
  {
   "id": 193,
@@ -9870,38 +9825,36 @@
   "name": "Zwei Türme",
   "layout": "tuerme",
   "faces": [
-   "winds-1",
-   "dots-9",
-   "dots-2",
-   "bamboo-9",
-   "winds-3",
-   "dragons-3",
-   "bamboo-5",
-   "bamboo-6",
    "dots-8",
-   "dots-1",
-   "chars-8",
-   "chars-4",
-   "dots-7",
+   "winds-4",
+   "dragons-2",
    "bamboo-1",
-   "seasons",
+   "winds-2",
+   "dots-5",
+   "bamboo-5",
+   "chars-4",
+   "dots-1",
+   "chars-3",
+   "chars-8",
    "dragons-1",
-   "dots-6",
-   "bamboo-4"
+   "bamboo-2",
+   "winds-1",
+   "dots-2",
+   "bamboo-6"
   ],
   "specials": {
    "hidden": 4,
    "lock": 1,
    "crane": 1,
-   "chain": 2,
+   "chain": 1,
    "seal": 1
   },
-  "seed": 408121228,
+  "seed": 840241155,
   "open": 2,
-  "spread": 0.35,
+  "spread": 0.3,
   "difficulty": "leicht",
-  "winRate": 0.83,
-  "tiles": 48
+  "winRate": 0.97,
+  "tiles": 42
  },
  {
   "id": 205,
@@ -10085,9 +10038,7 @@
    "dots-8",
    "chars-2",
    "seasons",
-   "chars-7",
-   "dots-7",
-   "dragons-2"
+   "chars-7"
   ],
   "specials": {
    "lock": 1,
@@ -10097,8 +10048,8 @@
   "open": 2,
   "spread": 0.3,
   "difficulty": "leicht",
-  "winRate": 0.87,
-  "tiles": 48
+  "winRate": 0.9,
+  "tiles": 42
  },
  {
   "id": 209,
@@ -10478,44 +10429,42 @@
   "name": "Drache",
   "layout": "drache",
   "faces": [
-   "seasons",
-   "bamboo-1",
-   "winds-2",
-   "flowers",
-   "dots-3",
-   "bamboo-5",
-   "dragons-2",
-   "dots-5",
-   "winds-1",
-   "chars-8",
-   "bamboo-3",
-   "dots-8",
    "winds-4",
    "dots-7",
-   "dragons-1",
-   "dots-1",
-   "bamboo-4",
-   "chars-6",
-   "chars-3",
-   "bamboo-9",
    "chars-1",
    "bamboo-8",
-   "dots-9",
-   "bamboo-6",
-   "chars-4"
+   "bamboo-1",
+   "dots-2",
+   "dragons-2",
+   "chars-8",
+   "bamboo-3",
+   "bamboo-4",
+   "chars-5",
+   "winds-3",
+   "chars-3",
+   "bamboo-9",
+   "chars-4",
+   "dragons-1",
+   "winds-1",
+   "chars-9",
+   "bamboo-7",
+   "dots-3",
+   "dots-1",
+   "bamboo-2",
+   "bamboo-5"
   ],
   "specials": {
-   "hidden": 5,
+   "hidden": 4,
    "crane": 1,
-   "chain": 2,
+   "chain": 1,
    "seal": 1
   },
-  "seed": 507594309,
+  "seed": 903631808,
   "open": 4,
   "spread": 0.9,
   "difficulty": "schwer",
-  "winRate": 0.43,
-  "tiles": 50
+  "winRate": 0.5,
+  "tiles": 44
  },
  {
   "id": 217,
@@ -10688,37 +10637,36 @@
   "name": "Zwei Türme",
   "layout": "tuerme",
   "faces": [
-   "chars-5",
-   "winds-1",
-   "winds-4",
-   "bamboo-2",
-   "bamboo-1",
-   "bamboo-5",
-   "flowers",
-   "dots-9",
-   "bamboo-6",
-   "chars-4",
-   "chars-3",
+   "dots-6",
+   "bamboo-3",
    "chars-2",
-   "dots-4",
-   "seasons",
+   "bamboo-7",
    "dots-2",
+   "winds-4",
+   "bamboo-6",
+   "dots-5",
+   "dots-4",
+   "bamboo-1",
    "dots-7",
-   "chars-7"
+   "dots-3",
+   "winds-3",
+   "bamboo-2",
+   "dragons-2",
+   "bamboo-5"
   ],
   "specials": {
    "hidden": 4,
    "lock": 1,
    "crane": 1,
-   "chain": 2,
+   "chain": 1,
    "seal": 1
   },
-  "seed": 171248045,
+  "seed": 553084534,
   "open": 2,
-  "spread": 0.4,
+  "spread": 0.35,
   "difficulty": "leicht",
-  "winRate": 0.9,
-  "tiles": 48
+  "winRate": 1,
+  "tiles": 42
  },
  {
   "id": 221,
@@ -10903,25 +10851,21 @@
    "bamboo-3",
    "bamboo-7",
    "dragons-2",
-   "chars-9",
-   "dots-3",
-   "dots-4",
-   "dots-5"
+   "chars-9"
   ],
   "specials": {
-   "hidden": 5,
+   "hidden": 4,
    "lock": 1,
    "crane": 1,
-   "chain": 2,
-   "coin": 1,
+   "chain": 1,
    "seal": 1
   },
   "seed": 650842978,
   "open": 2,
   "spread": 0.3,
   "difficulty": "leicht",
-  "winRate": 0.93,
-  "tiles": 50
+  "winRate": 0.97,
+  "tiles": 44
  },
  {
   "id": 225,
@@ -11299,37 +11243,33 @@
   "name": "Zwei Türme",
   "layout": "tuerme",
   "faces": [
-   "dots-2",
-   "dots-6",
-   "chars-9",
-   "dots-5",
-   "dragons-3",
-   "flowers",
-   "chars-8",
-   "bamboo-2",
-   "bamboo-8",
-   "dragons-1",
-   "winds-1",
-   "bamboo-7",
-   "chars-6",
    "bamboo-5",
+   "dots-2",
    "bamboo-9",
-   "bamboo-6",
-   "winds-4",
+   "chars-5",
    "dots-4",
+   "winds-3",
+   "winds-4",
+   "winds-1",
+   "dragons-2",
+   "bamboo-8",
+   "chars-9",
+   "dots-8",
+   "dots-1",
+   "dots-6",
    "bamboo-1",
-   "chars-7",
-   "winds-3"
+   "chars-2",
+   "bamboo-7"
   ],
   "specials": {
    "seal": 1
   },
-  "seed": 74301811,
+  "seed": 716373729,
   "open": 3,
-  "spread": 0.6000000000000001,
+  "spread": 0.55,
   "difficulty": "mittel",
-  "winRate": 0.57,
-  "tiles": 48
+  "winRate": 0.7,
+  "tiles": 42
  },
  {
   "id": 233,
@@ -11944,17 +11884,13 @@
    "bamboo-7",
    "bamboo-4",
    "dots-6",
-   "dots-7",
-   "chars-9",
-   "dots-8",
-   "chars-8"
+   "dots-7"
   ],
   "specials": {
-   "hidden": 5,
+   "hidden": 4,
    "lock": 1,
    "crane": 1,
-   "chain": 2,
-   "coin": 1,
+   "chain": 1,
    "seal": 1
   },
   "seed": 167466701,
@@ -11962,7 +11898,7 @@
   "spread": 0.3,
   "difficulty": "leicht",
   "winRate": 0.87,
-  "tiles": 50
+  "tiles": 44
  },
  {
   "id": 245,
@@ -12546,44 +12482,39 @@
   "name": "Zwei Türme",
   "layout": "tuerme",
   "faces": [
-   "winds-4",
-   "dragons-3",
-   "chars-8",
-   "dots-3",
-   "dots-9",
-   "dragons-2",
-   "chars-2",
-   "bamboo-6",
-   "dragons-1",
-   "chars-9",
-   "dots-2",
-   "dots-4",
-   "bamboo-1",
-   "bamboo-8",
    "chars-7",
-   "winds-1",
+   "dragons-1",
+   "chars-1",
+   "chars-8",
    "dots-8",
-   "bamboo-7",
-   "flowers",
-   "winds-3",
-   "bamboo-2",
-   "seasons",
-   "winds-2",
+   "bamboo-6",
+   "bamboo-4",
+   "bamboo-3",
+   "chars-5",
    "chars-6",
-   "bamboo-4"
+   "winds-3",
+   "dots-3",
+   "bamboo-2",
+   "chars-2",
+   "flowers",
+   "chars-4",
+   "bamboo-9",
+   "dots-6",
+   "dots-5",
+   "dots-7"
   ],
   "specials": {
    "hidden": 4,
    "crane": 1,
-   "chain": 2,
+   "chain": 1,
    "seal": 1
   },
-  "seed": 995999558,
+  "seed": 314684403,
   "open": 4,
-  "spread": 0.9,
+  "spread": 0.8,
   "difficulty": "schwer",
-  "winRate": 0.17,
-  "tiles": 48
+  "winRate": 0.5,
+  "tiles": 42
  },
  {
   "id": 257,
@@ -13371,36 +13302,35 @@
   "name": "Zwei Türme",
   "layout": "tuerme",
   "faces": [
-   "chars-1",
-   "seasons",
    "dots-9",
-   "flowers",
-   "dots-7",
-   "winds-3",
-   "chars-3",
+   "winds-4",
+   "chars-6",
    "bamboo-8",
-   "chars-9",
-   "bamboo-3",
-   "bamboo-9",
-   "bamboo-4",
+   "chars-1",
+   "dragons-3",
    "bamboo-1",
+   "chars-2",
+   "chars-9",
    "dragons-2",
-   "chars-7",
-   "dots-8",
-   "bamboo-6",
-   "chars-8",
-   "bamboo-7",
-   "dots-1"
+   "winds-1",
+   "bamboo-4",
+   "dots-3",
+   "bamboo-3",
+   "dots-5",
+   "dots-7",
+   "dots-1",
+   "dots-4",
+   "dots-2"
   ],
   "specials": {
    "seal": 1
   },
-  "seed": 130831283,
+  "seed": 291443939,
   "open": 3,
-  "spread": 0.55,
+  "spread": 0.6000000000000001,
   "difficulty": "mittel",
-  "winRate": 0.73,
-  "tiles": 48
+  "winRate": 0.77,
+  "tiles": 42
  },
  {
   "id": 273,
@@ -13793,38 +13723,36 @@
   "name": "Zwei Türme",
   "layout": "tuerme",
   "faces": [
-   "dots-9",
-   "chars-7",
-   "chars-8",
+   "chars-1",
+   "bamboo-1",
+   "bamboo-4",
    "winds-4",
-   "dots-8",
-   "dots-3",
-   "chars-9",
-   "dots-2",
-   "dots-4",
-   "dots-7",
+   "chars-7",
+   "chars-5",
+   "dots-1",
+   "dragons-1",
+   "dots-9",
    "flowers",
-   "bamboo-9",
-   "winds-1",
    "dragons-2",
-   "bamboo-6",
-   "chars-2",
-   "winds-3",
-   "chars-4"
+   "bamboo-9",
+   "dots-8",
+   "bamboo-7",
+   "winds-1",
+   "dots-7"
   ],
   "specials": {
    "hidden": 4,
    "lock": 1,
    "crane": 1,
-   "chain": 2,
+   "chain": 1,
    "seal": 1
   },
-  "seed": 865188411,
+  "seed": 915439701,
   "open": 2,
-  "spread": 0.3,
+  "spread": 0.35,
   "difficulty": "leicht",
-  "winRate": 1,
-  "tiles": 48
+  "winRate": 0.83,
+  "tiles": 42
  },
  {
   "id": 281,
@@ -14405,37 +14333,33 @@
   "name": "Zwei Türme",
   "layout": "tuerme",
   "faces": [
-   "dots-1",
-   "flowers",
-   "dragons-2",
-   "dots-5",
-   "winds-3",
+   "bamboo-8",
+   "dots-8",
+   "bamboo-6",
    "bamboo-5",
-   "chars-7",
-   "chars-1",
-   "dots-9",
-   "winds-1",
    "dots-6",
-   "seasons",
-   "dots-7",
-   "dots-4",
-   "chars-3",
-   "chars-2",
-   "dots-2",
+   "chars-8",
    "bamboo-2",
-   "winds-4",
    "chars-5",
-   "bamboo-3"
+   "dots-4",
+   "winds-3",
+   "bamboo-4",
+   "bamboo-9",
+   "seasons",
+   "dots-1",
+   "chars-6",
+   "chars-1",
+   "dragons-1"
   ],
   "specials": {
    "seal": 1
   },
-  "seed": 872183329,
+  "seed": 455932286,
   "open": 3,
-  "spread": 0.65,
+  "spread": 0.55,
   "difficulty": "mittel",
-  "winRate": 0.77,
-  "tiles": 48
+  "winRate": 0.73,
+  "tiles": 42
  },
  {
   "id": 293,
@@ -14839,23 +14763,21 @@
    "bamboo-8",
    "seasons",
    "dragons-3",
-   "dots-8",
-   "bamboo-6",
-   "chars-5"
+   "dots-8"
   ],
   "specials": {
    "hidden": 4,
    "lock": 1,
    "crane": 1,
-   "chain": 2,
+   "chain": 1,
    "seal": 1
   },
   "seed": 413068520,
   "open": 2,
   "spread": 0.35,
   "difficulty": "leicht",
-  "winRate": 0.9,
-  "tiles": 48
+  "winRate": 1,
+  "tiles": 42
  },
  {
   "id": 301,
@@ -15243,22 +15165,18 @@
    "flowers",
    "winds-1",
    "dragons-1",
-   "dots-1",
-   "chars-4",
-   "bamboo-3",
-   "bamboo-5"
+   "dots-1"
   ],
   "specials": {
    "lock": 1,
-   "coin": 1,
    "seal": 1
   },
   "seed": 306640609,
   "open": 2,
   "spread": 0.3,
   "difficulty": "leicht",
-  "winRate": 0.83,
-  "tiles": 50
+  "winRate": 0.9,
+  "tiles": 44
  },
  {
   "id": 309,
@@ -15431,37 +15349,33 @@
   "name": "Zwei Türme",
   "layout": "tuerme",
   "faces": [
-   "chars-2",
-   "dragons-1",
-   "dots-7",
-   "chars-7",
-   "bamboo-8",
-   "bamboo-4",
-   "chars-8",
    "chars-9",
-   "dragons-2",
-   "bamboo-6",
-   "winds-4",
    "dots-5",
-   "winds-2",
-   "dots-3",
-   "winds-3",
-   "bamboo-1",
-   "chars-6",
    "bamboo-7",
-   "dots-1",
+   "winds-1",
+   "bamboo-1",
+   "flowers",
+   "bamboo-6",
    "dots-8",
-   "dots-6"
+   "dots-7",
+   "chars-5",
+   "dots-9",
+   "bamboo-4",
+   "bamboo-5",
+   "bamboo-3",
+   "dots-1",
+   "chars-4",
+   "chars-7"
   ],
   "specials": {
    "seal": 1
   },
-  "seed": 350740306,
+  "seed": 413318503,
   "open": 3,
   "spread": 0.55,
   "difficulty": "mittel",
-  "winRate": 0.77,
-  "tiles": 48
+  "winRate": 0.67,
+  "tiles": 42
  },
  {
   "id": 313,
@@ -16473,39 +16387,35 @@
   "name": "Drache",
   "layout": "drache",
   "faces": [
-   "bamboo-4",
-   "bamboo-6",
-   "dragons-1",
-   "chars-3",
-   "winds-3",
-   "bamboo-2",
-   "bamboo-8",
-   "dots-3",
-   "winds-1",
-   "dots-8",
-   "winds-4",
+   "bamboo-5",
    "flowers",
-   "dots-6",
+   "bamboo-7",
+   "bamboo-1",
+   "dots-2",
    "dragons-2",
    "dots-7",
-   "winds-2",
-   "chars-9",
+   "dragons-3",
    "dots-5",
-   "chars-5",
-   "chars-6",
-   "bamboo-9",
-   "chars-4"
+   "chars-3",
+   "chars-2",
+   "chars-7",
+   "chars-9",
+   "winds-1",
+   "winds-4",
+   "chars-4",
+   "dots-3",
+   "dots-6",
+   "chars-8"
   ],
   "specials": {
-   "coin": 1,
    "seal": 1
   },
-  "seed": 677101751,
+  "seed": 246445604,
   "open": 3,
-  "spread": 0.65,
+  "spread": 0.55,
   "difficulty": "mittel",
   "winRate": 0.77,
-  "tiles": 50
+  "tiles": 44
  },
  {
   "id": 333,
@@ -17318,22 +17228,18 @@
    "bamboo-5",
    "chars-5",
    "dots-1",
-   "bamboo-7",
-   "dots-7",
-   "winds-3",
-   "dots-4"
+   "bamboo-7"
   ],
   "specials": {
    "lock": 1,
-   "coin": 1,
    "seal": 1
   },
   "seed": 349331763,
   "open": 2,
   "spread": 0.3,
   "difficulty": "leicht",
-  "winRate": 1,
-  "tiles": 50
+  "winRate": 0.87,
+  "tiles": 44
  },
  {
   "id": 349,
@@ -17506,39 +17412,36 @@
   "name": "Drache",
   "layout": "drache",
   "faces": [
-   "bamboo-6",
-   "winds-3",
-   "dragons-3",
-   "dots-5",
-   "chars-1",
-   "bamboo-5",
-   "chars-4",
-   "chars-3",
-   "chars-7",
-   "bamboo-3",
-   "bamboo-2",
-   "dots-6",
-   "winds-1",
-   "dragons-2",
-   "chars-2",
-   "dots-4",
-   "dots-9",
-   "bamboo-4",
-   "winds-4",
-   "dragons-1",
    "chars-8",
-   "dots-1"
+   "bamboo-3",
+   "winds-3",
+   "chars-5",
+   "chars-7",
+   "bamboo-5",
+   "chars-6",
+   "winds-4",
+   "chars-4",
+   "bamboo-6",
+   "dots-9",
+   "flowers",
+   "winds-2",
+   "dragons-3",
+   "chars-1",
+   "bamboo-4",
+   "dragons-2",
+   "dragons-1",
+   "bamboo-8",
+   "dots-2"
   ],
   "specials": {
-   "coin": 1,
    "seal": 1
   },
-  "seed": 304732266,
+  "seed": 183594332,
   "open": 3,
-  "spread": 0.55,
+  "spread": 0.65,
   "difficulty": "mittel",
-  "winRate": 0.63,
-  "tiles": 50
+  "winRate": 0.6,
+  "tiles": 44
  },
  {
   "id": 353,
@@ -18337,36 +18240,33 @@
   "name": "Drache",
   "layout": "drache",
   "faces": [
-   "winds-1",
-   "bamboo-5",
-   "chars-5",
-   "flowers",
-   "bamboo-6",
-   "dots-6",
-   "bamboo-4",
-   "chars-9",
-   "bamboo-1",
-   "bamboo-7",
-   "chars-6",
-   "dots-4",
-   "bamboo-3",
-   "dots-2",
-   "dragons-3",
    "winds-2",
-   "dots-1",
-   "chars-8"
+   "dots-5",
+   "dots-6",
+   "chars-1",
+   "chars-6",
+   "bamboo-7",
+   "bamboo-6",
+   "chars-2",
+   "dots-9",
+   "bamboo-1",
+   "dots-7",
+   "bamboo-2",
+   "dragons-1",
+   "bamboo-8",
+   "winds-4",
+   "winds-3"
   ],
   "specials": {
    "lock": 1,
-   "coin": 1,
    "seal": 1
   },
-  "seed": 912256111,
+  "seed": 737986411,
   "open": 2,
-  "spread": 0.35,
+  "spread": 0.3,
   "difficulty": "leicht",
-  "winRate": 1,
-  "tiles": 50
+  "winRate": 0.93,
+  "tiles": 44
  },
  {
   "id": 369,
@@ -19384,22 +19284,18 @@
    "seasons",
    "bamboo-7",
    "bamboo-3",
-   "winds-3",
-   "chars-7",
-   "dots-3",
-   "chars-5"
+   "winds-3"
   ],
   "specials": {
    "lock": 1,
-   "coin": 1,
    "seal": 1
   },
   "seed": 445408920,
   "open": 2,
   "spread": 0.3,
   "difficulty": "leicht",
-  "winRate": 0.97,
-  "tiles": 50
+  "winRate": 1,
+  "tiles": 44
  },
  {
   "id": 389,
@@ -19780,44 +19676,42 @@
   "name": "Drache",
   "layout": "drache",
   "faces": [
-   "winds-4",
-   "chars-1",
-   "dragons-3",
-   "winds-1",
+   "bamboo-4",
+   "chars-9",
+   "chars-7",
+   "bamboo-2",
    "flowers",
-   "bamboo-5",
-   "dots-9",
-   "dots-3",
+   "bamboo-3",
+   "dragons-3",
+   "dots-6",
+   "dots-2",
+   "dragons-1",
    "dots-4",
    "dots-1",
-   "bamboo-6",
-   "chars-7",
    "dragons-2",
-   "chars-8",
-   "bamboo-2",
+   "dots-3",
+   "chars-4",
    "winds-3",
-   "chars-6",
-   "chars-5",
-   "dots-8",
    "bamboo-1",
-   "dots-7",
-   "dragons-1",
-   "chars-2",
-   "chars-3",
-   "chars-4"
+   "bamboo-7",
+   "dots-5",
+   "bamboo-6",
+   "winds-4",
+   "winds-1",
+   "bamboo-8"
   ],
   "specials": {
-   "hidden": 5,
+   "hidden": 4,
    "crane": 1,
-   "chain": 2,
+   "chain": 1,
    "seal": 1
   },
-  "seed": 195224853,
+  "seed": 130820362,
   "open": 4,
-  "spread": 0.8,
+  "spread": 0.8500000000000001,
   "difficulty": "schwer",
-  "winRate": 0.5,
-  "tiles": 50
+  "winRate": 0.47,
+  "tiles": 44
  },
  {
   "id": 397,
@@ -20602,36 +20496,35 @@
   "name": "Zwei Türme",
   "layout": "tuerme",
   "faces": [
-   "chars-7",
-   "dragons-3",
-   "dots-8",
    "bamboo-8",
-   "winds-1",
-   "chars-8",
-   "chars-1",
-   "bamboo-1",
-   "chars-4",
-   "dragons-1",
-   "dots-1",
    "bamboo-9",
-   "chars-6",
-   "dots-7",
+   "dots-4",
+   "bamboo-7",
+   "bamboo-5",
+   "dots-1",
+   "dots-5",
    "winds-3",
-   "dots-3",
-   "bamboo-6",
-   "dragons-2",
-   "dots-2",
-   "flowers"
+   "seasons",
+   "chars-2",
+   "flowers",
+   "chars-7",
+   "chars-3",
+   "chars-9",
+   "chars-6",
+   "chars-1",
+   "bamboo-4",
+   "winds-4",
+   "bamboo-6"
   ],
   "specials": {
    "seal": 1
   },
-  "seed": 23210502,
+  "seed": 145794926,
   "open": 3,
-  "spread": 0.6000000000000001,
+  "spread": 0.65,
   "difficulty": "mittel",
-  "winRate": 0.57,
-  "tiles": 48
+  "winRate": 0.77,
+  "tiles": 42
  },
  {
   "id": 413,
@@ -21428,33 +21321,31 @@
   "name": "Zwei Türme",
   "layout": "tuerme",
   "faces": [
-   "winds-2",
-   "chars-2",
-   "dots-6",
-   "chars-1",
-   "bamboo-2",
-   "dots-7",
-   "dots-9",
-   "chars-6",
-   "chars-4",
+   "dots-5",
+   "dragons-1",
    "flowers",
-   "dots-1",
-   "dragons-2",
    "dragons-3",
-   "bamboo-1",
+   "bamboo-9",
+   "winds-4",
+   "bamboo-6",
+   "chars-6",
    "dots-2",
-   "bamboo-3"
+   "bamboo-1",
+   "chars-5",
+   "bamboo-8",
+   "bamboo-2",
+   "winds-2"
   ],
   "specials": {
    "lock": 1,
    "seal": 1
   },
-  "seed": 992142118,
+  "seed": 721770656,
   "open": 2,
-  "spread": 0.35,
+  "spread": 0.3,
   "difficulty": "leicht",
-  "winRate": 1,
-  "tiles": 48
+  "winRate": 0.97,
+  "tiles": 42
  },
  {
   "id": 429,
@@ -21627,39 +21518,35 @@
   "name": "Drache",
   "layout": "drache",
   "faces": [
-   "bamboo-7",
-   "chars-6",
-   "bamboo-9",
-   "dots-2",
-   "chars-3",
-   "bamboo-3",
-   "bamboo-6",
+   "winds-1",
    "bamboo-1",
-   "winds-4",
-   "bamboo-5",
    "dots-1",
    "dots-4",
-   "dragons-2",
-   "seasons",
-   "dots-6",
-   "chars-2",
-   "chars-4",
+   "winds-3",
+   "bamboo-8",
+   "bamboo-9",
+   "bamboo-7",
+   "flowers",
+   "chars-9",
+   "dots-9",
+   "bamboo-4",
+   "bamboo-3",
    "dots-7",
-   "dragons-1",
-   "winds-1",
-   "dots-5",
-   "dots-9"
+   "chars-2",
+   "chars-5",
+   "dots-6",
+   "dragons-2",
+   "bamboo-2"
   ],
   "specials": {
-   "coin": 1,
    "seal": 1
   },
-  "seed": 562725919,
+  "seed": 970576152,
   "open": 3,
-  "spread": 0.65,
+  "spread": 0.6000000000000001,
   "difficulty": "mittel",
-  "winRate": 0.73,
-  "tiles": 50
+  "winRate": 0.5,
+  "tiles": 44
  },
  {
   "id": 433,
@@ -22682,20 +22569,17 @@
    "seasons",
    "bamboo-6",
    "winds-2",
-   "bamboo-4",
-   "bamboo-7",
-   "chars-5"
+   "bamboo-4"
   ],
   "specials": {
-   "coin": 1,
    "seal": 1
   },
   "seed": 509386920,
   "open": 3,
   "spread": 0.6000000000000001,
   "difficulty": "mittel",
-  "winRate": 0.83,
-  "tiles": 50
+  "winRate": 0.77,
+  "tiles": 44
  },
  {
   "id": 453,
@@ -23088,24 +22972,21 @@
    "winds-4",
    "winds-2",
    "chars-7",
-   "chars-2",
-   "bamboo-7",
-   "bamboo-5",
-   "dots-6"
+   "chars-2"
   ],
   "specials": {
-   "hidden": 5,
+   "hidden": 4,
    "lock": 1,
    "crane": 1,
-   "chain": 2,
+   "chain": 1,
    "seal": 1
   },
   "seed": 414467547,
   "open": 2,
   "spread": 0.3,
   "difficulty": "leicht",
-  "winRate": 0.93,
-  "tiles": 50
+  "winRate": 0.97,
+  "tiles": 44
  },
  {
   "id": 461,
@@ -23496,22 +23377,18 @@
    "bamboo-9",
    "chars-1",
    "chars-4",
-   "seasons",
-   "chars-2",
-   "winds-4",
-   "chars-3"
+   "seasons"
   ],
   "specials": {
    "lock": 1,
-   "coin": 1,
    "seal": 1
   },
   "seed": 353707667,
   "open": 2,
   "spread": 0.3,
   "difficulty": "leicht",
-  "winRate": 0.97,
-  "tiles": 50
+  "winRate": 1,
+  "tiles": 44
  },
  {
   "id": 469,
@@ -24327,15 +24204,13 @@
    "dragons-3",
    "flowers",
    "dots-6",
-   "bamboo-7",
-   "chars-2",
-   "bamboo-5"
+   "bamboo-7"
   ],
   "specials": {
    "hidden": 4,
    "lock": 1,
    "crane": 1,
-   "chain": 2,
+   "chain": 1,
    "seal": 1
   },
   "seed": 32191740,
@@ -24343,7 +24218,7 @@
   "spread": 0.3,
   "difficulty": "leicht",
   "winRate": 0.9,
-  "tiles": 48
+  "tiles": 42
  },
  {
   "id": 485,
@@ -24931,42 +24806,39 @@
   "name": "Zwei Türme",
   "layout": "tuerme",
   "faces": [
-   "dots-4",
+   "chars-7",
+   "dots-5",
+   "bamboo-5",
    "chars-5",
-   "dots-7",
-   "winds-1",
-   "winds-2",
-   "bamboo-1",
-   "bamboo-8",
-   "bamboo-7",
-   "chars-2",
-   "dots-3",
    "winds-3",
-   "bamboo-4",
+   "dots-3",
+   "chars-2",
+   "bamboo-8",
+   "dots-9",
+   "dots-8",
+   "dots-2",
    "bamboo-6",
+   "chars-6",
+   "dots-1",
+   "chars-3",
+   "bamboo-9",
    "chars-8",
    "dragons-1",
-   "chars-9",
-   "chars-4",
-   "chars-7",
-   "chars-1",
-   "dots-5",
-   "dots-8",
-   "dots-6",
-   "dragons-2"
+   "dots-4",
+   "dots-6"
   ],
   "specials": {
    "hidden": 4,
    "crane": 1,
-   "chain": 2,
+   "chain": 1,
    "seal": 1
   },
-  "seed": 658291260,
+  "seed": 931659287,
   "open": 4,
-  "spread": 0.8500000000000001,
+  "spread": 0.9,
   "difficulty": "schwer",
-  "winRate": 0.37,
-  "tiles": 48
+  "winRate": 0.6,
+  "tiles": 42
  },
  {
   "id": 497,
@@ -25135,35 +25007,35 @@
   "name": "Zwei Türme",
   "layout": "tuerme",
   "faces": [
-   "bamboo-5",
-   "chars-7",
-   "dots-6",
-   "chars-8",
-   "winds-2",
-   "winds-3",
-   "chars-1",
-   "bamboo-9",
-   "chars-3",
    "winds-4",
-   "dragons-3",
-   "winds-1",
-   "bamboo-8",
-   "dots-9",
+   "dots-3",
+   "dots-1",
+   "winds-3",
+   "dots-7",
+   "flowers",
+   "bamboo-5",
+   "dots-8",
+   "dragons-2",
+   "chars-9",
+   "dots-5",
+   "seasons",
    "chars-5",
-   "chars-4"
+   "bamboo-3",
+   "chars-7",
+   "winds-1"
   ],
   "specials": {
    "hidden": 4,
    "lock": 1,
    "crane": 1,
-   "chain": 2,
+   "chain": 1,
    "seal": 1
   },
-  "seed": 968254858,
+  "seed": 311291525,
   "open": 2,
   "spread": 0.3,
   "difficulty": "leicht",
-  "winRate": 0.93,
-  "tiles": 48
+  "winRate": 0.97,
+  "tiles": 42
  }
 ]
