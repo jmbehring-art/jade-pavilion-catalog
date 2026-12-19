@@ -6,41 +6,41 @@ Erzeugt mit tools/build_levels.ts im Spiel-Repo. Quote = Erfolgsquote eines simu
 
 | Nr | Form | Steine | Sorten | Spezial | Schwierigkeit | Quote |
 |---|---|---|---|---|---|---|
-| 1 | gen-1 | 24 | Kreise (5) | – | leicht | 100 % |
-| 2 | gen-2 | 24 | Kreise (3) | – | leicht | 100 % |
-| 3 | gen-3 | 20 | Kreise (3) | – | leicht | 100 % |
-| 4 | teehaus | 20 | Kreise (3) | – | leicht | 100 % |
-| 5 | gen-5 | 30 | Bambus, Kreise (9) | – | mittel | 100 % |
-| 6 | gen-6 | 40 | Bambus, Kreise (14) | – | schwer | 53 % |
-| 7 | gen-7 | 26 | Bambus, Kreise (8) | – | mittel | 100 % |
-| 8 | raute | 28 | Bambus, Kreise (5) | – | leicht | 100 % |
-| 9 | gen-9 | 46 | Bambus, Kreise (16) | – | schwer | 47 % |
-| 10 | gen-10 | 38 | Zeichen, Bambus (5) | – | leicht | 100 % |
-| 11 | gen-11 | 38 | Zeichen, Bambus, Kreise (10) | – | mittel | 93 % |
-| 12 | kreuz | 18 | Zeichen, Kreise (3) | ice 1 | mittel | 100 % |
-| 13 | gen-13 | 54 | Zeichen, Kreise, Bambus (20) | ice 2 | schwer | 50 % |
-| 14 | gen-14 | 30 | Zeichen, Kreise (5) | ice 1 | leicht | 100 % |
-| 15 | gen-15 | 40 | Kreise, Zeichen, Bambus (11) | ice 1 | mittel | 63 % |
-| 16 | steg | 18 | Winde, Zeichen, Bambus, Kreise (8) | ice 1 | schwer | 93 % |
-| 17 | gen-17 | 58 | Winde, Bambus, Kreise, Zeichen (15) | ice 1 | mittel | 60 % |
-| 18 | gen-18 | 48 | Winde, Bambus, Zeichen (7) | ice 1 | leicht | 100 % |
-| 19 | gen-19 | 64 | Winde, Kreise, Zeichen, Bambus (22) | ice 2 | schwer | 67 % |
-| 20 | ring | 40 | Winde, Zeichen, Kreise (4) | ice 1 | leicht | 100 % |
-| 21 | gen-21 | 72 | Bambus, Kreise, Winde, Zeichen (18) | ice 1 | mittel | 70 % |
-| 22 | gen-22 | 72 | Kreise, Zeichen, Bambus, Winde (18) | ice 1 | mittel | 63 % |
-| 23 | gen-23 | 82 | Drachen, Bambus, Kreise, Zeichen, Winde (31) | ice 2 | schwer | 27 % |
-| 24 | bruecke | 40 | Drachen, Kreise, Bambus, Winde (7) | ice 1 | leicht | 100 % |
-| 25 | gen-25 | 88 | Drachen, Winde, Zeichen, Bambus, Kreise (21) | ice 1, hidden 1 | mittel | 70 % |
-| 26 | gen-26 | 82 | Drachen, Kreise, Zeichen, Winde, Bambus (28) | ice 2, hidden 2 | schwer | 43 % |
-| 27 | gen-27 | 68 | Drachen, Kreise, Zeichen, Bambus, Winde (17) | hidden 1 | mittel | 70 % |
+| 1 | gen-1 | 24 | Jahreszeiten, Drachen, Kreise, Winde (5) | – | leicht | 100 % |
+| 2 | gen-2 | 24 | Jahreszeiten, Bambus, Kreise (3) | – | leicht | 100 % |
+| 3 | gen-3 | 20 | Jahreszeiten, Bambus, Kreise (3) | – | leicht | 100 % |
+| 4 | teehaus | 20 | Jahreszeiten, Kreise (3) | – | leicht | 100 % |
+| 5 | gen-5 | 30 | Jahreszeiten, Kreise, Bambus, Zeichen, Drachen (9) | – | mittel | 100 % |
+| 6 | gen-6 | 40 | Winde, Kreise, Zeichen, Bambus (15) | – | schwer | 50 % |
+| 7 | gen-7 | 26 | Kreise, Zeichen, Drachen, Bambus (8) | – | mittel | 70 % |
+| 8 | raute | 28 | Zeichen, Kreise, Bambus (5) | – | leicht | 100 % |
+| 9 | gen-9 | 46 | Bambus, Drachen, Zeichen, Kreise, Winde, Jahreszeiten (15) | – | schwer | 53 % |
+| 10 | gen-10 | 38 | Bambus, Zeichen, Winde (5) | – | leicht | 100 % |
+| 11 | gen-11 | 38 | Winde, Kreise, Drachen, Blumen (10) | – | mittel | 87 % |
+| 12 | kreuz | 18 | Kreise, Zeichen, Drachen (3) | ice 1 | mittel | 100 % |
+| 13 | gen-13 | 54 | Bambus, Kreise, Blumen, Zeichen, Winde, Drachen, Jahreszeiten (21) | ice 2 | schwer | 73 % |
+| 14 | gen-14 | 30 | Drachen, Kreise, Winde, Zeichen (5) | ice 1 | leicht | 100 % |
+| 15 | gen-15 | 40 | Kreise, Winde, Bambus, Drachen, Zeichen (10) | ice 1 | mittel | 90 % |
+| 16 | steg | 18 | Zeichen, Drachen, Winde, Bambus, Kreise (8) | ice 1 | schwer | 100 % |
+| 17 | gen-17 | 58 | Zeichen, Kreise, Bambus, Blumen, Jahreszeiten, Winde, Drachen (15) | ice 1 | mittel | 67 % |
+| 18 | gen-18 | 48 | Drachen, Winde, Bambus, Zeichen (7) | ice 1 | leicht | 100 % |
+| 19 | gen-19 | 64 | Zeichen, Kreise, Bambus, Winde, Drachen (23) | ice 2 | schwer | 63 % |
+| 20 | ring | 40 | Zeichen, Kreise, Bambus (4) | ice 1 | leicht | 100 % |
+| 21 | gen-21 | 72 | Bambus, Kreise, Winde, Zeichen, Drachen (18) | ice 1 | mittel | 83 % |
+| 22 | gen-22 | 72 | Bambus, Kreise, Winde, Zeichen, Jahreszeiten, Drachen (16) | ice 1 | mittel | 77 % |
+| 23 | gen-23 | 82 | Kreise, Bambus, Winde, Zeichen, Drachen, Jahreszeiten, Blumen (30) | ice 2 | schwer | 43 % |
+| 24 | bruecke | 40 | Kreise, Bambus, Winde, Blumen (7) | ice 1 | leicht | 100 % |
+| 25 | gen-25 | 88 | Winde, Zeichen, Bambus, Drachen, Kreise, Jahreszeiten (21) | ice 1, hidden 1 | mittel | 77 % |
+| 26 | gen-26 | 82 | Zeichen, Winde, Jahreszeiten, Kreise, Bambus, Blumen, Drachen (29) | ice 2, hidden 2 | schwer | 60 % |
+| 27 | gen-27 | 68 | Zeichen, Kreise, Bambus, Drachen, Winde (17) | hidden 1 | mittel | 67 % |
 | 28 | bruecke | 40 | Winde, Kreise, Bambus (4) | hidden 1 | leicht | 100 % |
-| 29 | gen-29 | 70 | Kreise, Drachen, Winde, Bambus, Zeichen (27) | ice 3, hidden 2 | schwer | 40 % |
-| 30 | gen-30 | 78 | Winde, Drachen, Zeichen, Bambus, Kreise (12) | ice 2, hidden 1 | leicht | 97 % |
-| 31 | gen-31 | 86 | Jahreszeiten, Kreise, Zeichen, Winde, Bambus, Blumen, Drachen (19) | hidden 1 | mittel | 60 % |
-| 32 | drache | 50 | Jahreszeiten, Winde, Bambus, Zeichen, Kreise (12) | ice 2, hidden 1 | mittel | 93 % |
-| 33 | gen-33 | 86 | Jahreszeiten, Kreise, Drachen, Winde, Zeichen, Bambus, Blumen (32) | ice 3, hidden 2 | schwer | 40 % |
-| 34 | gen-34 | 82 | Jahreszeiten, Kreise, Zeichen, Bambus, Drachen, Winde (11) | hidden 1 | leicht | 100 % |
-| 35 | gen-35 | 90 | Jahreszeiten, Kreise, Winde, Zeichen, Bambus, Drachen (19) | ice 2, hidden 1 | mittel | 63 % |
+| 29 | gen-29 | 70 | Kreise, Drachen, Winde, Bambus, Blumen, Zeichen (27) | ice 3, hidden 2 | schwer | 30 % |
+| 30 | gen-30 | 78 | Winde, Drachen, Blumen, Zeichen, Bambus, Kreise (12) | ice 2, hidden 1 | leicht | 100 % |
+| 31 | gen-31 | 86 | Kreise, Zeichen, Winde, Bambus, Blumen, Jahreszeiten, Drachen (19) | hidden 1 | mittel | 53 % |
+| 32 | drache | 50 | Zeichen, Kreise, Bambus, Drachen, Winde (13) | ice 2, hidden 1 | mittel | 83 % |
+| 33 | gen-33 | 86 | Kreise, Drachen, Winde, Zeichen, Bambus, Jahreszeiten, Blumen (32) | ice 3, hidden 2 | schwer | 43 % |
+| 34 | gen-34 | 82 | Kreise, Zeichen, Bambus, Drachen, Winde (11) | hidden 1 | leicht | 97 % |
+| 35 | gen-35 | 90 | Kreise, Drachen, Zeichen, Bambus, Winde, Jahreszeiten (21) | ice 2, hidden 1 | mittel | 67 % |
 | 36 | faecher | 40 | Winde, Kreise, Drachen, Bambus, Zeichen, Blumen (13) | ice 3, hidden 2 | schwer | 53 % |
 | 37 | gen-37 | 102 | Kreise, Winde, Jahreszeiten, Blumen, Bambus, Drachen, Zeichen (25) | hidden 1 | mittel | 63 % |
 | 38 | gen-38 | 56 | Bambus, Kreise, Zeichen, Drachen (6) | hidden 1 | leicht | 100 % |
