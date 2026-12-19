@@ -8580,5 +8580,13155 @@
     "dy": 0
    }
   ]
+ },
+ {
+  "id": "gen-201",
+  "name": "Glockenturm",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "XX..XX",
+     "XX..XX",
+     "XX..XX",
+     "..XX..",
+     "XX..XX",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "XX..XX",
+     "XX..XX",
+     "XX..XX",
+     "..XX..",
+     "XX..XX",
+     "X.XX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.XX.X",
+     "X....X",
+     "X....X",
+     "XX..XX",
+     "..XX..",
+     "......",
+     "..XX.."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.XX.X",
+     "X....X",
+     "X....X",
+     "XX..XX",
+     "..XX..",
+     "......",
+     "..XX.."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-202",
+  "name": "Seidenfächer",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".X.X.X.",
+     "X.X.X.X",
+     "XXXXXXX",
+     "..XXX..",
+     "XXXXXXX",
+     ".XXXXX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".X.X.X.",
+     "X.X.X.X",
+     "XXXXXXX",
+     "...X...",
+     "XXXXXXX",
+     ".XXXXX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "......",
+     "......",
+     ".X..X."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-203",
+  "name": "Perlenbrücke",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX..X..XX",
+     "XXXXXXXXX",
+     "XXX...XXX",
+     "XXXXXXXXX",
+     "XXX...XXX",
+     "XXXXXXXXX",
+     "XX..X..XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "........",
+     "XX....XX",
+     "X......X",
+     "X......X",
+     "XX....XX",
+     "........"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-205",
+  "name": "Seidenfächer",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XXX.X",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XX.X.XX",
+     "X.XXX.X",
+     "XX.X.XX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "X.XXX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..XX..",
+     ".X..X.",
+     "X....X",
+     "......",
+     "......",
+     "X....X",
+     ".X..X.",
+     "..XX.."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "..XX..",
+     ".X..X.",
+     "X....X",
+     "......",
+     "......",
+     "X....X",
+     ".X..X.",
+     "..XX.."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-206",
+  "name": "Teegarten",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX.X.XX",
+     "X.XXX.X",
+     "XXXXXXX",
+     ".XXXXX.",
+     "XXXXXXX",
+     "XXXXXXX",
+     ".XXXXX.",
+     "XXX.XXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "......",
+     "..XX..",
+     ".XXXX.",
+     ".XXXX.",
+     "XXXXXX",
+     ".XXXX.",
+     ".X..X."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     "..XX..",
+     "..XX..",
+     ".XXXX.",
+     "X....X",
+     ".X..X.",
+     ".X..X."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     "..X..",
+     ".....",
+     ".....",
+     "....."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-207",
+  "name": "Morgennebel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XXXX.X",
+     "X......X",
+     ".XXXXXX.",
+     ".XX..XX.",
+     "X.XXXX.X",
+     ".XX..XX.",
+     ".XXXXXX.",
+     "X......X",
+     "X.XXXX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X......X",
+     "X......X",
+     "...XX...",
+     "..X..X..",
+     "...XX...",
+     "..X..X..",
+     "...XX...",
+     "X......X",
+     "X......X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "........",
+     "........",
+     "...XX...",
+     "........",
+     "...XX...",
+     "........",
+     "...XX...",
+     "........",
+     "........"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-209",
+  "name": "Lotusblatt",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".......",
+     "..XXX..",
+     "XXXXXXX",
+     "X.XXX.X",
+     "XXXXXXX",
+     "..XXX..",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     "...X...",
+     "XXXXXXX",
+     "X.XXX.X",
+     "XXXXXXX",
+     "...X...",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-210",
+  "name": "Jadeterrasse",
+  "layers": [
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     ".XXX.",
+     "X.X.X",
+     "XXXXX",
+     "XXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".XXX.",
+     ".XXX.",
+     "X.X.X",
+     ".X.X.",
+     "X.X.X",
+     ".X.X.",
+     "XXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X.X.",
+     ".X.X.",
+     "..X..",
+     ".X.X.",
+     "X.X.X",
+     ".....",
+     "XXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-211",
+  "name": "Bergkloster",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".X.XX.X.",
+     "..XXXX..",
+     "X......X",
+     ".X.XX.X.",
+     "XX.XX.XX",
+     ".X.XX.X.",
+     "X......X",
+     "..XXXX..",
+     ".X.XX.X."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "...XX...",
+     "..X..X..",
+     "........",
+     ".X....X.",
+     ".X.XX.X.",
+     ".X....X.",
+     "........",
+     "..X..X..",
+     "...XX..."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-213",
+  "name": "Bergkloster",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXXXX.",
+     "X.X..X.X",
+     ".XXXXXX.",
+     "XXX..XXX",
+     "XXXXXXXX",
+     "..X..X..",
+     "..XXXX..",
+     "XX.XX.XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     ".......",
+     ".X...X.",
+     ".......",
+     ".......",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-214",
+  "name": "Bambushain",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXX..XXX",
+     "XXX..XXX",
+     "XXXXXXXX",
+     "XXX..XXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XX...XX",
+     "XX...XX",
+     "XX...XX",
+     "XX...XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX...XX",
+     "XX...XX",
+     "XX...XX",
+     "XX...XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X....X",
+     "X....X",
+     "X....X"
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-215",
+  "name": "Weidenufer",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXX.",
+     "X....X",
+     ".X..X.",
+     ".XXXX.",
+     ".XXXX.",
+     ".XXXX.",
+     ".XXXX.",
+     "XX..XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     ".....",
+     ".XXX.",
+     ".XXX.",
+     ".XXX.",
+     "....."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     ".....",
+     ".X.X.",
+     ".XXX.",
+     ".XXX.",
+     "....."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     ".....",
+     ".X.X.",
+     ".XXX.",
+     ".XXX.",
+     "....."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "....",
+     "....",
+     "....",
+     "....",
+     ".XX.",
+     "...."
+    ],
+    "dx": 3,
+    "dy": 3
+   }
+  ]
+ },
+ {
+  "id": "gen-217",
+  "name": "Steinlaterne",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     ".XXXX.",
+     "XXXXXX",
+     ".XXXX.",
+     "XXXXXX"
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "..X..",
+     ".XXX.",
+     ".XXX.",
+     "..X.."
+    ],
+    "dx": 3,
+    "dy": 3
+   },
+   {
+    "rows": [
+     "....",
+     ".XX.",
+     "...."
+    ],
+    "dx": 4,
+    "dy": 4
+   }
+  ]
+ },
+ {
+  "id": "gen-218",
+  "name": "Pflaumenblüte",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX....XX",
+     "XXXXXXXX",
+     ".X.XX.X.",
+     "XXXXXXXX",
+     "X.XXXX.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".X....X.",
+     "XXXXXXXX",
+     ".X....X.",
+     "XXXXXXXX",
+     "X..XX..X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "........",
+     ".XXXXXX.",
+     ".X....X.",
+     "XXXXXXXX",
+     "X..XX..X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "........",
+     ".XXXXXX.",
+     ".X....X.",
+     ".XXXXXX.",
+     "X..XX..X"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-219",
+  "name": "Wolkenpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX.XX.XX",
+     "..XXXX..",
+     "XX.XX.XX",
+     "X.XXXX.X",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X.XX.X.",
+     "..XXXX..",
+     "XX.XX.XX",
+     "X.XXXX.X",
+     "XXX..XXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X.XX.X.",
+     "..XXXX..",
+     ".X....X.",
+     "X.XXXX.X",
+     "X.X..X.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X....X.",
+     "..XXXX..",
+     ".X....X.",
+     "X.XXXX.X",
+     "X.X..X.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X....X.",
+     "........",
+     ".X....X.",
+     "..XXXX..",
+     "X.X..X.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-221",
+  "name": "Kirschblüte",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XX.XX.X",
+     "..XXXXX..",
+     "XX.XXX.XX",
+     "..XX.XX..",
+     ".X..X..X.",
+     "XXXXXXXXX",
+     "X.XXXXX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.XX.XX.X",
+     "..XXXXX..",
+     "XX.XXX.XX",
+     "..X...X..",
+     "....X....",
+     "XX.X.X.XX",
+     "X.XXXXX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "........",
+     "...XX...",
+     "........",
+     "........",
+     "........",
+     "........"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-222",
+  "name": "Bergkloster",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XXX.X",
+     "X.XXX.X",
+     ".X...X.",
+     "..XXX..",
+     "..XXX..",
+     ".X...X.",
+     "X.XXX.X",
+     "X.XXX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".......",
+     "..X.X..",
+     ".X...X.",
+     "..X.X..",
+     "..X.X..",
+     ".X...X.",
+     "..X.X..",
+     "......."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".......",
+     "..X.X..",
+     ".X...X.",
+     "..X.X..",
+     "..X.X..",
+     ".X...X.",
+     "..X.X..",
+     "......."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     ".......",
+     "..X.X..",
+     "..X.X..",
+     ".......",
+     ".......",
+     "......."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     ".......",
+     "..X.X..",
+     "..X.X..",
+     ".......",
+     ".......",
+     "......."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-223",
+  "name": "Kirschblüte",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "X....X",
+     "XXXXXX",
+     "XX..XX",
+     "XXXXXX",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "......",
+     ".X..X.",
+     "XXXXXX",
+     "X.XX.X",
+     "......",
+     ".XXXX.",
+     "......",
+     "XX..XX",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     ".....",
+     ".....",
+     ".....",
+     ".....",
+     ".....",
+     "X...X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     ".....",
+     ".....",
+     ".....",
+     ".....",
+     ".....",
+     "X...X"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-225",
+  "name": "Steinlaterne",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XXX.X",
+     "XXX.XXX",
+     "XXXXXXX",
+     "XX.X.XX",
+     "XX.X.XX",
+     "XXXXXXX",
+     "XXX.XXX",
+     "X.XXX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "......",
+     "X....X",
+     "......",
+     "......",
+     "......",
+     "X....X",
+     "......"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-226",
+  "name": "Kranichnest",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XX..XX",
+     ".XXXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "X.X.X",
+     ".X.X.",
+     "X.X.X",
+     ".....",
+     "....."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XXXXX",
+     "..X..",
+     "X.X.X",
+     ".X.X.",
+     "X.X.X",
+     ".....",
+     "....."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XXXXX",
+     "..X..",
+     "X.X.X",
+     ".X.X.",
+     "X.X.X",
+     ".....",
+     "....."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-227",
+  "name": "Ahornpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "..XX..",
+     "XXXXXX",
+     "XXXXXX",
+     ".XXXX.",
+     ".X..X.",
+     "XXXXXX",
+     "..XX.."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.XX.X",
+     "..XX..",
+     ".XXXX.",
+     "X....X",
+     "..XX..",
+     "......",
+     "XXXXXX",
+     "..XX.."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.XX.X",
+     "......",
+     ".XXXX.",
+     "X....X",
+     "..XX..",
+     "......",
+     "XX..XX",
+     "..XX.."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "......",
+     "X....X",
+     "..XX..",
+     "......",
+     "......",
+     "......"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "......",
+     "X....X",
+     "......",
+     "......",
+     "......",
+     "......"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-229",
+  "name": "Seerosenteich",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXXXX.",
+     "XXX..XXX",
+     "XXX..XXX",
+     "XXX..XXX",
+     "XXX..XXX",
+     "XXX..XXX",
+     ".XXXXXX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".X...X.",
+     "X.....X",
+     "XX...XX",
+     "XX...XX",
+     "X.....X",
+     ".X...X."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "X....X",
+     "......",
+     "......"
+    ],
+    "dx": 3,
+    "dy": 3
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "X....X",
+     "......",
+     "......"
+    ],
+    "dx": 3,
+    "dy": 3
+   }
+  ]
+ },
+ {
+  "id": "gen-230",
+  "name": "Jadeterrasse",
+  "layers": [
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXX",
+     "XXXX",
+     "XXXX",
+     "XXXX",
+     "XXXX",
+     "XXXX",
+     "XXXX",
+     "XXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X.X",
+     ".X.",
+     "XXX",
+     "XXX",
+     "XXX",
+     "...",
+     "XXX"
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "X.X",
+     "...",
+     "X.X",
+     "...",
+     "X.X",
+     "...",
+     "X.X"
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "...",
+     "...",
+     "X.X",
+     "...",
+     "X.X",
+     "...",
+     "X.X"
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-231",
+  "name": "Mondtor",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX.X.XX",
+     ".XXXXX.",
+     "XXXXXXX",
+     "X.XXX.X",
+     "X.X.X.X",
+     "XXXXXXX",
+     ".XXXXX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     ".XXXX.",
+     "..XX..",
+     "......",
+     "......",
+     ".X..X."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-233",
+  "name": "Ahornpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXXXXX.",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "..X...X..",
+     "..X...X..",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     ".XXXXXXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".XXXXXX.",
+     "X.XXXX.X",
+     "........",
+     "........",
+     "........",
+     "X.XXXX.X",
+     ".XXXXXX."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-234",
+  "name": "Lackschrein",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "...XX...",
+     ".XX..XX.",
+     ".XX..XX.",
+     "...XX..."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "........",
+     "..X..X..",
+     "..X..X..",
+     "........"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-235",
+  "name": "Seerosenteich",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX.X.X.XX",
+     "...XXX...",
+     "..XXXXX..",
+     "..XXXXX..",
+     "...XXX...",
+     "XX.X.X.XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XX.X.X.XX",
+     "....X....",
+     "..XXXXX..",
+     "..XXXXX..",
+     "....X....",
+     "XX.X.X.XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.......X",
+     ".........",
+     "...X.X...",
+     "...X.X...",
+     ".........",
+     "X.......X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".........",
+     ".........",
+     "...X.X...",
+     "...X.X...",
+     ".........",
+     "........."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-237",
+  "name": "Kirschblüte",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "..XX..",
+     "XXXXXX",
+     "..XX..",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..X..",
+     "..X..",
+     "..X..",
+     ".....",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "....",
+     "....",
+     "....",
+     "....",
+     "XXXX",
+     "X..X"
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "....",
+     "....",
+     "....",
+     "....",
+     "XXXX",
+     "X..X"
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-238",
+  "name": "Lotusblatt",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XXX.X",
+     "X..X..X",
+     ".XXXXX.",
+     "X.XXX.X",
+     "X.XXX.X",
+     "XX.X.XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.XXX.X",
+     "...X...",
+     ".X...X.",
+     "X.....X",
+     "..X.X..",
+     "......."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.XXX.X",
+     "...X...",
+     ".X...X.",
+     ".......",
+     "..X.X..",
+     "......."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.XXX.X",
+     ".......",
+     ".X...X.",
+     ".......",
+     "..X.X..",
+     "......."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.XXX.X",
+     ".......",
+     ".X...X.",
+     ".......",
+     "..X.X..",
+     "......."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-239",
+  "name": "Bergkloster",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "X.XX.XX.X",
+     "..XXXXX.."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".XXXXXXX.",
+     "XXX...XXX",
+     "XXXXXXXXX",
+     "X.XX.XX.X",
+     "..XXXXX.."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X....X.",
+     "XX....XX",
+     "..X..X..",
+     "..X..X.."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".X....X.",
+     "........",
+     "..X..X..",
+     "..X..X.."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".X....X.",
+     "........",
+     "..X..X..",
+     "..X..X.."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-241",
+  "name": "Bambushain",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "XX..XX",
+     "XXXXXX",
+     "XXXXXX",
+     "X....X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX..XX",
+     "XX..XX",
+     "X.XX.X",
+     ".X..X.",
+     "X....X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX..XX",
+     ".X..X.",
+     "X....X",
+     ".X..X.",
+     "X....X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX..XX",
+     ".X..X.",
+     "X....X",
+     ".X..X.",
+     "X....X"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-242",
+  "name": "Steinlaterne",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXX.X.XXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X......X",
+     ".X....X.",
+     "XXXXXXXX",
+     "XX....XX",
+     ".X....X."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     "X.....X",
+     "......."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     "X.....X",
+     "......."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-243",
+  "name": "Mondpavillon",
+  "layers": [
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "..X..",
+     "X.X.X",
+     "X...X",
+     "XX.XX",
+     ".XXX.",
+     "XXXXX",
+     "XXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     ".....",
+     "X.X.X",
+     "X...X",
+     "XX.XX",
+     ".XXX.",
+     ".XXX.",
+     "XXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXXXX",
+     "XX.XX",
+     ".....",
+     "X.X.X",
+     "X...X",
+     "XX.XX",
+     ".X.X.",
+     ".XXX.",
+     "XXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X..X",
+     "....",
+     "....",
+     "....",
+     "....",
+     "....",
+     "....",
+     ".XX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X..X",
+     "....",
+     "....",
+     "....",
+     "....",
+     "....",
+     "....",
+     ".XX."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-245",
+  "name": "Kiefernhügel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     ".X.XX.X.",
+     "X.XXXX.X",
+     "XXXXXXXX",
+     ".XX..XX.",
+     "XX....XX",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "........",
+     "X.XXXX.X",
+     "X.XXXX.X",
+     ".X....X.",
+     ".X....X.",
+     ".XXXXXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XX.XX.XX",
+     "........",
+     "X.X..X.X",
+     "..XXXX..",
+     ".X....X.",
+     ".X....X.",
+     ".XX..XX."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-246",
+  "name": "Mondpavillon",
+  "layers": [
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XX.XX",
+     "XXXXX",
+     "XXXXX",
+     ".XXX.",
+     ".XXX.",
+     ".XXX.",
+     "XXXXX",
+     "XXXXX",
+     "XX.XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X..X",
+     "....",
+     "....",
+     ".XX.",
+     ".XX.",
+     "....",
+     "....",
+     "X..X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "...",
+     "...",
+     "...",
+     ".X.",
+     "...",
+     "...",
+     "..."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-247",
+  "name": "Perlenbrücke",
+  "layers": [
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXXX",
+     "X..X",
+     "XXXX",
+     "XXXX",
+     ".XX.",
+     "XXXX",
+     "XXXX",
+     "XXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "....",
+     "X..X",
+     ".XX.",
+     "XXXX",
+     "....",
+     "XXXX",
+     "....",
+     "XXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-249",
+  "name": "Bergkloster",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-250",
+  "name": "Glockenturm",
+  "layers": [
+   {
+    "rows": [
+     ".XXXXXX.",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     ".XXXXXX.",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XX.XX.XX"
+    ]
+   },
+   {
+    "rows": [
+     ".X.XX.X.",
+     ".XXXXXX.",
+     ".X.XX.X.",
+     ".X.XX.X.",
+     "..XXXX..",
+     ".XXXXXX.",
+     "..XXXX..",
+     "XX....XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".......",
+     "...X...",
+     ".......",
+     ".......",
+     "..X.X..",
+     "..XXX..",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     "...X...",
+     ".......",
+     ".......",
+     "..X.X..",
+     "..X.X..",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     "...X...",
+     ".......",
+     ".......",
+     "..X.X..",
+     ".......",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-251",
+  "name": "Bergkloster",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".X..X.",
+     "..XX..",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "..XX..",
+     "X.XX.X",
+     "XX..XX",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X..X.",
+     "..XX..",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "..XX..",
+     "X....X",
+     "XX..XX",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".....",
+     "..X..",
+     "XXXXX",
+     ".XXX.",
+     "..X..",
+     ".....",
+     ".....",
+     "X...X"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-253",
+  "name": "Perlenbrücke",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXX..XXX",
+     "XXXXXXXX",
+     ".XXXXXX.",
+     ".X.XX.X.",
+     "XXX..XXX",
+     "X.XXXX.X",
+     "XXXXXXXX",
+     "X.XXXX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XX...XX",
+     "..XXX..",
+     "...X...",
+     ".......",
+     ".......",
+     "..XXX..",
+     "..XXX.."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X.....X",
+     "..X.X..",
+     "...X...",
+     ".......",
+     ".......",
+     "...X...",
+     "...X..."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X.....X",
+     "..X.X..",
+     "...X...",
+     ".......",
+     ".......",
+     "...X...",
+     "...X..."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-254",
+  "name": "Kranichflügel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "X.XXXX.X",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "X.XXXX.X",
+     "XXXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-255",
+  "name": "Lackschrein",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX.XXX.XX",
+     "XXXX.XXXX",
+     ".XXXXXXX.",
+     ".XXXXXXX.",
+     "XXXX.XXXX",
+     "XX.XXX.XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "........",
+     ".X....X.",
+     "...XX...",
+     ".X....X.",
+     "........"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-257",
+  "name": "Pflaumenblüte",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXXX.",
+     "XXX.XXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     ".XXXXX.",
+     ".XXXXX.",
+     "XXXXXXX",
+     "XXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X..X.",
+     "XX..XX",
+     ".XXXX.",
+     ".XXXX.",
+     ".X..X.",
+     ".X..X.",
+     "..XX..",
+     ".XXXX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     ".XXX.",
+     ".....",
+     ".....",
+     ".....",
+     "..X.."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     ".X.X.",
+     ".....",
+     ".....",
+     ".....",
+     "..X.."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-258",
+  "name": "Wolkenpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX...XX",
+     "..XXX..",
+     ".XXXXX.",
+     "XXX.XXX",
+     "XX...XX",
+     "..X.X..",
+     "XXX.XXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".X...X.",
+     "..XXX..",
+     ".XXXXX.",
+     "X.X.X.X",
+     "XX...XX",
+     "..X.X..",
+     "XXX.XXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     "..XX..",
+     "......",
+     "......",
+     "......",
+     "......"
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-259",
+  "name": "Drachentor",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXXXXX.",
+     "X.XX.XX.X",
+     ".X.XXX.X.",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     ".X.XXX.X.",
+     "X.XX.XX.X",
+     ".XXXXXXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-261",
+  "name": "Kranichnest",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXXX.",
+     "X..X..X",
+     ".XX.XX.",
+     "XXX.XXX",
+     "XXX.XXX",
+     ".XX.XX.",
+     "X..X..X",
+     ".XXXXX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".XX.XX.",
+     "X..X..X",
+     "..X.X..",
+     "XXX.XXX",
+     "XXX.XXX",
+     "..X.X..",
+     "X..X..X",
+     ".XX.XX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "......",
+     "XX..XX",
+     "......",
+     "......",
+     "......"
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "......",
+     "XX..XX",
+     "......",
+     "......",
+     "......"
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "......",
+     ".X..X.",
+     "......",
+     "......",
+     "......"
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-262",
+  "name": "Teegarten",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX.X.XX",
+     "XXX.XXX",
+     ".X.X.X.",
+     ".X.X.X.",
+     ".X.X.X.",
+     ".X.X.X.",
+     "XXX.XXX",
+     "XX.X.XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     "X.....X",
+     ".......",
+     ".X...X.",
+     ".X...X.",
+     ".......",
+     "X.....X",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     "X.....X",
+     ".......",
+     ".X...X.",
+     ".X...X.",
+     ".......",
+     "X.....X",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-263",
+  "name": "Lackschrein",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X......X",
+     "..X..X..",
+     "XXX..XXX",
+     "XX....XX",
+     ".XXXXXX.",
+     "X..XX..X",
+     "XX.XX.XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X......X",
+     "..X..X..",
+     "XXX..XXX",
+     "XX....XX",
+     ".XX..XX.",
+     "...XX...",
+     ".X.XX.X."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "........",
+     "..X..X..",
+     "XXX..XXX",
+     "XX....XX",
+     ".XX..XX.",
+     "........",
+     ".X.XX.X."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "........",
+     "..X..X..",
+     "XX....XX",
+     ".X....X.",
+     ".XX..XX.",
+     "........",
+     "........"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-265",
+  "name": "Teegarten",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XX..XX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..XX..",
+     "..XX..",
+     ".X..X.",
+     "XXXXXX",
+     "XX..XX",
+     "X.XX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..XX..",
+     "..XX..",
+     ".X..X.",
+     "X....X",
+     "X....X",
+     "..XX.."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..XX..",
+     "..XX..",
+     ".X..X.",
+     "X....X",
+     "X....X",
+     "..XX.."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..XX..",
+     "......",
+     "......",
+     "X....X",
+     "......",
+     "..XX.."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-266",
+  "name": "Kranichnest",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "..XXXX..",
+     ".XXXXXX.",
+     "..XXXX..",
+     "XXXXXXXX",
+     "..XXXX..",
+     ".XXXXXX.",
+     "..XXXX.."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..XXX..",
+     "..XXX..",
+     "..XXX..",
+     "..XXX..",
+     "..XXX..",
+     "..XXX.."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "..XX..",
+     "..XX..",
+     "..XX..",
+     "..XX..",
+     "..XX.."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "..XX..",
+     "..XX..",
+     "..XX..",
+     "..XX..",
+     "..XX.."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "......",
+     "..XX..",
+     "..XX..",
+     "..XX..",
+     "......"
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-267",
+  "name": "Weidenufer",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XXX.X",
+     "XXX.XXX",
+     "XXXXXXX",
+     "XXX.XXX",
+     "XXXXXXX",
+     ".XXXXX.",
+     "XXX.XXX",
+     "XXX.XXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "......",
+     "XX..XX",
+     "XX..XX",
+     "X....X",
+     ".X..X.",
+     "......",
+     ".X..X."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     "XX..XX",
+     "XX..XX",
+     "X....X",
+     ".X..X.",
+     "......",
+     ".X..X."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     "X....X",
+     "......",
+     "X....X",
+     "......",
+     "......",
+     ".X..X."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-269",
+  "name": "Kirschblüte",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXX..XXX",
+     "XXX..XXX",
+     "XXXXXXXX",
+     "XX.XX.XX",
+     "X..XX..X",
+     ".X.XX.X.",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XX...XX",
+     "XX...XX",
+     "...X...",
+     "...X...",
+     "...X...",
+     "...X..."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX...XX",
+     ".X...X.",
+     "...X...",
+     "...X...",
+     ".......",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".X...X.",
+     ".X...X.",
+     "...X...",
+     "...X...",
+     ".......",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".X...X.",
+     ".X...X.",
+     "...X...",
+     "...X...",
+     ".......",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-270",
+  "name": "Mondtor",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.X.X.X",
+     "XXXXXXX",
+     "XX.X.XX",
+     ".XX.XX.",
+     ".XX.XX.",
+     "XX.X.XX",
+     "XXXXXXX",
+     "X.X.X.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "......",
+     ".X..X.",
+     "......",
+     "......",
+     "......"
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "......",
+     ".X..X.",
+     "......",
+     "......",
+     "......"
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-271",
+  "name": "Teegarten",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "X.XX.X",
+     ".XXXX.",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     ".XXXX.",
+     "X.XX.X",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "X....X",
+     ".XXXX.",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     ".XXXX.",
+     "X....X",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     ".....",
+     "X.X.X",
+     "X.X.X",
+     ".....",
+     ".....",
+     "....."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     ".....",
+     "..X..",
+     "..X..",
+     ".....",
+     ".....",
+     "....."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-273",
+  "name": "Perlenbrücke",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXX.XXX",
+     "XXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".XXXX.",
+     "XXXXXX",
+     "XX..XX",
+     "......",
+     "XX..XX"
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     ".XXXX.",
+     "XXXXXX",
+     "XX..XX",
+     "......",
+     "X....X"
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     ".XXXX.",
+     "XXXXXX",
+     "XX..XX",
+     "......",
+     "X....X"
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     ".XXX.",
+     ".....",
+     ".....",
+     "....."
+    ],
+    "dx": 3,
+    "dy": 3
+   }
+  ]
+ },
+ {
+  "id": "gen-274",
+  "name": "Lotusblatt",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XX.XXX.XX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.XXXXX.X",
+     "..XXXXX..",
+     ".X..X..X.",
+     "...XXX...",
+     ".X.X.X.X."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-275",
+  "name": "Teegarten",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XX.XX.XX",
+     "XXX..XXX",
+     "XX....XX",
+     "X.XXXX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXX.XXX",
+     "X.XXX.X",
+     "...X...",
+     "X.....X",
+     "X.....X",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XXX.XXX",
+     "X..X..X",
+     "...X...",
+     "X.....X",
+     ".......",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XXX.XXX",
+     "X..X..X",
+     "...X...",
+     "X.....X",
+     ".......",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-277",
+  "name": "Bambushain",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "X.XXX.X",
+     "XX...XX",
+     ".XXXXX.",
+     ".XXXXX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "X.XXX.X",
+     "XX...XX",
+     ".X.X.X.",
+     ".XXXXX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "X.X.X.X",
+     ".X...X.",
+     "...X...",
+     ".X.X.X."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "X.....X",
+     ".X...X.",
+     "...X...",
+     ".X...X."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XXX.XXX",
+     "X.....X",
+     ".X...X.",
+     "...X...",
+     ".X...X."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-278",
+  "name": "Seerosenteich",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     ".XXXXX.",
+     "XXXXXXX",
+     "XXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-279",
+  "name": "Ahornpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".X..X..X.",
+     "..X...X..",
+     "X.XX.XX.X",
+     "..X...X..",
+     "..X.X.X..",
+     "..X...X..",
+     "X.XX.XX.X",
+     "..X...X..",
+     ".X..X..X."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X.....X.",
+     ".........",
+     "X.X...X.X",
+     ".........",
+     "..X.X.X..",
+     ".........",
+     "X.X...X.X",
+     ".........",
+     ".X.....X."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X.....X.",
+     ".........",
+     "X.X...X.X",
+     ".........",
+     "..X.X.X..",
+     ".........",
+     "X.X...X.X",
+     ".........",
+     ".X.....X."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".........",
+     ".........",
+     ".........",
+     ".........",
+     "..X.X.X..",
+     ".........",
+     ".........",
+     ".........",
+     "........."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".........",
+     ".........",
+     ".........",
+     ".........",
+     "..X.X.X..",
+     ".........",
+     ".........",
+     ".........",
+     "........."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-281",
+  "name": "Kranichflügel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXXXXX.",
+     "X..XXX..X",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     ".XXXXXXX.",
+     "XXXX.XXXX",
+     "XXXXXXXXX",
+     "...X.X...",
+     "XXXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-282",
+  "name": "Kiefernhügel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XX..XX.",
+     "XXX..XXX",
+     "XXXXXXXX",
+     "X.X..X.X",
+     "X.X..X.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "........",
+     "XXX..XXX",
+     "XXXXXXXX",
+     "X.X..X.X",
+     "X.X..X.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "........",
+     "X......X",
+     "XX.XX.XX",
+     "X......X",
+     "X.X..X.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "........",
+     "X......X",
+     "XX.XX.XX",
+     "X......X",
+     "X.X..X.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-283",
+  "name": "Morgennebel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "...XX...",
+     "X.X..X.X",
+     "XXXXXXXX",
+     ".XXXXXX.",
+     "XXXXXXXX",
+     "XXX..XXX",
+     "........"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "........",
+     "X.X..X.X",
+     ".XXXXXX.",
+     "..XXXX..",
+     "XXXXXXXX",
+     "XX....XX",
+     "........"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "........",
+     "X.X..X.X",
+     ".X.XX.X.",
+     "..XXXX..",
+     "..XXXX..",
+     "XX....XX",
+     "........"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "........",
+     "........",
+     ".X.XX.X.",
+     "..X..X..",
+     "..X..X..",
+     ".X....X.",
+     "........"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-285",
+  "name": "Weidenufer",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXX..XXX",
+     "X..XX..X",
+     "XXXXXXXX",
+     "X..XX..X",
+     "XXX..XXX",
+     "XXXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "..X..X..",
+     "..X..X..",
+     "X......X",
+     ".X.XX.X.",
+     "X......X",
+     "..X..X..",
+     "..X..X.."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "........",
+     "........",
+     "X......X",
+     ".X....X.",
+     "X......X",
+     "........",
+     "........"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "........",
+     "........",
+     "X......X",
+     ".X....X.",
+     "X......X",
+     "........",
+     "........"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-286",
+  "name": "Jadeterrasse",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "X.XXXX.X",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "X.XXXX.X",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X...X.",
+     "..XXX..",
+     ".......",
+     ".X...X.",
+     ".......",
+     "..XXX..",
+     ".X...X."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-287",
+  "name": "Ahornpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XXXX.X",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     ".XXXXXX.",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.X..X.X",
+     "XXX..XXX",
+     "XXXXXXXX",
+     ".XXXXXX.",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.X..X.X",
+     "XX....XX",
+     ".XX..XX.",
+     ".XXXXXX.",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.X..X.X",
+     ".X....X.",
+     ".X....X.",
+     "..X..X..",
+     "XXX..XXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-289",
+  "name": "Seerosenteich",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXX..XXX",
+     "..XXXX..",
+     "XX....XX",
+     ".XXXXXX.",
+     "X..XX..X",
+     "XXX..XXX",
+     "XX....XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".XX..XX.",
+     "..XXXX..",
+     "XX....XX",
+     ".XXXXXX.",
+     "X..XX..X",
+     "XXX..XXX",
+     "XX....XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     ".......",
+     "...X...",
+     ".......",
+     "......."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     ".......",
+     "...X...",
+     ".......",
+     "......."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-290",
+  "name": "Kranichflügel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX.X.XX",
+     ".XX.XX.",
+     ".X...X.",
+     "XXXXXXX",
+     "XXXXXXX",
+     ".X...X.",
+     ".XX.XX.",
+     "XX.X.XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-291",
+  "name": "Bergkloster",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XXXX.X",
+     ".XXXXXX.",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     ".XXXXXX.",
+     "X.XXXX.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "..XXX..",
+     ".XX.XX.",
+     "XX.X.XX",
+     "XX.X.XX",
+     ".XX.XX.",
+     "..XXX.."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "X....X",
+     "......",
+     "......"
+    ],
+    "dx": 3,
+    "dy": 3
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "X....X",
+     "......",
+     "......"
+    ],
+    "dx": 3,
+    "dy": 3
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "X....X",
+     "......",
+     "......"
+    ],
+    "dx": 3,
+    "dy": 3
+   }
+  ]
+ },
+ {
+  "id": "gen-293",
+  "name": "Ahornpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XX.XX",
+     "XX.XX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XX.XX",
+     "XX.XX",
+     "XXXXX",
+     "XX.XX",
+     "XX.XX",
+     "X.X.X",
+     "X.X.X",
+     "X...X",
+     "XXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X..X",
+     "X..X",
+     "X..X",
+     "X..X",
+     "....",
+     "....",
+     "....",
+     "...."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-294",
+  "name": "Wolkenpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXX",
+     ".XXX.",
+     "X.X.X",
+     "XXXXX",
+     "XXXXX",
+     "X.X.X",
+     ".XXX.",
+     "XXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X.X.X",
+     ".XXX.",
+     "..X..",
+     "XXXXX",
+     "XXXXX",
+     "..X..",
+     ".XXX.",
+     "X.X.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "..X..",
+     ".....",
+     ".....",
+     "X...X",
+     "X...X",
+     ".....",
+     ".....",
+     "..X.."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-295",
+  "name": "Seerosenteich",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "X.X..X.X",
+     "X.XXXX.X",
+     ".XXXXXX.",
+     "X.XXXX.X",
+     "X.X..X.X",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "..X..X..",
+     "X..XX..X",
+     ".XX..XX.",
+     "X..XX..X",
+     "..X..X..",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..XXXX..",
+     "........",
+     "........",
+     ".XX..XX.",
+     "........",
+     "........",
+     "..XXXX.."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-297",
+  "name": "Jadeterrasse",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XXXX.X",
+     "XXXXXXXX",
+     "X.XXXX.X",
+     "XXXXXXXX",
+     "X.XXXX.X",
+     "XXXXXXXX",
+     "X.XXXX.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "..XXX..",
+     "..XXX..",
+     "...X...",
+     "...X...",
+     "..XXX..",
+     "..XXX.."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     ".......",
+     "...X...",
+     ".......",
+     ".......",
+     "...X...",
+     "......."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-298",
+  "name": "Kranichflügel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XX.XX",
+     "XX.XX",
+     "X.X.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..X..",
+     ".....",
+     ".XXX.",
+     "XX.XX",
+     ".XXX.",
+     ".X.X.",
+     ".....",
+     "....."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..X..",
+     ".....",
+     ".XXX.",
+     "XX.XX",
+     ".XXX.",
+     ".X.X.",
+     ".....",
+     "....."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     ".XXX.",
+     "XX.XX",
+     "..X..",
+     ".X.X.",
+     ".....",
+     "....."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-299",
+  "name": "Bambushain",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXX.XXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXX.XXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X.....X",
+     "X.....X",
+     "XX...XX",
+     "..XXX..",
+     "..XXX..",
+     "XX...XX",
+     "X.....X",
+     "X.....X"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-301",
+  "name": "Mondtor",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX.XX.XX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X..X..X",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXX.XXX",
+     "XX.X.XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X..X..X",
+     ".XXXXX.",
+     "XXXXXXX",
+     "XXX.XXX",
+     "XX.X.XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-302",
+  "name": "Drachentor",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "X.....X",
+     "X..X..X",
+     "X.X.X.X",
+     "X.X.X.X",
+     "X..X..X",
+     "X.....X",
+     "XXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     ".......",
+     "X..X..X",
+     "X.X.X.X",
+     "X.X.X.X",
+     "X..X..X",
+     ".......",
+     "XXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     "...X...",
+     ".......",
+     ".......",
+     "...X...",
+     ".......",
+     "......."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-303",
+  "name": "Kranichflügel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XXXXX.X",
+     ".XXX.XXX.",
+     "XXX.X.XXX",
+     "XXXXXXXXX",
+     ".XXXXXXX.",
+     "X.XXXXX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "...X.X...",
+     ".XXX.XXX.",
+     "XXX...XXX",
+     ".XX.X.XX.",
+     ".X.XXX.X.",
+     "X.XXXXX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "........",
+     ".X....X.",
+     ".X....X.",
+     "........",
+     "........"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "........",
+     ".X....X.",
+     ".X....X.",
+     "........",
+     "........"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-305",
+  "name": "Kranichnest",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "X.XXXX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".XXXXXX.",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "X.XXXX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-306",
+  "name": "Steinlaterne",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.X.X.X",
+     "XXXXXXX",
+     "XX.X.XX",
+     ".XX.XX.",
+     "X..X..X",
+     ".X...X.",
+     "XXXXXXX",
+     "XX...XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.X.X.X",
+     "XXXXXXX",
+     "XX...XX",
+     "..X.X..",
+     "...X...",
+     ".X...X.",
+     "...X...",
+     "X.....X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.X.X.X",
+     "XXXXXXX",
+     "XX...XX",
+     "..X.X..",
+     "...X...",
+     ".X...X.",
+     "...X...",
+     "......."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "......",
+     "X....X",
+     "......",
+     "......",
+     "......",
+     "......",
+     "......"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     "X....X",
+     "......",
+     "......",
+     "......",
+     "......",
+     "......"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-307",
+  "name": "Kiefernhügel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX.X.XX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "X.....X",
+     "XXXXXXX",
+     "X.XXX.X",
+     "XXXXXXX",
+     "XX...XX",
+     "XXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X....X",
+     "X.XX.X",
+     "......",
+     "......",
+     "..XX..",
+     "..XX..",
+     "X....X",
+     "X....X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X....X",
+     "..XX..",
+     "......",
+     "......",
+     "..XX..",
+     "......",
+     "X....X",
+     "X....X"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-309",
+  "name": "Drachentor",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "X.XX.X",
+     "XXXXXX",
+     ".XXXX.",
+     "X.XX.X"
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "..X..",
+     "..X..",
+     ".XXX.",
+     "..X.."
+    ],
+    "dx": 3,
+    "dy": 3
+   },
+   {
+    "rows": [
+     "..X..",
+     "..X..",
+     ".XXX.",
+     "..X.."
+    ],
+    "dx": 3,
+    "dy": 3
+   },
+   {
+    "rows": [
+     "..X..",
+     ".....",
+     "..X..",
+     "....."
+    ],
+    "dx": 3,
+    "dy": 3
+   }
+  ]
+ },
+ {
+  "id": "gen-310",
+  "name": "Kranichflügel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     ".XXXXXX.",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     ".XXXXX.",
+     ".XXXXX.",
+     "XXXXXXX"
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-311",
+  "name": "Mondpavillon",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXX.",
+     "XXXXXX",
+     "XX..XX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "X....X",
+     "X.XX.X",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".XXXX.",
+     "XX..XX",
+     "XX..XX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "......",
+     "X.XX.X",
+     "XX..XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-313",
+  "name": "Lotusblatt",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXX.X.XXX",
+     "..XX.XX..",
+     "XX.XXX.XX",
+     "XX.XXX.XX",
+     "..XX.XX..",
+     "XXX.X.XXX",
+     "XXXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X.....X.",
+     "....X....",
+     "..X...X..",
+     ".X.....X.",
+     ".X.....X.",
+     "..X...X..",
+     "....X....",
+     ".X.....X."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-314",
+  "name": "Mondpavillon",
+  "layers": [
+   {
+    "rows": [
+     "..XXXX..",
+     "..XXXX..",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     ".XXXXXX.",
+     ".X....X."
+    ]
+   },
+   {
+    "rows": [
+     "..XXXX..",
+     "...XX...",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XX.XX.XX",
+     "XXXXXXXX",
+     ".XXXXXX.",
+     ".X....X."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-315",
+  "name": "Kirschblüte",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XX.X",
+     "XXXXXX",
+     "X.XX.X",
+     "XX..XX",
+     "XX..XX",
+     "X.XX.X",
+     "XXXXXX",
+     "X.XX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.XX.X",
+     "XXXXXX",
+     "X.XX.X",
+     "XX..XX",
+     "XX..XX",
+     "X.XX.X",
+     "XXXXXX",
+     "X.XX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "X.XX.X",
+     "X....X",
+     "X....X",
+     "X.XX.X",
+     "......",
+     "......"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-317",
+  "name": "Wolkenpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXX.XXXX",
+     "X.XXXXX.X",
+     ".XXXXXXX.",
+     ".XX...XX.",
+     ".XXXXXXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X.XX.X.",
+     "X.X..X.X",
+     "........",
+     "..XXXX..",
+     ".X....X.",
+     "........"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".X....X.",
+     "X......X",
+     "........",
+     "...XX...",
+     ".X....X.",
+     "........"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-318",
+  "name": "Teegarten",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX.XX",
+     "XXXXX",
+     "XXXXX",
+     ".XXX.",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX.XX",
+     "XX.XX",
+     "XXXXX",
+     ".XXX.",
+     "X.X.X",
+     "XX.XX",
+     "XXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "....",
+     "....",
+     ".XX.",
+     "....",
+     "....",
+     "X..X"
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-319",
+  "name": "Pflaumenblüte",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXX.",
+     "XX..XX",
+     "XXXXXX",
+     "X.XX.X",
+     "XXXXXX",
+     "XXXXXX",
+     ".XXXX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".XXXX.",
+     "XX..XX",
+     "XXXXXX",
+     "X.XX.X",
+     "XXXXXX",
+     "XXXXXX",
+     ".XXXX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".....",
+     "X...X",
+     "..X..",
+     "..X..",
+     ".XXX.",
+     ".XXX."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "....",
+     "....",
+     "....",
+     "....",
+     ".XX."
+    ],
+    "dx": 3,
+    "dy": 3
+   },
+   {
+    "rows": [
+     "....",
+     "....",
+     "....",
+     "....",
+     ".XX."
+    ],
+    "dx": 3,
+    "dy": 3
+   }
+  ]
+ },
+ {
+  "id": "gen-321",
+  "name": "Lotusblatt",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "..XX..",
+     ".XXXX.",
+     "X.XX.X",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "..XX..",
+     ".XXXX.",
+     "X.XX.X",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XX..XX",
+     "XX..XX",
+     "..XX..",
+     ".XXXX.",
+     "X....X",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "......",
+     "XX..XX",
+     "......",
+     ".XXXX.",
+     "X....X",
+     ".XXXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-322",
+  "name": "Kirschblüte",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXXX.",
+     "XXX.XXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "X.X.X.X",
+     "XXX.XXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     "X.X.X.X",
+     "XXX.XXX",
+     "XXXXXXX",
+     ".X.X.X.",
+     "X.....X",
+     "XX...XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "XX..XX",
+     "......",
+     "......",
+     "......"
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     ".X..X.",
+     "......",
+     "......",
+     "......"
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-323",
+  "name": "Teegarten",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "X....X",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "X.XX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".XXXX.",
+     "X....X",
+     "XX..XX",
+     "XX..XX",
+     "XX..XX",
+     "XXXXXX",
+     "X....X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".XXXX.",
+     "......",
+     "XX..XX",
+     "XX..XX",
+     ".X..X.",
+     "XXXXXX",
+     "X....X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".XXXX.",
+     "......",
+     "XX..XX",
+     ".X..X.",
+     "......",
+     "X.XX.X",
+     "......"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-325",
+  "name": "Kranichflügel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XX.XX.",
+     "X..X..X",
+     "XX.X.XX",
+     "..X.X..",
+     "..X.X..",
+     "XX.X.XX",
+     "X..X..X",
+     ".XX.XX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     "X..X..X",
+     "X..X..X",
+     "..X.X..",
+     "..X.X..",
+     "X..X..X",
+     "X..X..X",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     "X.....X",
+     "X..X..X",
+     "..X.X..",
+     "..X.X..",
+     "X..X..X",
+     "X.....X",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     "...X...",
+     ".......",
+     ".......",
+     "...X...",
+     ".......",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-326",
+  "name": "Wolkenpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "X.X..X.X",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XX.XX.XX",
+     ".XXXXXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".XXXXXX.",
+     "..X..X..",
+     "XXX..XXX",
+     "XX....XX",
+     ".X.XX.X.",
+     "XX.XX.XX",
+     ".XXXXXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     "X.....X",
+     ".......",
+     "...X...",
+     "...X..."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-327",
+  "name": "Goldfischteich",
+  "layers": [
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".X.X.",
+     "XXXXX",
+     "XXXXX",
+     ".XXX.",
+     "XX.XX",
+     ".XXX.",
+     "XXXXX",
+     "XXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X.X.",
+     "XXXXX",
+     "XXXXX",
+     ".XXX.",
+     "XX.XX",
+     ".XXX.",
+     "XXXXX",
+     ".XXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "....",
+     "X..X",
+     ".XX.",
+     "....",
+     "....",
+     ".XX.",
+     ".XX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "....",
+     "....",
+     ".XX.",
+     "....",
+     "....",
+     ".XX.",
+     ".XX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "....",
+     "....",
+     "....",
+     "....",
+     "....",
+     "....",
+     ".XX."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-329",
+  "name": "Glockenturm",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".X.XX.X.",
+     "X......X",
+     "X..XX..X",
+     "XX.XX.XX",
+     "X..XX..X",
+     "X......X",
+     ".X.XX.X."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "........",
+     "X......X",
+     "........",
+     ".X.XX.X.",
+     "........",
+     "X......X",
+     "........"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "........",
+     "X......X",
+     "........",
+     ".X.XX.X.",
+     "........",
+     "X......X",
+     "........"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "........",
+     "X......X",
+     "........",
+     "...XX...",
+     "........",
+     "X......X",
+     "........"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-330",
+  "name": "Lotusblatt",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXX.X.XXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "X.XXXXX.X",
+     "XXXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-331",
+  "name": "Glockenturm",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XXX.X",
+     ".......",
+     "XX.X.XX",
+     "X.XXX.X",
+     "XXXXXXX",
+     ".XXXXX.",
+     "XXXXXXX",
+     "X.....X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "......",
+     "......",
+     ".XXXX.",
+     ".X..X.",
+     "......"
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-333",
+  "name": "Ahornpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "..XX.XX..",
+     ".X..X..X.",
+     "...XXX...",
+     "X.XX.XX.X",
+     "XX..X..XX",
+     ".XX...XX.",
+     ".X.X.X.X.",
+     ".X.....X."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..XX.XX..",
+     ".X..X..X.",
+     "...XXX...",
+     "X.X...X.X",
+     "XX..X..XX",
+     "..X...X..",
+     ".X.X.X.X.",
+     ".X.....X."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..XX.XX..",
+     ".X..X..X.",
+     ".........",
+     ".........",
+     ".X..X..X.",
+     "..X...X..",
+     ".X.....X.",
+     ".X.....X."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-334",
+  "name": "Lotusblatt",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XX.X",
+     ".X..X.",
+     "X.XX.X",
+     ".X..X.",
+     "XX..XX",
+     "X.XX.X",
+     "XX..XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X.XX.X",
+     ".X..X.",
+     "X.XX.X",
+     ".X..X.",
+     "XX..XX",
+     "X.XX.X",
+     "X....X"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-335",
+  "name": "Perlenbrücke",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "..XXXX..",
+     ".XXXXXX.",
+     "X.X..X.X",
+     ".XXXXXX.",
+     "...XX...",
+     "........",
+     "XXXXXXXX",
+     "..XXXX.."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..X..X..",
+     "..XXXX..",
+     "..X..X..",
+     ".X.XX.X.",
+     "...XX...",
+     "........",
+     ".XX..XX.",
+     "..XXXX.."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     ".......",
+     "...X...",
+     ".......",
+     ".......",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     ".......",
+     "...X...",
+     ".......",
+     ".......",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-337",
+  "name": "Seerosenteich",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "X.XXXX.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X.X.X.X",
+     ".XXXXX.",
+     "..XXX..",
+     "..X.X.."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "X.....X",
+     ".XX.XX.",
+     "...X...",
+     "..X.X.."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     ".......",
+     "..X.X..",
+     "...X...",
+     "......."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-338",
+  "name": "Goldfischteich",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "...XXX..."
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "X.XXXX.X",
+     "XXX..XXX",
+     "XXX..XXX",
+     "XXXXXXXX",
+     "...XX..."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-339",
+  "name": "Bambushain",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXX.XXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XX.X.XX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXX.XXX",
+     "XXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X..X.",
+     ".X..X.",
+     "XXXXXX",
+     "X....X",
+     "X....X",
+     "XXXXXX",
+     ".X..X.",
+     ".X..X."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-341",
+  "name": "Ahornpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX..XX",
+     "XXXXXX",
+     "X.XX.X",
+     "XXXXXX",
+     ".XXXX."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "XX..XX",
+     "X....X",
+     "X.XX.X",
+     "XXXXXX",
+     "......"
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-342",
+  "name": "Drachentor",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXXXX.",
+     "XXXXXXXX",
+     "..XXXX..",
+     "XXX..XXX",
+     ".XXXXXX.",
+     "XXX..XXX",
+     "XX.XX.XX",
+     "XX.XX.XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".XX.XX.",
+     "..XXX..",
+     ".......",
+     ".......",
+     ".X...X.",
+     "X.....X",
+     "...X..."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".XX.XX.",
+     "..XXX..",
+     ".......",
+     ".......",
+     ".X...X.",
+     ".......",
+     "...X..."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-343",
+  "name": "Bambushain",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "X.XXXX.X",
+     ".XXXXXX.",
+     ".XX..XX.",
+     "X.XXXX.X",
+     "X.XXXX.X",
+     "XXXXXXXX",
+     "XX.XX.XX",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..XXX..",
+     "...X...",
+     ".X...X.",
+     ".......",
+     "..XXX..",
+     "..XXX..",
+     "...X...",
+     "X..X..X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "......",
+     "......",
+     "..XX..",
+     "......",
+     "......"
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-345",
+  "name": "Seerosenteich",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "X.X.X.X",
+     "X..X..X",
+     ".XXXXX.",
+     ".X...X."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.....X",
+     "..XXX..",
+     ".XXXXX.",
+     ".......",
+     "X.....X",
+     ".XXXXX.",
+     "......."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.....X",
+     "..XXX..",
+     ".XXXXX.",
+     ".......",
+     "X.....X",
+     ".XXXXX.",
+     "......."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-346",
+  "name": "Mondtor",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX..XX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XX..XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X...X",
+     "XX.XX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XX.XX",
+     "X...X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".....",
+     "XX.XX",
+     "XXXXX",
+     "X.X.X",
+     "XXXXX",
+     "XX.XX",
+     "....."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-347",
+  "name": "Seerosenteich",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     ".XXXX.",
+     "XXXXXX",
+     "XXXXXX",
+     "X.XX.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX..XX",
+     ".XXXX.",
+     "XXXXXX",
+     "XXXXXX",
+     "X.XX.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX..XX",
+     ".XXXX.",
+     "X....X",
+     "X.XX.X",
+     "X.XX.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".X..X.",
+     "..XX..",
+     "X....X",
+     "..XX..",
+     "......"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".X..X.",
+     "..XX..",
+     "X....X",
+     "..XX..",
+     "......"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-349",
+  "name": "Mondpavillon",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX.X.XX",
+     "XXXXXXX",
+     "X..X..X",
+     "X.XXX.X",
+     "XXXXXXX",
+     "XXXXXXX",
+     "X..X..X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X..X..X",
+     "XXXXXXX",
+     "X..X..X",
+     "X.XXX.X",
+     "XXXXXXX",
+     "XXXXXXX",
+     "X..X..X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "......",
+     "..XX..",
+     "XXXXXX",
+     "......"
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     ".....",
+     "..X..",
+     "....."
+    ],
+    "dx": 3,
+    "dy": 3
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     ".....",
+     "..X..",
+     "....."
+    ],
+    "dx": 3,
+    "dy": 3
+   }
+  ]
+ },
+ {
+  "id": "gen-350",
+  "name": "Glockenturm",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX....XX",
+     "...XX...",
+     ".X.XX.X.",
+     "XX....XX",
+     ".XX..XX.",
+     "..XXXX..",
+     ".XXXXXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XX....XX",
+     "...XX...",
+     ".X....X.",
+     "XX....XX",
+     ".XX..XX.",
+     "..XXXX..",
+     ".XXXXXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X......X",
+     "...XX...",
+     "........",
+     "X......X",
+     ".XX..XX.",
+     "...XX...",
+     ".XX..XX."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-351",
+  "name": "Pflaumenblüte",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "XX.X.XX",
+     "XXXXXXX",
+     "XXX.XXX",
+     "XXXXXXX",
+     "...X...",
+     "XXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X....X",
+     "X....X",
+     "XX..XX",
+     "......",
+     "......",
+     "......"
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-353",
+  "name": "Jadeterrasse",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XXX.X",
+     "XXX.XXX",
+     "XXXXXXX",
+     "XX.X.XX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "X.XXX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X..X..X",
+     "..X.X..",
+     "X.X.X.X",
+     ".......",
+     "X..X..X",
+     "XXX.XXX",
+     "X..X..X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X..X..X",
+     ".......",
+     "..X.X..",
+     ".......",
+     "X.....X",
+     "XX...XX",
+     "X..X..X"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-354",
+  "name": "Jadeterrasse",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXX.",
+     "XXXXXX",
+     "XX..XX",
+     "..XX..",
+     "XXXXXX",
+     "XXXXXX",
+     "X....X",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".XXXX.",
+     "XX..XX",
+     "XX..XX",
+     "......",
+     "XXXXXX",
+     "X.XX.X",
+     "X....X",
+     ".X..X."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-355",
+  "name": "Teegarten",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "..X.X..",
+     "..XXX..",
+     "X.X.X.X",
+     "..X.X..",
+     "XXX.XXX",
+     "XX.X.XX",
+     ".XX.XX.",
+     ".X...X."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     "X.....X",
+     ".......",
+     ".XX.XX.",
+     "X..X..X",
+     ".XX.XX.",
+     ".X...X."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     "X.....X",
+     ".......",
+     ".X...X.",
+     "X..X..X",
+     ".XX.XX.",
+     ".X...X."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-357",
+  "name": "Seidenfächer",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     ".XX..XX.",
+     "XXXXXXXX",
+     "X.XXXX.X",
+     "XXXXXXXX",
+     ".X....X.",
+     "..XXXX..",
+     "XXXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".X...X.",
+     ".X...X.",
+     "..XXX..",
+     "...X...",
+     ".......",
+     ".......",
+     "...X..."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-358",
+  "name": "Kranichnest",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XXXXX.X",
+     "X.XXXXX.X",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "X.XXXXX.X",
+     "X.XXXXX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "...X.X...",
+     "X.X.X.X.X",
+     "..XX.XX..",
+     "..XX.XX..",
+     "X.X.X.X.X",
+     "...X.X..."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-359",
+  "name": "Pflaumenblüte",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "..X..X..",
+     "..XXXX..",
+     "..XXXX..",
+     "XXXXXXXX",
+     ".X.XX.X.",
+     "X.X..X.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X.XXXX.X",
+     "........",
+     "........",
+     "...XX...",
+     "X..XX..X",
+     "...XX...",
+     "X.X..X.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X.XXXX.X",
+     "........",
+     "........",
+     "...XX...",
+     "X..XX..X",
+     "...XX...",
+     "X.X..X.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     ".......",
+     "...X...",
+     "...X...",
+     "......."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-361",
+  "name": "Weidenufer",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX.X.X.XX",
+     ".XXX.XXX.",
+     ".XX...XX.",
+     "X.X.X.X.X",
+     "XXX.X.XXX",
+     "X.X.X.X.X",
+     ".XX...XX.",
+     ".XXX.XXX.",
+     "XX.X.X.XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "........",
+     ".X....X.",
+     "........",
+     "........",
+     "........",
+     "........",
+     ".X....X.",
+     "........"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-362",
+  "name": "Jadeterrasse",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXX..XXX",
+     "XXXXXXXX",
+     "XX.XX.XX",
+     ".X.XX.X.",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-363",
+  "name": "Ahornpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     ".XXXXX.",
+     "XXXXXXX",
+     "XXXXXXX",
+     ".XXXXX.",
+     "XXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X.X.X.X",
+     "..XXX..",
+     "X.XXX.X",
+     "X.XXX.X",
+     "..XXX..",
+     "X.X.X.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     "..XX..",
+     "..XX..",
+     "..XX..",
+     "......"
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-365",
+  "name": "Mondtor",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXX...XXX",
+     "X.X.X.X.X",
+     "X...X...X",
+     "...XXX...",
+     "...XXX...",
+     "X...X...X",
+     "X.X.X.X.X",
+     "XXX...XXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".........",
+     "....X....",
+     "X.......X",
+     "...XXX...",
+     "...XXX...",
+     "X.......X",
+     "....X....",
+     "........."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".........",
+     ".........",
+     "X.......X",
+     "...XXX...",
+     "...XXX...",
+     "X.......X",
+     ".........",
+     "........."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "........",
+     "........",
+     "........",
+     "...XX...",
+     "........",
+     "........",
+     "........"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-366",
+  "name": "Mondpavillon",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "X..XX..X",
+     "X..XX..X",
+     "XX.XX.XX",
+     "XXX..XXX",
+     ".XXXXXX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "...X...",
+     "...X...",
+     "...X...",
+     "X.....X",
+     ".X...X."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-367",
+  "name": "Weidenufer",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.X..X.X",
+     "XX....XX",
+     "XXX..XXX",
+     "XXXXXXXX",
+     "XXX..XXX",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.X..X.X",
+     ".X....X.",
+     "XX....XX",
+     "XX....XX",
+     "XXX..XXX",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..X..X..",
+     ".X....X.",
+     "XX....XX",
+     "XX....XX",
+     "XXX..XXX",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     ".......",
+     "X.....X",
+     "X.....X"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-369",
+  "name": "Goldfischteich",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXX.X.XXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXX.XXXX",
+     "XX.XXX.XX",
+     "XXX.X.XXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XX.XX.XX",
+     ".XX..XX.",
+     "........",
+     "X......X"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-370",
+  "name": "Seerosenteich",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXX.XXX",
+     "X.XXX.X",
+     "XXXXXXX",
+     "XXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XXX.XXX",
+     "X.XXX.X",
+     "XXXXXXX",
+     "X..X..X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".XX.XX.",
+     "X.XXX.X",
+     "XXX.XXX",
+     "...X..."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-371",
+  "name": "Perlenbrücke",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     ".XXXX.",
+     "XXXXXX",
+     "XXXXXX",
+     "XX..XX",
+     ".XXXX.",
+     "XXXXXX",
+     "X.XX.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "..X..",
+     ".X.X.",
+     ".XXX.",
+     "X...X",
+     ".....",
+     ".X.X.",
+     "..X.."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "..X..",
+     ".X.X.",
+     ".X.X.",
+     "X...X",
+     ".....",
+     ".X.X.",
+     "..X.."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-373",
+  "name": "Weidenufer",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".X.....X.",
+     "XX.X.X.XX",
+     "X.X...X.X",
+     "XXXXXXXXX",
+     "X.X...X.X",
+     "XX.X.X.XX",
+     ".X.....X."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X.....X.",
+     "XX.X.X.XX",
+     "X.X...X.X",
+     "XXXXXXXXX",
+     "X.X...X.X",
+     "XX.X.X.XX",
+     ".X.....X."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".........",
+     "...X.X...",
+     "X.X...X.X",
+     "XXXXXXXXX",
+     "X.X...X.X",
+     "...X.X...",
+     "........."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-374",
+  "name": "Morgennebel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XXXXX.X",
+     ".XXXXXXX.",
+     "XXXXXXXXX",
+     ".XX...XX.",
+     ".XX...XX.",
+     "XXXXXXXXX",
+     ".XXXXXXX.",
+     "X.XXXXX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "...XX...",
+     ".XXXXXX.",
+     ".X....X.",
+     ".X....X.",
+     ".X....X.",
+     ".XXXXXX.",
+     "...XX..."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-375",
+  "name": "Perlenbrücke",
+  "layers": [
+   {
+    "rows": [
+     "XXXX.XXXX",
+     ".XXXXXXX.",
+     ".XXXXXXX.",
+     "XXXXXXXXX",
+     "..XXXXX..",
+     "XXXXXXXXX",
+     ".XXXXXXX.",
+     ".XXXXXXX.",
+     "XXXX.XXXX"
+    ]
+   },
+   {
+    "rows": [
+     "..X..X..",
+     "........",
+     ".X.XX.X.",
+     "..XXXX..",
+     "..XXXX..",
+     ".X.XX.X.",
+     "........",
+     "..X..X.."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "..X..X..",
+     "........",
+     "........",
+     "..XXXX..",
+     "..XXXX..",
+     "........",
+     "........",
+     "..X..X.."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     ".......",
+     "..XXX..",
+     ".......",
+     ".......",
+     "......."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-377",
+  "name": "Teegarten",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXXXX.",
+     "X.X..X.X",
+     "XXX..XXX",
+     "X..XX..X",
+     ".XX..XX.",
+     "X.X..X.X",
+     "X.X..X.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".XXXXXX.",
+     "X.X..X.X",
+     "XXX..XXX",
+     "X..XX..X",
+     ".XX..XX.",
+     "X.X..X.X",
+     "X.X..X.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".XXXXXX.",
+     "X.X..X.X",
+     "XXX..XXX",
+     "........",
+     "..X..X..",
+     "X......X",
+     "X......X"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-378",
+  "name": "Ahornpfad",
+  "layers": [
+   {
+    "rows": [
+     "XX.....XX",
+     "XXXXXXXXX",
+     "XXXX.XXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXX...XXX"
+    ]
+   },
+   {
+    "rows": [
+     "X......X",
+     "XXX..XXX",
+     "XXX..XXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     ".X....X.",
+     "X.XXXX.X",
+     "XX....XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X......X",
+     "X.X..X.X",
+     ".XX..XX.",
+     "XXX..XXX",
+     "XXXXXXXX",
+     ".X....X.",
+     "X.XXXX.X",
+     ".X....X."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-379",
+  "name": "Seidenfächer",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXX.XXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XX.X.XX",
+     "X.X.X.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..X.X..",
+     "X.XXX.X",
+     "XX...XX",
+     "X.X.X.X",
+     "X.XXX.X",
+     ".XX.XX.",
+     ".X.X.X.",
+     ".X.X.X.",
+     "......."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-381",
+  "name": "Bambushain",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "XX..XX",
+     "XXXXXX",
+     "XXXXXX",
+     ".XXXX.",
+     "XXXXXX",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XX..XX",
+     ".X..X.",
+     "......",
+     "XXXXXX",
+     "..XX..",
+     "X.XX.X",
+     ".X..X."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     ".....",
+     "..X..",
+     "..X..",
+     "....."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     ".....",
+     "..X..",
+     ".....",
+     "....."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     ".....",
+     "..X..",
+     ".....",
+     "....."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-382",
+  "name": "Perlenbrücke",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "..XXXX..",
+     ".XX..XX.",
+     ".X.XX.X.",
+     ".XXXXXX.",
+     ".X.XX.X.",
+     "X.XXXX.X",
+     "XX.XX.XX",
+     "X..XX..X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..XXXX..",
+     ".XX..XX.",
+     ".X....X.",
+     ".XX..XX.",
+     "...XX...",
+     "X.X..X.X",
+     "XX.XX.XX",
+     "X..XX..X"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-383",
+  "name": "Glockenturm",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".XX..XX.",
+     ".X....X.",
+     ".X.XX.X.",
+     "........",
+     "........",
+     ".X.XX.X.",
+     ".X....X.",
+     ".XX..XX."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-385",
+  "name": "Bergkloster",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXX..XXX",
+     "XXXXXXXX",
+     "XXX..XXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX...XX",
+     ".X...X.",
+     "XX...XX",
+     ".......",
+     "XX.X.XX",
+     "X.XXX.X"
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-386",
+  "name": "Perlenbrücke",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "X.XX.X",
+     "XX..XX",
+     "XX..XX",
+     "XX..XX",
+     "X.XX.X",
+     "XXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX..XX",
+     "X....X",
+     "X....X",
+     ".X..X.",
+     "X....X",
+     "X....X",
+     "XX..XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX..XX",
+     "X....X",
+     "X....X",
+     "......",
+     "X....X",
+     "X....X",
+     "XX..XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     "X....X",
+     "......",
+     "......",
+     "......",
+     "X....X",
+     "......"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-387",
+  "name": "Kirschblüte",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XX...XX.",
+     "XXXXXXXXX",
+     "XXX.X.XXX",
+     "XXXXXXXXX",
+     ".XX...XX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..X...X..",
+     "XXXXXXXXX",
+     "XXX...XXX",
+     "XXXXXXXXX",
+     "..X...X.."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..X...X..",
+     "XX.....XX",
+     "XXX...XXX",
+     "XX.....XX",
+     "..X...X.."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-389",
+  "name": "Lackschrein",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "X.XXX.X",
+     "XXXXXXX",
+     ".XXXXX.",
+     ".XXXXX.",
+     "XXXXXXX",
+     "X.XXX.X",
+     "XXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX...XX",
+     "X.XXX.X",
+     "X.....X",
+     "..X.X..",
+     "..X.X..",
+     "X.....X",
+     "X.XXX.X",
+     "XX...XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-390",
+  "name": "Teegarten",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "X.XX.X",
+     "X.XX.X",
+     "X.XX.X",
+     "XXXXXX",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "X.XX.X",
+     "X.XX.X",
+     "X.XX.X",
+     "XXXXXX",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-391",
+  "name": "Morgennebel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXX...XXX",
+     "X.XX.XX.X",
+     "..X...X..",
+     ".XXXXXXX.",
+     ".X.XXX.X.",
+     ".XXXXXXX.",
+     "..X...X..",
+     "X.XX.XX.X",
+     "XXX...XXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-393",
+  "name": "Steinlaterne",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXXXXX.",
+     "X..XXX..X",
+     ".XXXXXXX.",
+     "XXX.X.XXX",
+     "XXXX.XXXX",
+     "XXXXXXXXX",
+     "...XXX...",
+     ".XX.X.XX.",
+     "XX.X.X.XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-394",
+  "name": "Pflaumenblüte",
+  "layers": [
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X..X",
+     "....",
+     "X..X",
+     "XXXX",
+     "XXXX",
+     "X..X",
+     "....",
+     "X..X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "...",
+     "...",
+     "...",
+     "XXX",
+     "...",
+     "...",
+     "..."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "...",
+     "...",
+     "...",
+     ".X.",
+     "...",
+     "...",
+     "..."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-395",
+  "name": "Lotusblatt",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXX.XXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX..XX",
+     "......",
+     "X....X",
+     ".XXXX.",
+     "XXXXXX",
+     ".XXXX.",
+     "XX..XX",
+     ".X..X."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X....X",
+     "......",
+     "X....X",
+     "......",
+     "X....X",
+     ".XXXX.",
+     "X....X",
+     ".X..X."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-397",
+  "name": "Wolkenpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXX..XXX",
+     "XXX..XXX",
+     "XX....XX",
+     "X..XX..X",
+     "XX....XX",
+     "XX.XX.XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX...XX",
+     "XX...XX",
+     "X.....X",
+     ".......",
+     ".......",
+     "X.....X"
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-398",
+  "name": "Glockenturm",
+  "layers": [
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     ".XXX.",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".XXX.",
+     "XXXXX",
+     ".XXX.",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     ".XXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".XXX.",
+     ".XXX.",
+     ".XXX.",
+     "XXXXX",
+     "X.X.X",
+     "XXXXX",
+     ".XXX.",
+     ".XXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-399",
+  "name": "Mondpavillon",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXX.XXX",
+     "XXXXXXX",
+     ".X...X.",
+     "X..X..X",
+     "XXX.XXX",
+     "X.XXX.X",
+     "X.X.X.X",
+     "XXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXX.XXX",
+     "XX.X.XX",
+     ".X...X.",
+     "X..X..X",
+     "XXX.XXX",
+     "X.XXX.X",
+     "X.X.X.X",
+     "XXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X....X",
+     "......",
+     "......",
+     "......",
+     "......",
+     "......",
+     "......"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-401",
+  "name": "Seidenfächer",
+  "layers": [
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXX",
+     "X.X.X",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXXXX",
+     "X.X.X",
+     "XXXXX",
+     ".XXX.",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXXXX",
+     "X.X.X",
+     "XXXXX",
+     "..X..",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "....",
+     "....",
+     "....",
+     "....",
+     "XXXX",
+     "XXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "....",
+     "....",
+     "....",
+     "....",
+     "XXXX",
+     "XXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-402",
+  "name": "Bambushain",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX..XX",
+     "XXXXXX",
+     "......",
+     "XX..XX",
+     "......",
+     ".XXXX.",
+     "..XX..",
+     "X.XX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X..X.",
+     "XXXXXX",
+     "......",
+     "XX..XX",
+     "......",
+     ".XXXX.",
+     "..XX..",
+     "X.XX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X..X.",
+     "XXXXXX",
+     "......",
+     "XX..XX",
+     "......",
+     ".XXXX.",
+     "..XX..",
+     "X.XX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X..X.",
+     "XXXXXX",
+     "......",
+     "XX..XX",
+     "......",
+     "..XX..",
+     "......",
+     "X.XX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-403",
+  "name": "Kiefernhügel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXX.X.XXX",
+     "XX.XXX.XX",
+     "XXXXXXXXX",
+     "XX.....XX",
+     "XX.....XX",
+     "XXXXXXXXX",
+     "XX.XXX.XX",
+     "XXX.X.XXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".XX.X.XX.",
+     "...XXX...",
+     ".X.X.X.X.",
+     ".........",
+     ".........",
+     ".X.X.X.X.",
+     "...XXX...",
+     ".XX.X.XX."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-405",
+  "name": "Ahornpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     ".XXXXX.",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XX.X.XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..XX..",
+     ".X..X.",
+     "XXXXXX",
+     "XX..XX",
+     "X....X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     ".X..X.",
+     "XXXXXX",
+     "X....X",
+     "X....X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     ".X..X.",
+     "XXXXXX",
+     "X....X",
+     "X....X"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-406",
+  "name": "Perlenbrücke",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "..X..X..",
+     "XX.XX.XX",
+     ".X.XX.X.",
+     "XXXXXXXX",
+     ".X.XX.X.",
+     "XX.XX.XX",
+     "..X..X.."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "........",
+     "XX.XX.XX",
+     "........",
+     "XX....XX",
+     "........",
+     "XX.XX.XX",
+     "........"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "........",
+     "...XX...",
+     "........",
+     ".X....X.",
+     "........",
+     "...XX...",
+     "........"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-407",
+  "name": "Mondtor",
+  "layers": [
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "X...X",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "X.X.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "X.X.X",
+     "X...X",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "X.X.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXXX",
+     "....",
+     "....",
+     "....",
+     ".XX.",
+     ".XX.",
+     "...."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XXXX",
+     "....",
+     "....",
+     "....",
+     ".XX.",
+     ".XX.",
+     "...."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".XX.",
+     "....",
+     "....",
+     "....",
+     ".XX.",
+     "....",
+     "...."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-409",
+  "name": "Kirschblüte",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     ".XXXXXX.",
+     "XXXXXXXX",
+     ".XX..XX.",
+     ".XXXXXX.",
+     "XX....XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XX.XX.XX",
+     "...XX...",
+     "..XXXX..",
+     ".X....X.",
+     ".X....X.",
+     "X......X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XX.XX.XX",
+     "...XX...",
+     "..XXXX..",
+     ".X....X.",
+     ".X....X.",
+     "X......X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XX....XX",
+     "...XX...",
+     "..X..X..",
+     "........",
+     ".X....X.",
+     "X......X"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-410",
+  "name": "Wolkenpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.X..X.X",
+     "X.XXXX.X",
+     "XXX..XXX",
+     ".X....X.",
+     ".XX..XX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X.X..X.X",
+     "X.XXXX.X",
+     ".X....X.",
+     ".X....X.",
+     ".X....X."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "..X..X..",
+     "X..XX..X",
+     "........",
+     ".X....X.",
+     ".X....X."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-411",
+  "name": "Bergkloster",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     ".X.XX.X.",
+     "X.XXXX.X",
+     "X.XXXX.X",
+     ".X.XX.X.",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     ".X.XX.X.",
+     "X.X..X.X",
+     "X.X..X.X",
+     ".X.XX.X.",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.X..X.X",
+     "...XX...",
+     "X.X..X.X",
+     "X.X..X.X",
+     "...XX...",
+     "X.X..X.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-413",
+  "name": "Goldfischteich",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXX.XXX",
+     "XXXXXXX",
+     "XXX.XXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXX.XXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X....X",
+     ".X..X.",
+     ".X..X.",
+     "X....X",
+     ".XXXX.",
+     "XX..XX"
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "......",
+     "X....X",
+     ".X..X.",
+     "XX..XX"
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "......",
+     "......",
+     ".X..X.",
+     "XX..XX"
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "......",
+     "......",
+     "......",
+     "XX..XX"
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-414",
+  "name": "Kiefernhügel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     ".XXXX.",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     ".XXXX.",
+     "XXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".XXX.",
+     ".XXX.",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     ".XXX.",
+     ".XXX."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     ".XX.",
+     ".XX.",
+     ".XX.",
+     ".XX.",
+     ".XX.",
+     ".XX."
+    ],
+    "dx": 3,
+    "dy": 3
+   }
+  ]
+ },
+ {
+  "id": "gen-415",
+  "name": "Weidenufer",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX.XX.XX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     ".X.XX.X.",
+     ".XXXXXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XX.XX.XX",
+     "XX.XX.XX",
+     ".XXXXXX.",
+     "X.XXXX.X",
+     ".X.XX.X.",
+     ".XXXXXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X.XX.X.",
+     "...XX...",
+     ".X.XX.X.",
+     "X.XXXX.X",
+     ".X.XX.X.",
+     ".XXXXXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-417",
+  "name": "Pflaumenblüte",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXX.",
+     "..XX..",
+     ".XXXX.",
+     ".XXXX.",
+     "X....X",
+     "XX..XX",
+     "XX..XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     "..XX..",
+     ".X..X.",
+     ".X..X.",
+     "X....X",
+     "X....X",
+     "XX..XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     "..XX..",
+     ".X..X.",
+     ".X..X.",
+     "X....X",
+     "X....X",
+     "XX..XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     "..XX..",
+     ".X..X.",
+     ".X..X.",
+     "X....X",
+     "X....X",
+     ".X..X."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     "..XX..",
+     ".X..X.",
+     "......",
+     "X....X",
+     "......",
+     "......"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-418",
+  "name": "Kranichnest",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXXXX.",
+     "XXXXXXXX",
+     "XXX..XXX",
+     "XX.XX.XX",
+     "XXXXXXXX",
+     "X.X..X.X",
+     "XXXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "..XXX..",
+     "XX...XX",
+     "X.....X",
+     "X..X..X",
+     ".......",
+     "......."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-419",
+  "name": "Kirschblüte",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X..XX..X",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "..XXXX..",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X......X",
+     ".XXXXXX.",
+     "XXXXXXXX",
+     "..XXXX..",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X......X",
+     ".X.XX.X.",
+     "XXXXXXXX",
+     "..XXXX..",
+     ".XX..XX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".......",
+     "...X...",
+     "..XXX..",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-421",
+  "name": "Steinlaterne",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXX.X.XXX",
+     "XXXXXXXXX",
+     ".XXXXXXX.",
+     "XXXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XX....XX",
+     ".X....X.",
+     ".XXXXXX.",
+     ".X.XX.X."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX....XX",
+     ".X....X.",
+     ".X.XX.X.",
+     ".X.XX.X."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-422",
+  "name": "Jadeterrasse",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "X.XX.X",
+     "XX..XX",
+     ".XXXX.",
+     "XXXXXX",
+     "X.XX.X",
+     "XXXXXX",
+     "X.XX.X",
+     "XX..XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".XXXX.",
+     "X.XX.X",
+     "X....X",
+     ".X..X.",
+     "X.XX.X",
+     "......",
+     "XXXXXX",
+     "X.XX.X",
+     "XX..XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".XXXX.",
+     "..XX..",
+     "X....X",
+     ".X..X.",
+     "......",
+     "......",
+     ".XXXX.",
+     "X.XX.X",
+     "X....X"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-423",
+  "name": "Kranichflügel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.X.X",
+     ".X.X.",
+     ".XXX.",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".....",
+     ".X.X.",
+     ".X.X.",
+     "XXXXX",
+     "X...X",
+     "XXXXX",
+     ".XXX.",
+     "XXXXX",
+     "XXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "....",
+     "....",
+     "....",
+     "....",
+     "....",
+     ".XX.",
+     ".XX.",
+     "XXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "....",
+     "....",
+     "....",
+     "....",
+     "....",
+     "....",
+     ".XX.",
+     "...."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "....",
+     "....",
+     "....",
+     "....",
+     "....",
+     "....",
+     ".XX.",
+     "...."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-425",
+  "name": "Lackschrein",
+  "layers": [
+   {
+    "rows": [
+     "...XXX...",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     ".XXXXXXX."
+    ]
+   },
+   {
+    "rows": [
+     ".........",
+     "...X.X...",
+     ".........",
+     "XXX.X.XXX",
+     "XXX.X.XXX",
+     "XXXXXXXXX",
+     "....X....",
+     ".X..X..X.",
+     ".XX.X.XX."
+    ],
+    "dx": 0,
+    "dy": -2
+   },
+   {
+    "rows": [
+     ".........",
+     "...X.X...",
+     ".........",
+     ".X..X..X.",
+     "..X...X..",
+     "...XXX...",
+     ".........",
+     ".X.....X.",
+     ".X..X..X."
+    ],
+    "dx": 0,
+    "dy": -2
+   },
+   {
+    "rows": [
+     ".........",
+     "...X.X...",
+     ".........",
+     ".X..X..X.",
+     "..X...X..",
+     "...XXX...",
+     ".........",
+     ".X.....X.",
+     ".X..X..X."
+    ],
+    "dx": 0,
+    "dy": -2
+   }
+  ]
+ },
+ {
+  "id": "gen-426",
+  "name": "Kirschblüte",
+  "layers": [
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXX",
+     "XXXX",
+     "XXXX",
+     "XXXX",
+     "XXXX",
+     "X..X",
+     "XXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XXXX",
+     "XXXX",
+     "XXXX",
+     "XXXX",
+     "XXXX",
+     "X..X",
+     "XXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XXXX",
+     "X..X",
+     "XXXX",
+     "XXXX",
+     ".XX.",
+     "....",
+     "XXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XXXX",
+     "X..X",
+     "XXXX",
+     "XXXX",
+     ".XX.",
+     "....",
+     "XXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XXXX",
+     "....",
+     ".XX.",
+     "XXXX",
+     "....",
+     "....",
+     "XXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-427",
+  "name": "Perlenbrücke",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.X.X",
+     "XXXXX",
+     "XX.XX",
+     "XX.XX",
+     "XX.XX",
+     "XX.XX",
+     "XXXXX",
+     "X.X.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "....",
+     "X..X",
+     "X..X",
+     "X..X",
+     "X..X",
+     "X..X",
+     "...."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "....",
+     "X..X",
+     "X..X",
+     "X..X",
+     "X..X",
+     "X..X",
+     "...."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "....",
+     "X..X",
+     "X..X",
+     "X..X",
+     "X..X",
+     "X..X",
+     "...."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "....",
+     "X..X",
+     "X..X",
+     "X..X",
+     "X..X",
+     "X..X",
+     "...."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-429",
+  "name": "Steinlaterne",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXXX",
+     ".X.XXX.X.",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXX.X.XXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.......X",
+     ".X.X.X.X.",
+     "X.X.X.X.X",
+     "X.XXXXX.X",
+     ".XX...XX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.......X",
+     ".X.X.X.X.",
+     "X...X...X",
+     "X..XXX..X",
+     "..X...X.."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".........",
+     ".X.X.X.X.",
+     "X...X...X",
+     "X..XXX..X",
+     "..X...X.."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".........",
+     ".X.....X.",
+     "X...X...X",
+     "X...X...X",
+     "..X...X.."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-430",
+  "name": "Drachentor",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     ".XXXX.",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.XX.X",
+     ".XXXX.",
+     "XXXXXX",
+     "X.XX.X",
+     "XX..XX",
+     "......",
+     ".X..X.",
+     "X.XX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-431",
+  "name": "Lotusblatt",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X....X",
+     "XX..XX",
+     "XX..XX",
+     "XXXXXX",
+     "XXXXXX",
+     ".X..X.",
+     ".XXXX.",
+     "XX..XX",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X....X",
+     "XX..XX",
+     "XX..XX",
+     "XXXXXX",
+     "XXXXXX",
+     "......",
+     ".X..X.",
+     "......",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-433",
+  "name": "Jadeterrasse",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     ".XXXXX.",
+     "XXXXXXX",
+     "XXX.XXX",
+     "XXXXXXX",
+     "XX.X.XX",
+     "XX.X.XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".XXXX.",
+     ".XXXX.",
+     "XX..XX",
+     "XX..XX",
+     "X....X",
+     "X....X"
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-434",
+  "name": "Kiefernhügel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXX..XXX",
+     ".XX..XX.",
+     "X.XXXX.X",
+     "X.XXXX.X",
+     ".XX..XX.",
+     "XXX..XXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X....X.",
+     ".XX..XX.",
+     "..X..X..",
+     "..X..X..",
+     ".XX..XX.",
+     ".X....X."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "........",
+     ".XX..XX.",
+     "........",
+     "........",
+     ".XX..XX.",
+     "........"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "........",
+     ".X....X.",
+     "........",
+     "........",
+     ".X....X.",
+     "........"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-435",
+  "name": "Weidenufer",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX...XX",
+     "X.XXX.X",
+     ".......",
+     ".X...X.",
+     ".X...X.",
+     ".......",
+     "X.XXX.X",
+     "XX...XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX...XX",
+     "X..X..X",
+     ".......",
+     ".......",
+     ".......",
+     ".......",
+     "X..X..X",
+     "XX...XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX...XX",
+     ".......",
+     ".......",
+     ".......",
+     ".......",
+     ".......",
+     ".......",
+     "XX...XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-437",
+  "name": "Kranichnest",
+  "layers": [
+   {
+    "rows": [
+     ".XXXXXX.",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".X.XX.X.",
+     "...XX...",
+     "..XXXX..",
+     "XX.XX.XX",
+     ".X.XX.X.",
+     "X.XXXX.X",
+     ".XXXXXX.",
+     "........",
+     "..XXXX.."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".......",
+     "...X...",
+     "...X...",
+     "...X...",
+     ".......",
+     "...X...",
+     ".......",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-438",
+  "name": "Mondtor",
+  "layers": [
+   {
+    "rows": [
+     "X..XX..X",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X..XX..X",
+     ".XX..XX.",
+     "X.XXXX.X",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     ".XXXXXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-439",
+  "name": "Mondtor",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX...XX",
+     ".X.X.X.",
+     ".XXXXX.",
+     ".XXXXX.",
+     ".X.X.X.",
+     "XX...XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     ".X...X.",
+     ".X.X.X.",
+     ".X.X.X.",
+     ".X...X.",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-441",
+  "name": "Teegarten",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.X.X.X",
+     "XXXXXXX",
+     "XX.X.XX",
+     "XXXXXXX",
+     "XX.X.XX",
+     "XXXXXXX",
+     "X.X.X.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X.X.X.X",
+     "XXXXXXX",
+     "XX.X.XX",
+     "XXXXXXX",
+     "XX.X.XX",
+     "XXXXXXX",
+     "X.X.X.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-442",
+  "name": "Wolkenpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "X.XX.X",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "X.XX.X",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     "XX.XX",
+     ".X.X.",
+     ".X.X.",
+     "XX.XX",
+     ".....",
+     "....."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-443",
+  "name": "Weidenufer",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "...XX...",
+     "XXXXXXXX",
+     "...XX...",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".XX.XX.",
+     "...X...",
+     ".......",
+     ".......",
+     "...X...",
+     ".XX.XX."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-445",
+  "name": "Jadeterrasse",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX.XX.XX",
+     "XX.XX.XX",
+     "XXXXXXXX",
+     ".XX..XX.",
+     "X.XXXX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XX.XX.XX",
+     "XX....XX",
+     ".XXXXXX.",
+     ".XX..XX.",
+     "X.XXXX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     ".X...X.",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-446",
+  "name": "Jadeterrasse",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXXXX.",
+     "X......X",
+     "XXX..XXX",
+     "XXX..XXX",
+     ".XXXXXX.",
+     ".XXXXXX.",
+     "X.XXXX.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     ".X...X.",
+     ".X...X.",
+     ".XX.XX.",
+     "...X..."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     ".......",
+     ".......",
+     ".X...X.",
+     "...X..."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     ".......",
+     ".......",
+     ".X...X.",
+     "...X..."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     ".......",
+     ".......",
+     ".X...X.",
+     "...X..."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-447",
+  "name": "Lackschrein",
+  "layers": [
+   {
+    "rows": [
+     ".XXX.XXX.",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     ".XXX.XXX."
+    ]
+   },
+   {
+    "rows": [
+     ".XX..XX.",
+     "XX.XX.XX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XX.XX.XX",
+     ".XX..XX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     "...X...",
+     "XXX.XXX",
+     "XXX.XXX",
+     "...X...",
+     "......."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "XX..XX",
+     "......",
+     "......"
+    ],
+    "dx": 3,
+    "dy": 3
+   }
+  ]
+ },
+ {
+  "id": "gen-449",
+  "name": "Bambushain",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXX",
+     "X.X.X",
+     "..X..",
+     "XX.XX",
+     "XX.XX",
+     "..X..",
+     "X.X.X",
+     "XXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX.XX",
+     "..X..",
+     ".....",
+     "XX.XX",
+     "XX.XX",
+     ".....",
+     "..X..",
+     "XX.XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX.XX",
+     "..X..",
+     ".....",
+     "X...X",
+     "X...X",
+     ".....",
+     "..X..",
+     "XX.XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".X.X.",
+     "..X..",
+     ".....",
+     "X...X",
+     "X...X",
+     ".....",
+     "..X..",
+     ".X.X."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".X.X.",
+     "..X..",
+     ".....",
+     "X...X",
+     "X...X",
+     ".....",
+     "..X..",
+     ".X.X."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-450",
+  "name": "Wolkenpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     ".X.XX.X.",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     "XXX.XXX",
+     "XXXXXXX",
+     "XX...XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     "XXX.XXX",
+     "XXXXXXX",
+     "XX...XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-451",
+  "name": "Kiefernhügel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X.X.X",
+     ".X.X.",
+     "..X..",
+     "XXXXX",
+     "..X..",
+     ".X.X.",
+     "X.X.X"
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-453",
+  "name": "Seidenfächer",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "X.X.X.X",
+     "XX.X.XX",
+     ".XX.XX.",
+     "..XXX..",
+     "XX.X.XX",
+     ".X.X.X.",
+     "XXXXXXX",
+     "XXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "......",
+     "......",
+     "......",
+     "......",
+     "......",
+     "XX..XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "......",
+     "......",
+     "......",
+     "......",
+     "......",
+     "......",
+     "......",
+     "XX..XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-454",
+  "name": "Kranichnest",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X..XX..X",
+     "X.XXXX.X",
+     "XXXXXXXX",
+     "XXX..XXX",
+     "........",
+     "..XXXX.."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "...X...",
+     "..XXX..",
+     "X.....X",
+     ".......",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "...X...",
+     "..XXX..",
+     "X.....X",
+     ".......",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-455",
+  "name": "Lotusblatt",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XX..XX",
+     "XXXXXX",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "X....X",
+     ".XXXX.",
+     ".XXXX.",
+     "......",
+     ".X..X.",
+     ".XXXX.",
+     "......"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     ".X.X.",
+     ".....",
+     ".....",
+     ".....",
+     "....."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     ".X.X.",
+     ".....",
+     ".....",
+     ".....",
+     "....."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-457",
+  "name": "Kiefernhügel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XXXX.X",
+     "X.XXXX.X",
+     "........",
+     ".XX..XX.",
+     ".XXXXXX.",
+     "...XX..."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.XXXX.X",
+     "X.XXXX.X",
+     "........",
+     ".XX..XX.",
+     ".XXXXXX.",
+     "...XX..."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.XXXX.X",
+     "X.XXXX.X",
+     "........",
+     ".XX..XX.",
+     ".XXXXXX.",
+     "...XX..."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.XXXX.X",
+     "X.XXXX.X",
+     "........",
+     ".XX..XX.",
+     ".XXXXXX.",
+     "...XX..."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-458",
+  "name": "Kiefernhügel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "X...X",
+     ".XXX.",
+     "XX.XX",
+     "XX.XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXXX",
+     "XXXX",
+     "....",
+     "....",
+     "....",
+     "X..X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XXXX",
+     "XXXX",
+     "....",
+     "....",
+     "....",
+     "X..X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".X.",
+     "...",
+     "...",
+     "...",
+     "..."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-459",
+  "name": "Pflaumenblüte",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.X..X.X",
+     "X.X..X.X",
+     ".XXXXXX.",
+     ".XXXXXX.",
+     "X.XXXX.X",
+     "XXXXXXXX",
+     "X.X..X.X",
+     "X..XX..X",
+     "..X..X.."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.X..X.X",
+     "X.X..X.X",
+     ".XXXXXX.",
+     "...XX...",
+     "X......X",
+     "XXX..XXX",
+     "..X..X..",
+     "X..XX..X",
+     "..X..X.."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-461",
+  "name": "Ahornpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XX..XX",
+     "XXXXXX",
+     "XXXXXX",
+     "XX..XX",
+     "X.XX.X",
+     "XXXXXX",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XX..XX",
+     "XX..XX",
+     "XXXXXX",
+     "XX..XX",
+     "X....X",
+     "XXXXXX",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-462",
+  "name": "Lackschrein",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXXXXX.",
+     "..X...X..",
+     "XXX.X.XXX",
+     "..X.X.X..",
+     ".XXX.XXX.",
+     "..XX.XX..",
+     "X.XXXXX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..XXXXX..",
+     ".........",
+     ".XX...XX.",
+     "..X.X.X..",
+     "..XX.XX..",
+     "..X...X..",
+     "X.XX.XX.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..XXXXX..",
+     ".........",
+     "..X...X..",
+     "..X.X.X..",
+     "...X.X...",
+     "..X...X..",
+     "........."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..X.X.X..",
+     ".........",
+     "..X...X..",
+     ".........",
+     "...X.X...",
+     "..X...X..",
+     "........."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-463",
+  "name": "Kranichflügel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.X.X.X.X",
+     "XXX.X.XXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXX.X.XXX",
+     "XXXXXXXXX",
+     ".XXXXXXX.",
+     "XX.XXX.XX",
+     "XXXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-465",
+  "name": "Lackschrein",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXX.",
+     "XX..XX",
+     "XXXXXX",
+     "XXXXXX",
+     ".XXXX.",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XX..XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".....",
+     "X...X",
+     "XXXXX",
+     ".XXX.",
+     ".XXX.",
+     "XXXXX",
+     "XX.XX",
+     "X...X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     ".XXX.",
+     ".XXX.",
+     "..X..",
+     ".X.X.",
+     "X...X",
+     "....."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     ".XXX.",
+     "..X..",
+     "..X..",
+     ".....",
+     "X...X",
+     "....."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-466",
+  "name": "Weidenufer",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXX.XXX.",
+     "XXXXXXXXX",
+     "X.X.X.X.X",
+     "XX..X..XX",
+     "XX..X..XX",
+     "X.X.X.X.X",
+     "XXXXXXXXX",
+     ".XXX.XXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".XX..XX.",
+     "........",
+     "........",
+     "X......X",
+     "........",
+     "........",
+     ".XX..XX."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-467",
+  "name": "Perlenbrücke",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.X.X.X",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.X.X.X",
+     "XXX.XXX",
+     "X.....X",
+     "X.XXX.X",
+     ".XXXXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.X.X.X",
+     "X.....X",
+     ".......",
+     "X.XXX.X",
+     ".XX.XX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X.X.X.X",
+     "X.....X",
+     ".......",
+     "X.X.X.X",
+     ".XX.XX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..X.X..",
+     ".......",
+     ".......",
+     "X.X.X.X",
+     ".XX.XX."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-469",
+  "name": "Drachentor",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXXXX.",
+     "X.XXXX.X",
+     "XXXXXXXX",
+     "X..XX..X",
+     ".X.XX.X.",
+     ".X.XX.X.",
+     "XXXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "...X...",
+     "..XXX..",
+     ".......",
+     "...X...",
+     "...X...",
+     "......."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-470",
+  "name": "Mondtor",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "XX.X.XX",
+     "XXXXXXX",
+     "XX.X.XX",
+     "XXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX...XX",
+     ".X...X.",
+     "XX.X.XX",
+     ".X...X.",
+     "XX...XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-471",
+  "name": "Ahornpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XXXX.X",
+     "XXXXXXXX",
+     "X.X..X.X",
+     ".XXXXXX.",
+     "X.X..X.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..XXXX..",
+     "XXXXXXXX",
+     "X......X",
+     ".XXXXXX.",
+     "X......X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "..XXXX..",
+     "XXXXXXXX",
+     "X......X",
+     ".XXXXXX.",
+     "X......X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "........",
+     "XXX..XXX",
+     "X......X",
+     "...XX...",
+     "X......X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "........",
+     "XXX..XXX",
+     "X......X",
+     "...XX...",
+     "X......X"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-473",
+  "name": "Wolkenpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXX..XXX",
+     "XX.XX.XX",
+     "XXX..XXX",
+     "XXXXXXXX",
+     "XXX..XXX",
+     "XX.XX.XX",
+     "XXX..XXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".X....X.",
+     "...XX...",
+     "XXX..XXX",
+     "X..XX..X",
+     "XXX..XXX",
+     "...XX...",
+     ".X....X."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-474",
+  "name": "Glockenturm",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X....X",
+     ".XXXX.",
+     "XX..XX",
+     ".X..X.",
+     "X....X",
+     ".X..X.",
+     "XX..XX",
+     ".XXXX.",
+     "X....X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X....X",
+     ".XXXX.",
+     "......",
+     "......",
+     "......",
+     "......",
+     "......",
+     ".XXXX.",
+     "X....X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X....X",
+     ".XXXX.",
+     "......",
+     "......",
+     "......",
+     "......",
+     "......",
+     ".XXXX.",
+     "X....X"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-475",
+  "name": "Bergkloster",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "X.XX.X",
+     "XXXXXX",
+     "X.XX.X",
+     "XXXXXX",
+     "XXXXXX",
+     ".XXXX.",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "X.XX.X",
+     "XXXXXX",
+     "X.XX.X",
+     "XXXXXX",
+     ".XXXX.",
+     ".XXXX.",
+     "XXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-477",
+  "name": "Glockenturm",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXXX.",
+     "XXXXXX",
+     "XXXXXX",
+     ".XXXX.",
+     ".XXXX.",
+     "XXXXXX",
+     "XXXXXX",
+     ".XXXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".XXXX.",
+     "XXXXXX",
+     "XXXXXX",
+     ".XXXX.",
+     ".XXXX.",
+     "XXXXXX",
+     "XXXXXX",
+     ".XXXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     ".....",
+     ".X.X.",
+     ".....",
+     ".....",
+     "....."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-478",
+  "name": "Pflaumenblüte",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXX..XXX",
+     "XXXXXXXX",
+     "X.XXXX.X",
+     "XX.XX.XX",
+     "XXXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX....XX",
+     "XXXXXXXX",
+     "..XXXX..",
+     ".X....X.",
+     "X.X..X.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".X....X.",
+     "XXXXXXXX",
+     "..X..X..",
+     ".X....X.",
+     "X.X..X.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".X....X.",
+     ".XXXXXX.",
+     "........",
+     ".X....X.",
+     "X.X..X.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-479",
+  "name": "Ahornpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XX....XX",
+     "XX.XX.XX",
+     "XXXXXXXX",
+     ".XX..XX.",
+     ".XX..XX.",
+     "XXXXXXXX",
+     "XX.XX.XX",
+     "XX....XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XX....XX",
+     "X......X",
+     "........",
+     "..X..X..",
+     "..X..X..",
+     "........",
+     "X......X",
+     "XX....XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X....X.",
+     "X......X",
+     "........",
+     "..X..X..",
+     "..X..X..",
+     "........",
+     "X......X",
+     ".X....X."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X....X.",
+     "X......X",
+     "........",
+     "..X..X..",
+     "..X..X..",
+     "........",
+     "X......X",
+     ".X....X."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-481",
+  "name": "Teegarten",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XX.XX.",
+     ".XXXXX.",
+     "X.....X",
+     "X..X..X",
+     ".XX.XX.",
+     ".XXXXX.",
+     "XXX.XXX",
+     "XXX.XXX",
+     "X.X.X.X"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X..X.",
+     "......",
+     "......",
+     "......",
+     ".X..X.",
+     ".X..X.",
+     "XX..XX",
+     "......"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".X..X.",
+     "......",
+     "......",
+     "......",
+     ".X..X.",
+     ".X..X.",
+     "XX..XX",
+     "......"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".X..X.",
+     "......",
+     "......",
+     "......",
+     ".X..X.",
+     ".X..X.",
+     "XX..XX",
+     "......"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".X..X.",
+     "......",
+     "......",
+     "......",
+     ".X..X.",
+     ".X..X.",
+     ".X..X.",
+     "......"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-482",
+  "name": "Glockenturm",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     ".XXX.",
+     "XX.XX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XX.XX",
+     ".XXX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".XXX.",
+     "XX.XX",
+     "XXXXX",
+     "XXXXX",
+     "XXXXX",
+     "XX.XX",
+     ".XXX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".....",
+     "X...X",
+     "X.X.X",
+     "XX.XX",
+     "X.X.X",
+     "X...X",
+     "....."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".....",
+     ".....",
+     "X...X",
+     "XX.XX",
+     "X...X",
+     ".....",
+     "....."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-483",
+  "name": "Ahornpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XXXX.X",
+     "XXXXXXXX",
+     ".X....X.",
+     "XXXXXXXX",
+     ".X.XX.X.",
+     ".XXXXXX.",
+     "X.XXXX.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X.XXXX.X",
+     "XXXXXXXX",
+     ".X....X.",
+     "XXXXXXXX",
+     ".X.XX.X.",
+     ".X....X.",
+     "X.X..X.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "..XXX..",
+     ".......",
+     ".......",
+     "...X...",
+     ".......",
+     "......."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-485",
+  "name": "Bambushain",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XX.X.XX",
+     "XXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX.X.XX",
+     "XXXXXXX",
+     ".X...X.",
+     "XXXXXXX",
+     "XX.X.XX",
+     ".XXXXX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X.....X",
+     "XXX.XXX",
+     ".......",
+     "XXX.XXX",
+     "XX...XX",
+     ".XXXXX."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-486",
+  "name": "Steinlaterne",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XXX.X",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "X.XXX.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "..XX..",
+     "XXXXXX",
+     "XXXXXX",
+     "XXXXXX",
+     "..XX.."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "......",
+     "XX..XX",
+     "XX..XX",
+     "XX..XX",
+     "......"
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     ".....",
+     "X...X",
+     "X...X",
+     "....."
+    ],
+    "dx": 3,
+    "dy": 3
+   },
+   {
+    "rows": [
+     ".....",
+     "X...X",
+     "X...X",
+     "....."
+    ],
+    "dx": 3,
+    "dy": 3
+   }
+  ]
+ },
+ {
+  "id": "gen-487",
+  "name": "Kirschblüte",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XXXX.X",
+     "X......X",
+     "XXXXXXXX",
+     "X.XXXX.X",
+     "XXX..XXX",
+     "XXXXXXXX",
+     "X......X",
+     "XX....XX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     ".......",
+     "..XXX..",
+     ".......",
+     "XX...XX",
+     ".......",
+     "......."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-489",
+  "name": "Kranichnest",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "X.XXX.X",
+     "X.XXX.X",
+     "XXXXXXX",
+     ".XXXXX.",
+     "XXXXXXX",
+     "X.XXX.X",
+     "X.XXX.X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X..X..X",
+     "..XXX..",
+     ".XXXXX.",
+     ".X.X.X.",
+     ".XXXXX.",
+     "..XXX..",
+     "X..X..X"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "...X...",
+     "...X...",
+     "..X.X..",
+     ".......",
+     "..X.X..",
+     "...X...",
+     "...X..."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     ".......",
+     "...X...",
+     "..X.X..",
+     ".......",
+     "..X.X..",
+     "...X...",
+     "......."
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-490",
+  "name": "Jadeterrasse",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XX.XXX.XX",
+     "XX.XXX.XX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-491",
+  "name": "Bambushain",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "..XX.XX..",
+     ".X.XXX.X.",
+     "XXX...XXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXX...XXX",
+     ".X.XXX.X.",
+     "..XX.XX.."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "........",
+     "........",
+     "X......X",
+     "XXXXXXXX",
+     "X......X",
+     "........",
+     "........"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "........",
+     "........",
+     "X......X",
+     "X.XXXX.X",
+     "X......X",
+     "........",
+     "........"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-493",
+  "name": "Morgennebel",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXX..XXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XX.XX.XX",
+     "X.XXXX.X",
+     ".XXXXXX."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "XX.XX.XX",
+     "..X..X..",
+     "XXXXXXXX",
+     "X.XXXX.X",
+     "X......X",
+     "..X..X..",
+     "..XXXX.."
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X..XX..X",
+     "..X..X..",
+     "X.X..X.X",
+     "X..XX..X",
+     "........",
+     "........",
+     "..X..X.."
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-494",
+  "name": "Ahornpfad",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XX.X.XX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "..XX..",
+     "..XX..",
+     ".XXXX.",
+     "XXXXXX",
+     "X....X",
+     "......",
+     "XXXXXX"
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
+ },
+ {
+  "id": "gen-495",
+  "name": "Pflaumenblüte",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXX..XXX",
+     "XXXXXXXX",
+     ".XX..XX.",
+     "XXXXXXXX",
+     "XX.XX.XX",
+     "X.XXXX.X",
+     "XXX..XXX",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     ".X....X.",
+     "..XXXX..",
+     ".XX..XX.",
+     "..XXXX..",
+     "...XX...",
+     "..XXXX..",
+     "XX....XX",
+     "XXXXXXXX"
+    ],
+    "dx": 0,
+    "dy": 0
+   }
+  ]
+ },
+ {
+  "id": "gen-497",
+  "name": "Lotusblatt",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX",
+     "XXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "..XXX..",
+     "..XXX..",
+     "X.XXX.X",
+     ".XXXXX.",
+     ".X.X.X.",
+     "X.X.X.X",
+     "XXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "...X...",
+     "...X...",
+     "X.XXX.X",
+     ".X.X.X.",
+     ".X.X.X.",
+     "X.X.X.X",
+     "XXXXXXX"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-498",
+  "name": "Seerosenteich",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX",
+     "XXXXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXX.XXXX",
+     "XX.X.X.XX",
+     ".XX...XX.",
+     "XXX.X.XXX",
+     "X...X...X",
+     "XX.X.X.XX"
+    ],
+    "dx": 0,
+    "dy": 0
+   },
+   {
+    "rows": [
+     "X......X",
+     "........",
+     "........",
+     "........",
+     "........"
+    ],
+    "dx": 1,
+    "dy": 1
+   }
+  ]
+ },
+ {
+  "id": "gen-499",
+  "name": "Seerosenteich",
+  "layers": [
+   {
+    "rows": [
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX",
+     "XXXXXXX"
+    ]
+   },
+   {
+    "rows": [
+     "XXXXXX",
+     "XXXXXX",
+     "..XX..",
+     "XXXXXX",
+     ".XXXX.",
+     "XXXXXX",
+     ".XXXX."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "XX..XX",
+     "XXXXXX",
+     "..XX..",
+     "..XX..",
+     ".XXXX.",
+     "XX..XX",
+     ".X..X."
+    ],
+    "dx": 1,
+    "dy": 1
+   },
+   {
+    "rows": [
+     "X...X",
+     "..X..",
+     "..X..",
+     "..X..",
+     ".....",
+     "....."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "X...X",
+     "..X..",
+     "..X..",
+     "..X..",
+     ".....",
+     "....."
+    ],
+    "dx": 2,
+    "dy": 2
+   },
+   {
+    "rows": [
+     "X...X",
+     "..X..",
+     ".....",
+     "..X..",
+     ".....",
+     "....."
+    ],
+    "dx": 2,
+    "dy": 2
+   }
+  ]
  }
 ]

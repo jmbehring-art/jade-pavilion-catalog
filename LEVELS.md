@@ -206,6 +206,306 @@ Erzeugt mit tools/build_levels.ts im Spiel-Repo. Quote = Erfolgsquote eines simu
 | 198 | gen-198 | 142 | Blumen, Winde, Zeichen, Drachen, Kreise, Bambus, Jahreszeiten (36) | lock 4, coin 2, seal 4 | leicht | 47 % |
 | 199 | gen-199 | 136 | Kreise, Blumen, Bambus, Drachen, Zeichen, Jahreszeiten, Winde (36) | hidden 13, crane 3, chain 5, coin 2, seal 4 | schwer | 20 % |
 | 200 | laterne | 62 | Bambus, Winde, Kreise, Drachen, Zeichen, Jahreszeiten (21) | hidden 6, lock 2, crane 1, chain 2, seal 2 | leicht | 93 % |
+| 201 | gen-201 | 132 | Kreise, Zeichen, Bambus, Winde, Drachen, Blumen, Jahreszeiten (36) | lock 4, coin 2, seal 4 | mittel | 50 % |
+| 202 | gen-202 | 114 | Zeichen, Drachen, Kreise, Winde, Bambus, Jahreszeiten, Blumen (36) | coin 2, seal 3 | mittel | 57 % |
+| 203 | gen-203 | 124 | Drachen, Kreise, Winde, Zeichen, Bambus, Blumen, Jahreszeiten (36) | hidden 12, lock 4, crane 3, chain 5, seal 4 | schwer | 13 % |
+| 204 | tuerme | 48 | Winde, Kreise, Bambus, Drachen, Zeichen, Jahreszeiten (18) | hidden 4, lock 1, crane 1, chain 2, seal 1 | leicht | 83 % |
+| 205 | gen-205 | 140 | Bambus, Kreise, Winde, Zeichen, Drachen, Jahreszeiten, Blumen (36) | coin 2, seal 4 | mittel | 27 % |
+| 206 | gen-206 | 140 | Bambus, Winde, Zeichen, Kreise, Drachen, Blumen, Jahreszeiten (36) | hidden 14, crane 3, chain 5, seal 4 | schwer | 10 % |
+| 207 | gen-207 | 138 | Zeichen, Kreise, Bambus, Jahreszeiten, Winde, Drachen, Blumen (36) | hidden 13, lock 4, crane 3, chain 5, seal 4 | mittel | 60 % |
+| 208 | tuerme | 48 | Bambus, Winde, Kreise, Drachen, Zeichen, Jahreszeiten (16) | lock 1, seal 1 | leicht | 87 % |
+| 209 | gen-209 | 110 | Zeichen, Bambus, Winde, Jahreszeiten, Kreise, Blumen, Drachen (36) | hidden 11, crane 2, chain 4, coin 2, seal 3 | schwer | 13 % |
+| 210 | gen-210 | 102 | Bambus, Zeichen, Drachen, Winde, Jahreszeiten, Kreise, Blumen (35) | hidden 10, lock 3, crane 2, chain 4, seal 3 | leicht | 60 % |
+| 211 | gen-211 | 122 | Bambus, Winde, Zeichen, Kreise, Drachen, Blumen, Jahreszeiten (36) | lock 4, coin 2, seal 4 | mittel | 77 % |
+| 212 | lotus | 58 | Kreise, Jahreszeiten, Bambus, Drachen, Winde, Zeichen (25) | coin 1, seal 1 | mittel | 60 % |
+| 213 | gen-213 | 108 | Zeichen, Bambus, Winde, Kreise, Blumen, Drachen, Jahreszeiten (36) | hidden 10, lock 3, crane 2, chain 4, seal 3 | schwer | 30 % |
+| 214 | gen-214 | 112 | Blumen, Kreise, Bambus, Zeichen, Winde, Jahreszeiten, Drachen (36) | hidden 11, lock 3, crane 2, chain 4, coin 2, seal 3 | leicht | 77 % |
+| 215 | gen-215 | 118 | Kreise, Bambus, Zeichen, Jahreszeiten, Drachen, Winde, Blumen (36) | coin 2, seal 3 | mittel | 27 % |
+| 216 | drache | 50 | Jahreszeiten, Bambus, Winde, Blumen, Kreise, Drachen, Zeichen (25) | hidden 5, crane 1, chain 2, seal 1 | schwer | 43 % |
+| 217 | gen-217 | 134 | Bambus, Kreise, Winde, Zeichen, Drachen, Jahreszeiten, Blumen (36) | hidden 13, lock 4, crane 3, chain 5, seal 4 | mittel | 30 % |
+| 218 | gen-218 | 146 | Blumen, Kreise, Winde, Zeichen, Bambus, Drachen, Jahreszeiten (36) | lock 4, coin 2, seal 4 | leicht | 20 % |
+| 219 | gen-219 | 146 | Bambus, Drachen, Zeichen, Kreise, Winde, Blumen, Jahreszeiten (36) | hidden 14, crane 3, chain 6, coin 2, seal 4 | schwer | 13 % |
+| 220 | tuerme | 48 | Zeichen, Winde, Bambus, Blumen, Kreise, Jahreszeiten (17) | hidden 4, lock 1, crane 1, chain 2, seal 1 | leicht | 90 % |
+| 221 | gen-221 | 140 | Drachen, Bambus, Winde, Kreise, Zeichen, Jahreszeiten, Blumen (36) | lock 4, coin 2, seal 4 | mittel | 47 % |
+| 222 | gen-222 | 118 | Bambus, Kreise, Winde, Blumen, Zeichen, Drachen, Jahreszeiten (36) | coin 2, seal 3 | mittel | 47 % |
+| 223 | gen-223 | 132 | Bambus, Drachen, Zeichen, Winde, Kreise, Jahreszeiten, Blumen (36) | hidden 13, lock 4, crane 3, chain 5, seal 4 | schwer | 20 % |
+| 224 | drache | 50 | Zeichen, Blumen, Kreise, Bambus, Winde, Jahreszeiten, Drachen (19) | hidden 5, lock 1, crane 1, chain 2, coin 1, seal 1 | leicht | 93 % |
+| 225 | gen-225 | 106 | Zeichen, Bambus, Kreise, Drachen, Winde, Blumen, Jahreszeiten (36) | coin 2, seal 3 | mittel | 50 % |
+| 226 | gen-226 | 138 | Bambus, Kreise, Drachen, Winde, Zeichen, Blumen, Jahreszeiten (36) | hidden 13, crane 3, chain 5, seal 4 | schwer | 10 % |
+| 227 | gen-227 | 128 | Zeichen, Kreise, Bambus, Blumen, Winde, Drachen, Jahreszeiten (36) | hidden 12, lock 4, crane 3, chain 5, seal 4 | mittel | 20 % |
+| 228 | laterne | 62 | Zeichen, Bambus, Winde, Kreise, Drachen, Blumen (23) | lock 2, coin 1, seal 2 | leicht | 90 % |
+| 229 | gen-229 | 134 | Drachen, Kreise, Bambus, Winde, Zeichen, Blumen, Jahreszeiten (36) | hidden 13, crane 3, chain 5, coin 2, seal 4 | schwer | 13 % |
+| 230 | gen-230 | 106 | Drachen, Zeichen, Winde, Bambus, Blumen, Kreise, Jahreszeiten (36) | hidden 10, lock 3, crane 2, chain 4, seal 3 | leicht | 67 % |
+| 231 | gen-231 | 110 | Zeichen, Bambus, Kreise, Drachen, Winde, Jahreszeiten, Blumen (36) | lock 3, coin 2, seal 3 | mittel | 50 % |
+| 232 | tuerme | 48 | Kreise, Zeichen, Drachen, Blumen, Bambus, Winde (21) | seal 1 | mittel | 57 % |
+| 233 | gen-233 | 150 | Zeichen, Winde, Drachen, Kreise, Bambus, Blumen, Jahreszeiten (36) | hidden 15, lock 5, crane 3, chain 6, seal 5 | schwer | 17 % |
+| 234 | gen-234 | 106 | Bambus, Kreise, Jahreszeiten, Winde, Drachen, Zeichen, Blumen (36) | hidden 10, lock 3, crane 2, chain 4, coin 2, seal 3 | leicht | 80 % |
+| 235 | gen-235 | 118 | Zeichen, Kreise, Bambus, Winde, Jahreszeiten, Drachen, Blumen (36) | coin 2, seal 3 | mittel | 67 % |
+| 236 | pagode | 70 | Bambus, Drachen, Zeichen, Winde, Kreise, Jahreszeiten, Blumen (36) | hidden 7, crane 1, chain 2, seal 2 | schwer | 40 % |
+| 237 | gen-237 | 118 | Zeichen, Kreise, Bambus, Winde, Drachen, Blumen, Jahreszeiten (36) | hidden 11, lock 3, crane 2, chain 4, seal 3 | mittel | 23 % |
+| 238 | gen-238 | 110 | Winde, Kreise, Zeichen, Drachen, Bambus, Blumen, Jahreszeiten (36) | lock 3, coin 2, seal 3 | leicht | 53 % |
+| 239 | gen-239 | 138 | Drachen, Blumen, Zeichen, Kreise, Bambus, Winde, Jahreszeiten (36) | hidden 13, crane 3, chain 5, coin 2, seal 4 | schwer | 13 % |
+| 240 | pagode | 70 | Zeichen, Jahreszeiten, Blumen, Drachen, Kreise, Bambus, Winde (24) | hidden 7, lock 2, crane 1, chain 2, seal 2 | leicht | 87 % |
+| 241 | gen-241 | 106 | Kreise, Winde, Zeichen, Bambus, Jahreszeiten, Drachen, Blumen (36) | lock 3, coin 2, seal 3 | mittel | 57 % |
+| 242 | gen-242 | 128 | Jahreszeiten, Kreise, Blumen, Bambus, Drachen, Zeichen, Winde (36) | coin 2, seal 4 | mittel | 50 % |
+| 243 | gen-243 | 144 | Bambus, Kreise, Zeichen, Jahreszeiten, Drachen, Winde, Blumen (36) | hidden 14, lock 4, crane 3, chain 6, seal 4 | schwer | 7 % |
+| 244 | drache | 50 | Winde, Kreise, Jahreszeiten, Bambus, Blumen, Drachen, Zeichen (18) | hidden 5, lock 1, crane 1, chain 2, coin 1, seal 1 | leicht | 87 % |
+| 245 | gen-245 | 150 | Kreise, Zeichen, Drachen, Winde, Bambus, Jahreszeiten, Blumen (36) | coin 2, seal 5 | mittel | 30 % |
+| 246 | gen-246 | 136 | Kreise, Zeichen, Bambus, Drachen, Winde, Blumen, Jahreszeiten (36) | hidden 13, crane 3, chain 5, seal 4 | schwer | 13 % |
+| 247 | gen-247 | 134 | Bambus, Winde, Zeichen, Drachen, Kreise, Jahreszeiten, Blumen (36) | hidden 13, lock 4, crane 3, chain 5, seal 4 | mittel | 50 % |
+| 248 | treppe | 60 | Jahreszeiten, Bambus, Zeichen, Winde, Kreise, Drachen, Blumen (22) | lock 2, coin 1, seal 2 | leicht | 80 % |
+| 249 | gen-249 | 140 | Drachen, Bambus, Kreise, Winde, Jahreszeiten, Zeichen, Blumen (36) | hidden 14, crane 3, chain 5, coin 2, seal 4 | schwer | 23 % |
+| 250 | gen-250 | 108 | Zeichen, Bambus, Kreise, Winde, Blumen, Jahreszeiten, Drachen (36) | hidden 10, lock 3, crane 2, chain 4, seal 3 | leicht | 47 % |
+| 251 | gen-251 | 140 | Zeichen, Bambus, Kreise, Winde, Drachen, Blumen, Jahreszeiten (36) | lock 4, coin 2, seal 4 | mittel | 40 % |
+| 252 | lotus | 58 | Kreise, Winde, Bambus, Zeichen, Drachen, Jahreszeiten (24) | coin 1, seal 1 | mittel | 60 % |
+| 253 | gen-253 | 142 | Winde, Kreise, Bambus, Drachen, Zeichen, Blumen, Jahreszeiten (36) | hidden 14, lock 4, crane 3, chain 5, seal 4 | schwer | 10 % |
+| 254 | gen-254 | 124 | Drachen, Winde, Kreise, Bambus, Zeichen, Jahreszeiten, Blumen (36) | hidden 12, lock 4, crane 3, chain 5, coin 2, seal 4 | leicht | 53 % |
+| 255 | gen-255 | 104 | Drachen, Kreise, Winde, Bambus, Zeichen, Jahreszeiten, Blumen (36) | coin 2, seal 3 | mittel | 47 % |
+| 256 | tuerme | 48 | Winde, Drachen, Zeichen, Kreise, Bambus, Blumen, Jahreszeiten (25) | hidden 4, crane 1, chain 2, seal 1 | schwer | 17 % |
+| 257 | gen-257 | 150 | Winde, Kreise, Bambus, Blumen, Zeichen, Drachen, Jahreszeiten (36) | hidden 15, lock 5, crane 3, chain 6, seal 5 | mittel | 17 % |
+| 258 | gen-258 | 122 | Zeichen, Bambus, Drachen, Blumen, Kreise, Winde, Jahreszeiten (36) | lock 4, coin 2, seal 4 | leicht | 73 % |
+| 259 | gen-259 | 144 | Zeichen, Kreise, Bambus, Drachen, Jahreszeiten, Winde, Blumen (36) | hidden 14, crane 3, chain 6, coin 2, seal 4 | schwer | 40 % |
+| 260 | laterne | 62 | Bambus, Winde, Drachen, Zeichen, Kreise, Blumen (21) | hidden 6, lock 2, crane 1, chain 2, seal 2 | leicht | 90 % |
+| 261 | gen-261 | 148 | Jahreszeiten, Bambus, Kreise, Zeichen, Drachen, Winde, Blumen (36) | lock 4, coin 2, seal 4 | mittel | 13 % |
+| 262 | gen-262 | 122 | Bambus, Kreise, Zeichen, Winde, Drachen, Blumen, Jahreszeiten (36) | coin 2, seal 4 | mittel | 57 % |
+| 263 | gen-263 | 142 | Bambus, Blumen, Kreise, Zeichen, Winde, Jahreszeiten, Drachen (36) | hidden 14, lock 4, crane 3, chain 5, seal 4 | schwer | 23 % |
+| 264 | laterne | 62 | Blumen, Kreise, Zeichen, Bambus, Drachen (21) | hidden 6, lock 2, crane 1, chain 2, coin 1, seal 2 | leicht | 83 % |
+| 265 | gen-265 | 120 | Blumen, Jahreszeiten, Kreise, Zeichen, Drachen, Bambus, Winde (36) | coin 2, seal 4 | mittel | 47 % |
+| 266 | gen-266 | 136 | Zeichen, Kreise, Jahreszeiten, Winde, Drachen, Bambus, Blumen (36) | hidden 13, crane 3, chain 5, seal 4 | schwer | 3 % |
+| 267 | gen-267 | 138 | Bambus, Kreise, Zeichen, Winde, Drachen, Jahreszeiten, Blumen (36) | hidden 13, lock 4, crane 3, chain 5, seal 4 | mittel | 23 % |
+| 268 | lotus | 58 | Kreise, Bambus, Winde, Zeichen, Drachen, Blumen (21) | lock 1, coin 1, seal 1 | leicht | 90 % |
+| 269 | gen-269 | 130 | Bambus, Zeichen, Drachen, Kreise, Blumen, Jahreszeiten, Winde (36) | hidden 13, crane 3, chain 5, coin 2, seal 4 | schwer | 13 % |
+| 270 | gen-270 | 116 | Zeichen, Kreise, Blumen, Winde, Bambus, Drachen, Jahreszeiten (36) | hidden 11, lock 3, crane 2, chain 4, seal 3 | leicht | 40 % |
+| 271 | gen-271 | 150 | Bambus, Zeichen, Kreise, Jahreszeiten, Drachen, Winde, Blumen (36) | lock 5, coin 2, seal 5 | mittel | 37 % |
+| 272 | tuerme | 48 | Zeichen, Jahreszeiten, Kreise, Blumen, Winde, Bambus, Drachen (20) | seal 1 | mittel | 73 % |
+| 273 | gen-273 | 150 | Drachen, Bambus, Kreise, Zeichen, Winde, Jahreszeiten, Blumen (36) | hidden 15, lock 5, crane 3, chain 6, seal 5 | schwer | 10 % |
+| 274 | gen-274 | 110 | Zeichen, Bambus, Drachen, Kreise, Winde, Jahreszeiten, Blumen (36) | hidden 11, lock 3, crane 2, chain 4, coin 2, seal 3 | leicht | 77 % |
+| 275 | gen-275 | 142 | Winde, Bambus, Kreise, Zeichen, Drachen, Jahreszeiten, Blumen (36) | coin 2, seal 4 | mittel | 40 % |
+| 276 | pagode | 70 | Bambus, Jahreszeiten, Zeichen, Kreise, Winde, Drachen, Blumen (35) | hidden 7, crane 1, chain 2, seal 2 | schwer | 17 % |
+| 277 | gen-277 | 142 | Winde, Bambus, Zeichen, Kreise, Drachen, Jahreszeiten, Blumen (36) | hidden 14, lock 4, crane 3, chain 5, seal 4 | mittel | 17 % |
+| 278 | gen-278 | 110 | Bambus, Winde, Zeichen, Kreise, Drachen, Jahreszeiten, Blumen (36) | lock 3, coin 2, seal 3 | leicht | 80 % |
+| 279 | gen-279 | 146 | Winde, Zeichen, Drachen, Bambus, Kreise, Jahreszeiten, Blumen (36) | hidden 14, crane 3, chain 6, coin 2, seal 4 | schwer | 23 % |
+| 280 | tuerme | 48 | Kreise, Zeichen, Winde, Blumen, Bambus, Drachen (18) | hidden 4, lock 1, crane 1, chain 2, seal 1 | leicht | 100 % |
+| 281 | gen-281 | 146 | Bambus, Winde, Zeichen, Kreise, Drachen, Jahreszeiten, Blumen (36) | lock 4, coin 2, seal 4 | mittel | 43 % |
+| 282 | gen-282 | 130 | Kreise, Zeichen, Bambus, Winde, Drachen, Blumen, Jahreszeiten (36) | coin 2, seal 4 | mittel | 53 % |
+| 283 | gen-283 | 146 | Bambus, Zeichen, Drachen, Kreise, Winde, Blumen, Jahreszeiten (36) | hidden 14, lock 4, crane 3, chain 6, seal 4 | schwer | 13 % |
+| 284 | laterne | 62 | Kreise, Winde, Blumen, Bambus, Drachen, Zeichen, Jahreszeiten (21) | hidden 6, lock 2, crane 1, chain 2, coin 1, seal 2 | leicht | 97 % |
+| 285 | gen-285 | 144 | Kreise, Zeichen, Jahreszeiten, Drachen, Bambus, Winde, Blumen (36) | coin 2, seal 4 | mittel | 30 % |
+| 286 | gen-286 | 136 | Winde, Bambus, Blumen, Zeichen, Kreise, Drachen, Jahreszeiten (36) | hidden 13, crane 3, chain 5, seal 4 | schwer | 17 % |
+| 287 | gen-287 | 150 | Kreise, Zeichen, Winde, Drachen, Bambus, Jahreszeiten, Blumen (36) | hidden 15, lock 5, crane 3, chain 6, seal 5 | mittel | 17 % |
+| 288 | treppe | 60 | Zeichen, Kreise, Winde, Bambus, Drachen, Blumen, Jahreszeiten (21) | lock 2, coin 1, seal 2 | leicht | 100 % |
+| 289 | gen-289 | 140 | Zeichen, Kreise, Bambus, Winde, Blumen, Drachen, Jahreszeiten (36) | hidden 14, crane 3, chain 5, coin 2, seal 4 | schwer | 17 % |
+| 290 | gen-290 | 108 | Bambus, Kreise, Winde, Drachen, Zeichen, Jahreszeiten, Blumen (36) | hidden 10, lock 3, crane 2, chain 4, seal 3 | leicht | 63 % |
+| 291 | gen-291 | 150 | Bambus, Kreise, Zeichen, Winde, Blumen, Drachen, Jahreszeiten (36) | lock 5, coin 2, seal 5 | mittel | 13 % |
+| 292 | tuerme | 48 | Kreise, Blumen, Drachen, Winde, Bambus, Zeichen, Jahreszeiten (21) | seal 1 | mittel | 77 % |
+| 293 | gen-293 | 130 | Zeichen, Bambus, Blumen, Winde, Kreise, Drachen, Jahreszeiten (36) | hidden 13, lock 4, crane 3, chain 5, seal 4 | schwer | 13 % |
+| 294 | gen-294 | 116 | Winde, Blumen, Bambus, Kreise, Zeichen, Drachen, Jahreszeiten (36) | hidden 11, lock 3, crane 2, chain 4, coin 2, seal 3 | leicht | 70 % |
+| 295 | gen-295 | 142 | Zeichen, Kreise, Bambus, Drachen, Winde, Jahreszeiten, Blumen (36) | coin 2, seal 4 | mittel | 40 % |
+| 296 | laterne | 62 | Jahreszeiten, Bambus, Zeichen, Kreise, Drachen, Winde, Blumen (31) | hidden 6, crane 1, chain 2, seal 2 | schwer | 53 % |
+| 297 | gen-297 | 136 | Bambus, Jahreszeiten, Zeichen, Kreise, Drachen, Blumen, Winde (36) | hidden 13, lock 4, crane 3, chain 5, seal 4 | mittel | 23 % |
+| 298 | gen-298 | 112 | Zeichen, Kreise, Bambus, Winde, Drachen, Jahreszeiten, Blumen (36) | lock 3, coin 2, seal 3 | leicht | 80 % |
+| 299 | gen-299 | 148 | Bambus, Winde, Zeichen, Kreise, Drachen, Jahreszeiten, Blumen (36) | hidden 14, crane 3, chain 6, coin 2, seal 4 | schwer | 27 % |
+| 300 | tuerme | 48 | Kreise, Bambus, Zeichen, Blumen, Winde, Jahreszeiten, Drachen (18) | hidden 4, lock 1, crane 1, chain 2, seal 1 | leicht | 90 % |
+| 301 | gen-301 | 148 | Bambus, Winde, Zeichen, Kreise, Drachen, Blumen, Jahreszeiten (36) | lock 4, coin 2, seal 4 | mittel | 37 % |
+| 302 | gen-302 | 118 | Bambus, Winde, Zeichen, Kreise, Blumen, Jahreszeiten, Drachen (36) | coin 2, seal 3 | mittel | 53 % |
+| 303 | gen-303 | 136 | Blumen, Zeichen, Kreise, Winde, Bambus, Drachen, Jahreszeiten (36) | hidden 13, lock 4, crane 3, chain 5, seal 4 | schwer | 13 % |
+| 304 | lotus | 58 | Winde, Kreise, Bambus, Zeichen, Drachen (20) | hidden 5, lock 1, crane 1, chain 2, coin 1, seal 1 | leicht | 97 % |
+| 305 | gen-305 | 138 | Bambus, Drachen, Blumen, Zeichen, Kreise, Winde, Jahreszeiten (36) | coin 2, seal 4 | mittel | 43 % |
+| 306 | gen-306 | 140 | Kreise, Zeichen, Drachen, Bambus, Jahreszeiten, Blumen, Winde (36) | hidden 14, crane 3, chain 5, seal 4 | schwer | 7 % |
+| 307 | gen-307 | 138 | Winde, Bambus, Kreise, Drachen, Zeichen, Jahreszeiten, Blumen (36) | hidden 13, lock 4, crane 3, chain 5, seal 4 | mittel | 20 % |
+| 308 | drache | 50 | Kreise, Zeichen, Bambus, Winde, Blumen, Drachen (17) | lock 1, coin 1, seal 1 | leicht | 83 % |
+| 309 | gen-309 | 136 | Kreise, Winde, Zeichen, Bambus, Drachen, Blumen, Jahreszeiten (36) | hidden 13, crane 3, chain 5, coin 2, seal 4 | schwer | 13 % |
+| 310 | gen-310 | 116 | Kreise, Bambus, Zeichen, Winde, Drachen, Blumen, Jahreszeiten (36) | hidden 11, lock 3, crane 2, chain 4, seal 3 | leicht | 33 % |
+| 311 | gen-311 | 136 | Zeichen, Drachen, Kreise, Bambus, Blumen, Winde, Jahreszeiten (36) | lock 4, coin 2, seal 4 | mittel | 57 % |
+| 312 | tuerme | 48 | Zeichen, Drachen, Kreise, Bambus, Winde (21) | seal 1 | mittel | 77 % |
+| 313 | gen-313 | 140 | Bambus, Winde, Kreise, Zeichen, Blumen, Drachen, Jahreszeiten (36) | hidden 14, lock 4, crane 3, chain 5, seal 4 | schwer | 13 % |
+| 314 | gen-314 | 108 | Bambus, Winde, Zeichen, Kreise, Blumen, Drachen, Jahreszeiten (36) | hidden 10, lock 3, crane 2, chain 4, coin 2, seal 3 | leicht | 80 % |
+| 315 | gen-315 | 132 | Winde, Kreise, Zeichen, Drachen, Bambus, Blumen, Jahreszeiten (36) | coin 2, seal 4 | mittel | 60 % |
+| 316 | pagode | 70 | Zeichen, Blumen, Bambus, Kreise, Winde, Drachen, Jahreszeiten (35) | hidden 7, crane 1, chain 2, seal 2 | schwer | 30 % |
+| 317 | gen-317 | 136 | Zeichen, Bambus, Kreise, Drachen, Winde, Blumen, Jahreszeiten (36) | hidden 13, lock 4, crane 3, chain 5, seal 4 | mittel | 27 % |
+| 318 | gen-318 | 112 | Bambus, Kreise, Winde, Zeichen, Drachen, Blumen, Jahreszeiten (36) | lock 3, coin 2, seal 3 | leicht | 87 % |
+| 319 | gen-319 | 138 | Zeichen, Kreise, Winde, Bambus, Drachen, Jahreszeiten, Blumen (36) | hidden 13, crane 3, chain 5, coin 2, seal 4 | schwer | 13 % |
+| 320 | lotus | 58 | Bambus, Zeichen, Drachen, Winde, Kreise, Blumen, Jahreszeiten (21) | hidden 5, lock 1, crane 1, chain 2, seal 1 | leicht | 93 % |
+| 321 | gen-321 | 128 | Kreise, Bambus, Zeichen, Blumen, Winde, Drachen, Jahreszeiten (36) | lock 4, coin 2, seal 4 | mittel | 57 % |
+| 322 | gen-322 | 138 | Zeichen, Blumen, Kreise, Bambus, Winde, Drachen, Jahreszeiten (36) | coin 2, seal 4 | mittel | 53 % |
+| 323 | gen-323 | 140 | Winde, Blumen, Bambus, Drachen, Zeichen, Kreise, Jahreszeiten (36) | hidden 14, lock 4, crane 3, chain 5, seal 4 | schwer | 23 % |
+| 324 | laterne | 62 | Kreise, Zeichen, Bambus, Drachen, Jahreszeiten, Blumen (23) | hidden 6, lock 2, crane 1, chain 2, coin 1, seal 2 | leicht | 97 % |
+| 325 | gen-325 | 132 | Zeichen, Winde, Bambus, Kreise, Drachen, Jahreszeiten, Blumen (36) | coin 2, seal 4 | mittel | 47 % |
+| 326 | gen-326 | 142 | Blumen, Kreise, Winde, Zeichen, Bambus, Drachen, Jahreszeiten (36) | hidden 14, crane 3, chain 5, seal 4 | schwer | 17 % |
+| 327 | gen-327 | 118 | Zeichen, Drachen, Kreise, Bambus, Jahreszeiten, Blumen, Winde (36) | hidden 11, lock 3, crane 2, chain 4, seal 3 | mittel | 30 % |
+| 328 | laterne | 62 | Zeichen, Kreise, Winde, Drachen, Bambus, Blumen, Jahreszeiten (23) | lock 2, coin 1, seal 2 | leicht | 80 % |
+| 329 | gen-329 | 120 | Zeichen, Bambus, Winde, Kreise, Drachen, Jahreszeiten, Blumen (36) | hidden 12, crane 3, chain 5, coin 2, seal 4 | schwer | 37 % |
+| 330 | gen-330 | 140 | Bambus, Zeichen, Kreise, Winde, Blumen, Drachen, Jahreszeiten (36) | hidden 14, lock 4, crane 3, chain 5, seal 4 | leicht | 27 % |
+| 331 | gen-331 | 114 | Bambus, Winde, Kreise, Drachen, Zeichen, Blumen, Jahreszeiten (36) | lock 3, coin 2, seal 3 | mittel | 53 % |
+| 332 | drache | 50 | Bambus, Drachen, Zeichen, Winde, Kreise, Blumen (22) | coin 1, seal 1 | mittel | 77 % |
+| 333 | gen-333 | 146 | Bambus, Zeichen, Winde, Kreise, Drachen, Blumen, Jahreszeiten (36) | hidden 14, lock 4, crane 3, chain 6, seal 4 | schwer | 27 % |
+| 334 | gen-334 | 102 | Jahreszeiten, Winde, Zeichen, Bambus, Kreise, Blumen, Drachen (36) | hidden 10, lock 3, crane 2, chain 4, coin 2, seal 3 | leicht | 87 % |
+| 335 | gen-335 | 122 | Zeichen, Drachen, Bambus, Jahreszeiten, Winde, Kreise, Blumen (36) | coin 2, seal 4 | mittel | 53 % |
+| 336 | lotus | 58 | Winde, Bambus, Kreise, Zeichen, Drachen, Jahreszeiten (30) | hidden 5, crane 1, chain 2, seal 1 | schwer | 40 % |
+| 337 | gen-337 | 118 | Zeichen, Bambus, Winde, Kreise, Drachen, Jahreszeiten, Blumen (36) | hidden 11, lock 3, crane 2, chain 4, seal 3 | mittel | 57 % |
+| 338 | gen-338 | 110 | Kreise, Drachen, Bambus, Zeichen, Winde, Blumen, Jahreszeiten (36) | lock 3, coin 2, seal 3 | leicht | 73 % |
+| 339 | gen-339 | 146 | Bambus, Zeichen, Kreise, Drachen, Blumen, Winde, Jahreszeiten (36) | hidden 14, crane 3, chain 6, coin 2, seal 4 | schwer | 23 % |
+| 340 | laterne | 62 | Kreise, Bambus, Blumen, Zeichen, Winde, Drachen (21) | hidden 6, lock 2, crane 1, chain 2, seal 2 | leicht | 80 % |
+| 341 | gen-341 | 138 | Winde, Bambus, Kreise, Drachen, Zeichen, Jahreszeiten, Blumen (36) | lock 4, coin 2, seal 4 | mittel | 53 % |
+| 342 | gen-342 | 134 | Winde, Kreise, Zeichen, Drachen, Bambus, Blumen, Jahreszeiten (36) | coin 2, seal 4 | mittel | 60 % |
+| 343 | gen-343 | 148 | Bambus, Winde, Kreise, Jahreszeiten, Zeichen, Blumen, Drachen (36) | hidden 14, lock 4, crane 3, chain 6, seal 4 | schwer | 20 % |
+| 344 | laterne | 62 | Blumen, Drachen, Bambus, Zeichen, Jahreszeiten, Kreise, Winde (22) | hidden 6, lock 2, crane 1, chain 2, coin 1, seal 2 | leicht | 93 % |
+| 345 | gen-345 | 118 | Winde, Kreise, Zeichen, Drachen, Bambus, Jahreszeiten, Blumen (36) | coin 2, seal 3 | mittel | 60 % |
+| 346 | gen-346 | 140 | Bambus, Drachen, Zeichen, Blumen, Kreise, Jahreszeiten, Winde (36) | hidden 14, crane 3, chain 5, seal 4 | schwer | 20 % |
+| 347 | gen-347 | 126 | Zeichen, Winde, Bambus, Jahreszeiten, Drachen, Kreise, Blumen (36) | hidden 12, lock 4, crane 3, chain 5, seal 4 | mittel | 23 % |
+| 348 | drache | 50 | Drachen, Winde, Zeichen, Bambus, Kreise (18) | lock 1, coin 1, seal 1 | leicht | 100 % |
+| 349 | gen-349 | 146 | Bambus, Zeichen, Drachen, Winde, Kreise, Blumen, Jahreszeiten (36) | hidden 14, crane 3, chain 6, coin 2, seal 4 | schwer | 17 % |
+| 350 | gen-350 | 126 | Jahreszeiten, Drachen, Zeichen, Kreise, Bambus, Winde, Blumen (36) | hidden 12, lock 4, crane 3, chain 5, seal 4 | leicht | 27 % |
+| 351 | gen-351 | 112 | Bambus, Zeichen, Winde, Kreise, Jahreszeiten, Drachen, Blumen (36) | lock 3, coin 2, seal 3 | mittel | 70 % |
+| 352 | drache | 50 | Bambus, Winde, Drachen, Kreise, Zeichen (22) | coin 1, seal 1 | mittel | 63 % |
+| 353 | gen-353 | 126 | Kreise, Zeichen, Bambus, Drachen, Jahreszeiten, Winde, Blumen (36) | hidden 12, lock 4, crane 3, chain 5, seal 4 | schwer | 13 % |
+| 354 | gen-354 | 110 | Zeichen, Winde, Kreise, Bambus, Jahreszeiten, Drachen, Blumen (36) | hidden 11, lock 3, crane 2, chain 4, coin 2, seal 3 | leicht | 80 % |
+| 355 | gen-355 | 128 | Bambus, Kreise, Zeichen, Drachen, Winde, Blumen, Jahreszeiten (36) | coin 2, seal 4 | mittel | 47 % |
+| 356 | treppe | 60 | Zeichen, Bambus, Kreise, Winde, Drachen, Blumen (31) | hidden 6, crane 1, chain 2, seal 2 | schwer | 33 % |
+| 357 | gen-357 | 138 | Drachen, Bambus, Jahreszeiten, Winde, Zeichen, Kreise, Blumen (36) | hidden 13, lock 4, crane 3, chain 5, seal 4 | mittel | 33 % |
+| 358 | gen-358 | 122 | Drachen, Kreise, Winde, Blumen, Zeichen, Bambus, Jahreszeiten (36) | lock 4, coin 2, seal 4 | leicht | 83 % |
+| 359 | gen-359 | 144 | Kreise, Zeichen, Jahreszeiten, Bambus, Drachen, Winde, Blumen (36) | hidden 14, crane 3, chain 6, coin 2, seal 4 | schwer | 17 % |
+| 360 | laterne | 62 | Drachen, Zeichen, Winde, Kreise, Bambus, Blumen (21) | hidden 6, lock 2, crane 1, chain 2, seal 2 | leicht | 93 % |
+| 361 | gen-361 | 134 | Jahreszeiten, Zeichen, Kreise, Bambus, Drachen, Winde, Blumen (36) | lock 4, coin 2, seal 4 | mittel | 63 % |
+| 362 | gen-362 | 136 | Kreise, Zeichen, Winde, Bambus, Drachen, Blumen, Jahreszeiten (36) | coin 2, seal 4 | mittel | 47 % |
+| 363 | gen-363 | 124 | Bambus, Blumen, Zeichen, Kreise, Winde, Jahreszeiten, Drachen (36) | hidden 12, lock 4, crane 3, chain 5, seal 4 | schwer | 20 % |
+| 364 | lotus | 58 | Kreise, Zeichen, Bambus, Drachen (21) | hidden 5, lock 1, crane 1, chain 2, coin 1, seal 1 | leicht | 97 % |
+| 365 | gen-365 | 130 | Kreise, Bambus, Zeichen, Blumen, Drachen, Winde, Jahreszeiten (36) | coin 2, seal 4 | mittel | 53 % |
+| 366 | gen-366 | 128 | Winde, Drachen, Jahreszeiten, Bambus, Zeichen, Kreise, Blumen (36) | hidden 12, crane 3, chain 5, seal 4 | schwer | 17 % |
+| 367 | gen-367 | 142 | Bambus, Kreise, Jahreszeiten, Winde, Drachen, Zeichen, Blumen (36) | hidden 14, lock 4, crane 3, chain 5, seal 4 | mittel | 13 % |
+| 368 | drache | 50 | Winde, Bambus, Zeichen, Blumen, Kreise, Drachen (18) | lock 1, coin 1, seal 1 | leicht | 100 % |
+| 369 | gen-369 | 140 | Kreise, Jahreszeiten, Winde, Bambus, Zeichen, Drachen, Blumen (36) | hidden 14, crane 3, chain 5, coin 2, seal 4 | schwer | 13 % |
+| 370 | gen-370 | 102 | Zeichen, Kreise, Winde, Bambus, Jahreszeiten, Blumen, Drachen (36) | hidden 10, lock 3, crane 2, chain 4, seal 3 | leicht | 70 % |
+| 371 | gen-371 | 124 | Kreise, Zeichen, Bambus, Winde, Drachen, Jahreszeiten, Blumen (36) | lock 4, coin 2, seal 4 | mittel | 47 % |
+| 372 | treppe | 60 | Zeichen, Winde, Bambus, Kreise, Drachen, Blumen, Jahreszeiten (27) | coin 1, seal 2 | mittel | 47 % |
+| 373 | gen-373 | 150 | Jahreszeiten, Kreise, Blumen, Drachen, Zeichen, Winde, Bambus (36) | hidden 15, lock 5, crane 3, chain 6, seal 5 | schwer | 10 % |
+| 374 | gen-374 | 148 | Zeichen, Bambus, Kreise, Drachen, Jahreszeiten, Blumen, Winde (36) | hidden 14, lock 4, crane 3, chain 6, coin 2, seal 4 | leicht | 47 % |
+| 375 | gen-375 | 102 | Bambus, Kreise, Winde, Drachen, Blumen, Zeichen, Jahreszeiten (36) | coin 2, seal 3 | mittel | 67 % |
+| 376 | lotus | 58 | Kreise, Zeichen, Winde, Bambus, Drachen, Jahreszeiten (28) | hidden 5, crane 1, chain 2, seal 1 | schwer | 43 % |
+| 377 | gen-377 | 142 | Bambus, Kreise, Winde, Jahreszeiten, Zeichen, Drachen, Blumen (36) | hidden 14, lock 4, crane 3, chain 5, seal 4 | mittel | 30 % |
+| 378 | gen-378 | 148 | Kreise, Bambus, Zeichen, Jahreszeiten, Drachen, Winde, Blumen (36) | lock 4, coin 2, seal 4 | leicht | 37 % |
+| 379 | gen-379 | 150 | Bambus, Drachen, Zeichen, Kreise, Blumen, Winde, Jahreszeiten (36) | hidden 15, crane 3, chain 6, coin 2, seal 5 | schwer | 40 % |
+| 380 | laterne | 62 | Kreise, Zeichen, Bambus, Drachen, Winde (22) | hidden 6, lock 2, crane 1, chain 2, seal 2 | leicht | 90 % |
+| 381 | gen-381 | 104 | Kreise, Bambus, Drachen, Zeichen, Winde, Jahreszeiten, Blumen (36) | lock 3, coin 2, seal 3 | mittel | 67 % |
+| 382 | gen-382 | 132 | Jahreszeiten, Kreise, Zeichen, Drachen, Bambus, Winde, Blumen (36) | coin 2, seal 4 | mittel | 47 % |
+| 383 | gen-383 | 148 | Zeichen, Bambus, Drachen, Kreise, Winde, Jahreszeiten, Blumen (36) | hidden 14, lock 4, crane 3, chain 6, seal 4 | schwer | 27 % |
+| 384 | lotus | 58 | Kreise, Bambus, Zeichen, Drachen (19) | hidden 5, lock 1, crane 1, chain 2, coin 1, seal 1 | leicht | 90 % |
+| 385 | gen-385 | 144 | Bambus, Zeichen, Kreise, Winde, Drachen, Jahreszeiten, Blumen (36) | coin 2, seal 4 | mittel | 43 % |
+| 386 | gen-386 | 126 | Zeichen, Kreise, Drachen, Bambus, Winde, Jahreszeiten, Blumen (36) | hidden 12, crane 3, chain 5, seal 4 | schwer | 20 % |
+| 387 | gen-387 | 124 | Bambus, Zeichen, Jahreszeiten, Winde, Kreise, Blumen, Drachen (36) | hidden 12, lock 4, crane 3, chain 5, seal 4 | mittel | 27 % |
+| 388 | drache | 50 | Zeichen, Drachen, Winde, Kreise, Blumen, Jahreszeiten, Bambus (17) | lock 1, coin 1, seal 1 | leicht | 97 % |
+| 389 | gen-389 | 146 | Blumen, Bambus, Kreise, Winde, Zeichen, Drachen, Jahreszeiten (36) | hidden 14, crane 3, chain 6, coin 2, seal 4 | schwer | 37 % |
+| 390 | gen-390 | 114 | Zeichen, Bambus, Blumen, Kreise, Drachen, Winde, Jahreszeiten (36) | hidden 11, lock 3, crane 2, chain 4, seal 3 | leicht | 70 % |
+| 391 | gen-391 | 128 | Zeichen, Winde, Kreise, Drachen, Bambus, Jahreszeiten, Blumen (36) | lock 4, coin 2, seal 4 | mittel | 67 % |
+| 392 | treppe | 60 | Drachen, Bambus, Winde, Zeichen, Kreise, Blumen, Jahreszeiten (25) | coin 1, seal 2 | mittel | 70 % |
+| 393 | gen-393 | 138 | Blumen, Winde, Kreise, Zeichen, Bambus, Drachen, Jahreszeiten (36) | hidden 13, lock 4, crane 3, chain 5, seal 4 | schwer | 20 % |
+| 394 | gen-394 | 110 | Zeichen, Bambus, Kreise, Jahreszeiten, Drachen, Winde, Blumen (36) | hidden 11, lock 3, crane 2, chain 4, coin 2, seal 3 | leicht | 57 % |
+| 395 | gen-395 | 102 | Kreise, Bambus, Zeichen, Winde, Drachen, Blumen, Jahreszeiten (36) | coin 2, seal 3 | mittel | 77 % |
+| 396 | drache | 50 | Winde, Zeichen, Drachen, Blumen, Bambus, Kreise (25) | hidden 5, crane 1, chain 2, seal 1 | schwer | 50 % |
+| 397 | gen-397 | 122 | Bambus, Zeichen, Jahreszeiten, Blumen, Winde, Kreise, Drachen (36) | hidden 12, lock 4, crane 3, chain 5, seal 4 | mittel | 70 % |
+| 398 | gen-398 | 140 | Bambus, Kreise, Jahreszeiten, Drachen, Zeichen, Winde, Blumen (36) | lock 4, coin 2, seal 4 | leicht | 63 % |
+| 399 | gen-399 | 136 | Kreise, Winde, Bambus, Drachen, Zeichen, Jahreszeiten, Blumen (36) | hidden 13, crane 3, chain 5, coin 2, seal 4 | schwer | 27 % |
+| 400 | treppe | 60 | Kreise, Drachen, Bambus, Zeichen, Winde (20) | hidden 6, lock 2, crane 1, chain 2, seal 2 | leicht | 80 % |
+| 401 | gen-401 | 144 | Blumen, Bambus, Zeichen, Kreise, Drachen, Winde, Jahreszeiten (36) | lock 4, coin 2, seal 4 | mittel | 13 % |
+| 402 | gen-402 | 134 | Zeichen, Bambus, Kreise, Blumen, Winde, Drachen, Jahreszeiten (36) | coin 2, seal 4 | mittel | 57 % |
+| 403 | gen-403 | 150 | Kreise, Zeichen, Bambus, Drachen, Winde, Jahreszeiten, Blumen (36) | hidden 15, lock 5, crane 3, chain 6, seal 5 | schwer | 17 % |
+| 404 | lotus | 58 | Zeichen, Kreise, Drachen, Bambus, Winde (20) | hidden 5, lock 1, crane 1, chain 2, coin 1, seal 1 | leicht | 93 % |
+| 405 | gen-405 | 120 | Bambus, Drachen, Kreise, Winde, Zeichen, Jahreszeiten, Blumen (36) | coin 2, seal 4 | mittel | 47 % |
+| 406 | gen-406 | 126 | Kreise, Zeichen, Bambus, Drachen, Winde, Jahreszeiten, Blumen (36) | hidden 12, crane 3, chain 5, seal 4 | schwer | 20 % |
+| 407 | gen-407 | 128 | Blumen, Kreise, Winde, Bambus, Zeichen, Drachen, Jahreszeiten (36) | hidden 12, lock 4, crane 3, chain 5, seal 4 | mittel | 37 % |
+| 408 | treppe | 60 | Bambus, Zeichen, Kreise, Drachen, Jahreszeiten, Winde, Blumen (20) | lock 2, coin 1, seal 2 | leicht | 97 % |
+| 409 | gen-409 | 132 | Bambus, Zeichen, Kreise, Jahreszeiten, Drachen, Blumen, Winde (36) | hidden 13, crane 3, chain 5, coin 2, seal 4 | schwer | 13 % |
+| 410 | gen-410 | 102 | Drachen, Kreise, Blumen, Bambus, Zeichen, Winde, Jahreszeiten (36) | hidden 10, lock 3, crane 2, chain 4, seal 3 | leicht | 60 % |
+| 411 | gen-411 | 136 | Bambus, Drachen, Kreise, Zeichen, Winde, Blumen, Jahreszeiten (36) | lock 4, coin 2, seal 4 | mittel | 53 % |
+| 412 | tuerme | 48 | Zeichen, Drachen, Kreise, Bambus, Winde, Blumen (20) | seal 1 | mittel | 57 % |
+| 413 | gen-413 | 144 | Zeichen, Drachen, Kreise, Bambus, Winde, Blumen, Jahreszeiten (36) | hidden 14, lock 4, crane 3, chain 6, seal 4 | schwer | 17 % |
+| 414 | gen-414 | 146 | Zeichen, Kreise, Drachen, Winde, Bambus, Blumen, Jahreszeiten (36) | hidden 14, lock 4, crane 3, chain 6, coin 2, seal 4 | leicht | 33 % |
+| 415 | gen-415 | 148 | Bambus, Kreise, Winde, Zeichen, Blumen, Drachen, Jahreszeiten (36) | coin 2, seal 4 | mittel | 33 % |
+| 416 | laterne | 62 | Kreise, Jahreszeiten, Bambus, Zeichen, Winde, Drachen, Blumen (31) | hidden 6, crane 1, chain 2, seal 2 | schwer | 40 % |
+| 417 | gen-417 | 126 | Zeichen, Kreise, Bambus, Jahreszeiten, Winde, Drachen, Blumen (36) | hidden 12, lock 4, crane 3, chain 5, seal 4 | mittel | 27 % |
+| 418 | gen-418 | 130 | Zeichen, Bambus, Jahreszeiten, Kreise, Winde, Drachen, Blumen (36) | lock 4, coin 2, seal 4 | leicht | 77 % |
+| 419 | gen-419 | 126 | Bambus, Zeichen, Drachen, Winde, Kreise, Blumen, Jahreszeiten (36) | hidden 12, crane 3, chain 5, coin 2, seal 4 | schwer | 30 % |
+| 420 | lotus | 58 | Bambus, Zeichen, Kreise, Winde, Drachen, Blumen (19) | hidden 5, lock 1, crane 1, chain 2, seal 1 | leicht | 93 % |
+| 421 | gen-421 | 116 | Kreise, Drachen, Blumen, Winde, Bambus, Zeichen, Jahreszeiten (36) | lock 3, coin 2, seal 3 | mittel | 47 % |
+| 422 | gen-422 | 146 | Drachen, Bambus, Zeichen, Kreise, Winde, Blumen, Jahreszeiten (36) | coin 2, seal 4 | mittel | 50 % |
+| 423 | gen-423 | 124 | Bambus, Zeichen, Kreise, Drachen, Winde, Blumen, Jahreszeiten (36) | hidden 12, lock 4, crane 3, chain 5, seal 4 | schwer | 40 % |
+| 424 | treppe | 60 | Drachen, Zeichen, Kreise, Bambus, Blumen, Jahreszeiten, Winde (21) | hidden 6, lock 2, crane 1, chain 2, coin 1, seal 2 | leicht | 83 % |
+| 425 | gen-425 | 128 | Winde, Kreise, Zeichen, Bambus, Jahreszeiten, Blumen, Drachen (36) | coin 2, seal 4 | mittel | 63 % |
+| 426 | gen-426 | 146 | Bambus, Zeichen, Winde, Kreise, Drachen, Blumen, Jahreszeiten (36) | hidden 14, crane 3, chain 6, seal 4 | schwer | 17 % |
+| 427 | gen-427 | 126 | Bambus, Winde, Zeichen, Drachen, Kreise, Blumen, Jahreszeiten (36) | hidden 12, lock 4, crane 3, chain 5, seal 4 | mittel | 17 % |
+| 428 | tuerme | 48 | Winde, Zeichen, Kreise, Bambus, Blumen, Drachen (16) | lock 1, seal 1 | leicht | 100 % |
+| 429 | gen-429 | 146 | Bambus, Zeichen, Kreise, Blumen, Winde, Drachen, Jahreszeiten (36) | hidden 14, crane 3, chain 6, coin 2, seal 4 | schwer | 13 % |
+| 430 | gen-430 | 122 | Drachen, Kreise, Bambus, Zeichen, Winde, Jahreszeiten, Blumen (36) | hidden 12, lock 4, crane 3, chain 5, seal 4 | leicht | 50 % |
+| 431 | gen-431 | 122 | Zeichen, Kreise, Blumen, Jahreszeiten, Bambus, Winde, Drachen (36) | lock 4, coin 2, seal 4 | mittel | 50 % |
+| 432 | drache | 50 | Bambus, Zeichen, Kreise, Winde, Drachen, Jahreszeiten (22) | coin 1, seal 1 | mittel | 73 % |
+| 433 | gen-433 | 126 | Drachen, Blumen, Zeichen, Kreise, Jahreszeiten, Winde, Bambus (36) | hidden 12, lock 4, crane 3, chain 5, seal 4 | schwer | 13 % |
+| 434 | gen-434 | 108 | Kreise, Bambus, Zeichen, Winde, Drachen, Blumen, Jahreszeiten (36) | hidden 10, lock 3, crane 2, chain 4, coin 2, seal 3 | leicht | 83 % |
+| 435 | gen-435 | 116 | Kreise, Zeichen, Winde, Bambus, Drachen, Jahreszeiten, Blumen (36) | coin 2, seal 3 | mittel | 53 % |
+| 436 | lotus | 58 | Bambus, Kreise, Drachen, Zeichen, Winde, Jahreszeiten, Blumen (28) | hidden 5, crane 1, chain 2, seal 1 | schwer | 30 % |
+| 437 | gen-437 | 110 | Bambus, Winde, Zeichen, Kreise, Drachen, Blumen, Jahreszeiten (36) | hidden 11, lock 3, crane 2, chain 4, seal 3 | mittel | 47 % |
+| 438 | gen-438 | 128 | Winde, Zeichen, Bambus, Kreise, Drachen, Blumen, Jahreszeiten (36) | lock 4, coin 2, seal 4 | leicht | 77 % |
+| 439 | gen-439 | 132 | Drachen, Zeichen, Bambus, Jahreszeiten, Kreise, Winde, Blumen (36) | hidden 13, crane 3, chain 5, coin 2, seal 4 | schwer | 23 % |
+| 440 | lotus | 58 | Bambus, Kreise, Zeichen, Drachen, Winde (20) | hidden 5, lock 1, crane 1, chain 2, seal 1 | leicht | 93 % |
+| 441 | gen-441 | 142 | Zeichen, Kreise, Winde, Bambus, Jahreszeiten, Drachen, Blumen (36) | lock 4, coin 2, seal 4 | mittel | 40 % |
+| 442 | gen-442 | 116 | Drachen, Bambus, Zeichen, Blumen, Kreise, Winde, Jahreszeiten (36) | coin 2, seal 3 | mittel | 50 % |
+| 443 | gen-443 | 126 | Bambus, Winde, Zeichen, Kreise, Drachen, Blumen, Jahreszeiten (36) | hidden 12, lock 4, crane 3, chain 5, seal 4 | schwer | 43 % |
+| 444 | pagode | 70 | Zeichen, Bambus, Kreise, Jahreszeiten, Winde, Drachen, Blumen (26) | hidden 7, lock 2, crane 1, chain 2, coin 1, seal 2 | leicht | 87 % |
+| 445 | gen-445 | 98 | Kreise, Jahreszeiten, Bambus, Winde, Zeichen, Drachen, Blumen (36) | coin 1, seal 3 | mittel | 57 % |
+| 446 | gen-446 | 128 | Kreise, Zeichen, Drachen, Winde, Bambus, Blumen, Jahreszeiten (36) | hidden 12, crane 3, chain 5, seal 4 | schwer | 7 % |
+| 447 | gen-447 | 128 | Bambus, Drachen, Zeichen, Kreise, Blumen, Jahreszeiten, Winde (36) | hidden 12, lock 4, crane 3, chain 5, seal 4 | mittel | 17 % |
+| 448 | laterne | 62 | Zeichen, Kreise, Drachen, Bambus, Jahreszeiten, Winde, Blumen (21) | lock 2, coin 1, seal 2 | leicht | 100 % |
+| 449 | gen-449 | 132 | Zeichen, Bambus, Drachen, Jahreszeiten, Kreise, Winde, Blumen (36) | hidden 13, crane 3, chain 5, coin 2, seal 4 | schwer | 13 % |
+| 450 | gen-450 | 126 | Kreise, Bambus, Zeichen, Winde, Blumen, Drachen, Jahreszeiten (36) | hidden 12, lock 4, crane 3, chain 5, seal 4 | leicht | 27 % |
+| 451 | gen-451 | 128 | Zeichen, Kreise, Bambus, Drachen, Winde, Blumen, Jahreszeiten (36) | lock 4, coin 2, seal 4 | mittel | 60 % |
+| 452 | drache | 50 | Zeichen, Kreise, Bambus, Drachen, Jahreszeiten, Winde (21) | coin 1, seal 1 | mittel | 83 % |
+| 453 | gen-453 | 116 | Jahreszeiten, Zeichen, Bambus, Kreise, Drachen, Winde, Blumen (36) | hidden 11, lock 3, crane 2, chain 4, seal 3 | schwer | 20 % |
+| 454 | gen-454 | 88 | Winde, Zeichen, Kreise, Jahreszeiten, Bambus, Drachen, Blumen (31) | hidden 8, lock 2, crane 2, chain 3, coin 1, seal 2 | leicht | 70 % |
+| 455 | gen-455 | 120 | Kreise, Bambus, Zeichen, Drachen, Jahreszeiten, Winde, Blumen (36) | coin 2, seal 4 | mittel | 53 % |
+| 456 | laterne | 62 | Kreise, Bambus, Winde, Jahreszeiten, Zeichen, Drachen, Blumen (32) | hidden 6, crane 1, chain 2, seal 2 | schwer | 33 % |
+| 457 | gen-457 | 144 | Kreise, Zeichen, Bambus, Winde, Blumen, Drachen, Jahreszeiten (36) | hidden 14, lock 4, crane 3, chain 6, seal 4 | mittel | 13 % |
+| 458 | gen-458 | 84 | Bambus, Kreise, Drachen, Zeichen, Winde, Jahreszeiten (29) | lock 2, coin 1, seal 2 | leicht | 80 % |
+| 459 | gen-459 | 148 | Bambus, Kreise, Winde, Zeichen, Drachen, Blumen, Jahreszeiten (36) | hidden 14, crane 3, chain 6, coin 2, seal 4 | schwer | 17 % |
+| 460 | drache | 50 | Zeichen, Drachen, Bambus, Blumen, Kreise, Winde (19) | hidden 5, lock 1, crane 1, chain 2, seal 1 | leicht | 93 % |
+| 461 | gen-461 | 146 | Kreise, Bambus, Drachen, Zeichen, Winde, Jahreszeiten, Blumen (36) | lock 4, coin 2, seal 4 | mittel | 47 % |
+| 462 | gen-462 | 146 | Kreise, Bambus, Zeichen, Blumen, Drachen, Winde, Jahreszeiten (36) | coin 2, seal 4 | mittel | 37 % |
+| 463 | gen-463 | 150 | Kreise, Bambus, Zeichen, Winde, Drachen, Blumen, Jahreszeiten (36) | hidden 15, lock 5, crane 3, chain 6, seal 5 | schwer | 13 % |
+| 464 | laterne | 62 | Kreise, Winde, Bambus, Zeichen, Drachen, Jahreszeiten (22) | hidden 6, lock 2, crane 1, chain 2, coin 1, seal 2 | leicht | 90 % |
+| 465 | gen-465 | 142 | Bambus, Zeichen, Kreise, Winde, Drachen, Blumen, Jahreszeiten (36) | coin 2, seal 4 | mittel | 40 % |
+| 466 | gen-466 | 132 | Zeichen, Drachen, Winde, Kreise, Bambus, Blumen, Jahreszeiten (36) | hidden 13, crane 3, chain 5, seal 4 | schwer | 17 % |
+| 467 | gen-467 | 128 | Kreise, Zeichen, Bambus, Winde, Jahreszeiten, Blumen, Drachen (36) | hidden 12, lock 4, crane 3, chain 5, seal 4 | mittel | 20 % |
+| 468 | drache | 50 | Kreise, Bambus, Drachen, Zeichen, Blumen, Jahreszeiten, Winde (18) | lock 1, coin 1, seal 1 | leicht | 97 % |
+| 469 | gen-469 | 118 | Zeichen, Drachen, Bambus, Kreise, Winde, Jahreszeiten, Blumen (36) | hidden 11, crane 2, chain 4, coin 2, seal 3 | schwer | 17 % |
+| 470 | gen-470 | 96 | Winde, Bambus, Zeichen, Kreise, Drachen, Blumen, Jahreszeiten (33) | hidden 9, lock 3, crane 2, chain 4, seal 3 | leicht | 63 % |
+| 471 | gen-471 | 136 | Kreise, Zeichen, Drachen, Bambus, Winde, Blumen, Jahreszeiten (36) | lock 4, coin 2, seal 4 | mittel | 33 % |
+| 472 | treppe | 60 | Drachen, Bambus, Blumen, Winde, Kreise, Zeichen, Jahreszeiten (26) | coin 1, seal 2 | mittel | 57 % |
+| 473 | gen-473 | 140 | Drachen, Bambus, Winde, Kreise, Zeichen, Blumen, Jahreszeiten (36) | hidden 14, lock 4, crane 3, chain 5, seal 4 | schwer | 17 % |
+| 474 | gen-474 | 104 | Zeichen, Kreise, Bambus, Winde, Drachen, Jahreszeiten, Blumen (36) | hidden 10, lock 3, crane 2, chain 4, coin 2, seal 3 | leicht | 93 % |
+| 475 | gen-475 | 130 | Winde, Zeichen, Bambus, Drachen, Jahreszeiten, Kreise, Blumen (36) | coin 2, seal 4 | mittel | 67 % |
+| 476 | laterne | 62 | Zeichen, Bambus, Kreise, Blumen, Drachen, Winde, Jahreszeiten (32) | hidden 6, crane 1, chain 2, seal 2 | schwer | 47 % |
+| 477 | gen-477 | 130 | Bambus, Drachen, Zeichen, Kreise, Winde, Jahreszeiten, Blumen (36) | hidden 13, lock 4, crane 3, chain 5, seal 4 | mittel | 30 % |
+| 478 | gen-478 | 142 | Kreise, Zeichen, Winde, Blumen, Bambus, Drachen, Jahreszeiten (36) | lock 4, coin 2, seal 4 | leicht | 33 % |
+| 479 | gen-479 | 148 | Jahreszeiten, Winde, Kreise, Bambus, Zeichen, Blumen, Drachen (36) | hidden 14, crane 3, chain 6, coin 2, seal 4 | schwer | 20 % |
+| 480 | laterne | 62 | Bambus, Kreise, Drachen, Winde, Zeichen (23) | hidden 6, lock 2, crane 1, chain 2, seal 2 | leicht | 90 % |
+| 481 | gen-481 | 140 | Zeichen, Bambus, Kreise, Winde, Drachen, Blumen, Jahreszeiten (36) | lock 4, coin 2, seal 4 | mittel | 20 % |
+| 482 | gen-482 | 128 | Bambus, Drachen, Zeichen, Kreise, Winde, Jahreszeiten, Blumen (36) | coin 2, seal 4 | mittel | 57 % |
+| 483 | gen-483 | 150 | Bambus, Zeichen, Kreise, Winde, Drachen, Blumen, Jahreszeiten (36) | hidden 15, lock 5, crane 3, chain 6, seal 5 | schwer | 10 % |
+| 484 | tuerme | 48 | Zeichen, Winde, Bambus, Drachen, Kreise, Blumen (17) | hidden 4, lock 1, crane 1, chain 2, seal 1 | leicht | 90 % |
+| 485 | gen-485 | 150 | Zeichen, Kreise, Winde, Drachen, Bambus, Jahreszeiten, Blumen (36) | coin 2, seal 5 | mittel | 37 % |
+| 486 | gen-486 | 136 | Winde, Zeichen, Kreise, Blumen, Drachen, Jahreszeiten, Bambus (36) | hidden 13, crane 3, chain 5, seal 4 | schwer | 10 % |
+| 487 | gen-487 | 130 | Zeichen, Bambus, Winde, Kreise, Drachen, Blumen, Jahreszeiten (36) | hidden 13, lock 4, crane 3, chain 5, seal 4 | mittel | 53 % |
+| 488 | pagode | 70 | Zeichen, Bambus, Jahreszeiten, Drachen, Winde, Blumen, Kreise (25) | lock 2, coin 1, seal 2 | leicht | 80 % |
+| 489 | gen-489 | 142 | Kreise, Bambus, Zeichen, Winde, Drachen, Jahreszeiten, Blumen (36) | hidden 14, crane 3, chain 5, coin 2, seal 4 | schwer | 23 % |
+| 490 | gen-490 | 122 | Zeichen, Bambus, Winde, Kreise, Jahreszeiten, Drachen, Blumen (36) | hidden 12, lock 4, crane 3, chain 5, seal 4 | leicht | 30 % |
+| 491 | gen-491 | 142 | Winde, Zeichen, Kreise, Bambus, Blumen, Jahreszeiten, Drachen (36) | lock 4, coin 2, seal 4 | mittel | 20 % |
+| 492 | treppe | 60 | Winde, Kreise, Zeichen, Drachen, Bambus, Blumen, Jahreszeiten (25) | coin 1, seal 2 | mittel | 77 % |
+| 493 | gen-493 | 150 | Winde, Kreise, Zeichen, Bambus, Drachen, Blumen, Jahreszeiten (36) | hidden 15, lock 5, crane 3, chain 6, seal 5 | schwer | 13 % |
+| 494 | gen-494 | 148 | Bambus, Kreise, Zeichen, Drachen, Blumen, Winde, Jahreszeiten (36) | hidden 14, lock 4, crane 3, chain 6, coin 2, seal 4 | leicht | 43 % |
+| 495 | gen-495 | 148 | Drachen, Bambus, Zeichen, Kreise, Winde, Blumen, Jahreszeiten (36) | coin 2, seal 4 | mittel | 47 % |
+| 496 | tuerme | 48 | Kreise, Zeichen, Winde, Bambus, Drachen (23) | hidden 4, crane 1, chain 2, seal 1 | schwer | 37 % |
+| 497 | gen-497 | 118 | Kreise, Bambus, Winde, Zeichen, Drachen, Jahreszeiten, Blumen (36) | hidden 11, lock 3, crane 2, chain 4, seal 3 | mittel | 37 % |
+| 498 | gen-498 | 90 | Bambus, Winde, Kreise, Blumen, Jahreszeiten, Drachen, Zeichen (32) | lock 3, coin 1, seal 3 | leicht | 90 % |
+| 499 | gen-499 | 128 | Bambus, Winde, Kreise, Drachen, Zeichen, Jahreszeiten, Blumen (36) | hidden 12, crane 3, chain 5, coin 2, seal 4 | schwer | 20 % |
+| 500 | tuerme | 48 | Bambus, Zeichen, Kreise, Winde, Drachen (16) | hidden 4, lock 1, crane 1, chain 2, seal 1 | leicht | 93 % |
 
 ## Winterfest 2026
 
