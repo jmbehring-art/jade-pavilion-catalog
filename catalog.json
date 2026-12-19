@@ -1,11 +1,12 @@
 {
- "version": 1,
+ "version": 2,
  "packs": [
   {
    "id": "main",
    "title": "Der Weg durch den Garten",
    "file": "levels/main.json",
-   "kind": "main"
+   "kind": "main",
+   "minApp": "0.3.0"
   },
   {
    "id": "winterfest-2026",
@@ -14,7 +15,8 @@
    "file": "levels/winterfest-2026.json",
    "kind": "event",
    "from": "2026-12-20",
-   "to": "2027-01-06"
+   "to": "2027-01-06",
+   "minApp": "0.3.0"
   }
  ]
 }
