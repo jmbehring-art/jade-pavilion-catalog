@@ -4,24 +4,22 @@
   "name": "Winterfest 1",
   "layout": "stern",
   "faces": [
-   "seasons",
-   "dots-8",
-   "dots-1",
-   "chars-2",
-   "chars-8",
-   "bamboo-1",
-   "dots-2",
-   "winds-4",
    "chars-5",
-   "bamboo-2",
-   "dots-3",
+   "bamboo-1",
+   "dots-6",
    "winds-2",
-   "dots-9",
-   "winds-3",
+   "dots-1",
+   "seasons",
    "chars-7",
-   "chars-1",
-   "bamboo-9",
-   "winds-1"
+   "chars-4",
+   "winds-3",
+   "winds-4",
+   "dots-2",
+   "dots-4",
+   "chars-6",
+   "bamboo-8",
+   "bamboo-6",
+   "chars-1"
   ],
   "specials": {
    "ice": 2,
@@ -32,11 +30,11 @@
    "chain": 1,
    "seal": 1
   },
-  "seed": 525909071,
+  "seed": 644630111,
   "open": 4,
-  "spread": 0.9,
+  "spread": 0.8,
   "difficulty": "schwer",
-  "winRate": 0.83,
+  "winRate": 0.33,
   "tiles": 46
  },
  {
@@ -44,7 +42,6 @@
   "name": "Winterfest 2",
   "layout": "tanne",
   "faces": [
-   "seasons",
    "bamboo-9",
    "chars-9",
    "bamboo-1",
@@ -52,7 +49,8 @@
    "bamboo-5",
    "dots-5",
    "winds-3",
-   "chars-8"
+   "chars-8",
+   "chars-3"
   ],
   "specials": {
    "lock": 1,
@@ -60,7 +58,7 @@
    "seal": 1,
    "ice": 2
   },
-  "seed": 704920498,
+  "seed": 498522823,
   "open": 2,
   "spread": 0.3,
   "difficulty": "leicht",
@@ -72,19 +70,20 @@
   "name": "Winterfest 3",
   "layout": "schneeflocke",
   "faces": [
-   "seasons",
-   "dots-1",
-   "chars-2",
-   "bamboo-2",
-   "dots-2",
-   "dots-8",
-   "chars-7",
-   "winds-4",
-   "dots-7",
    "dots-3",
    "bamboo-4",
+   "dots-7",
+   "dots-2",
+   "bamboo-8",
+   "chars-7",
    "chars-5",
-   "bamboo-9"
+   "chars-2",
+   "winds-1",
+   "winds-4",
+   "chars-8",
+   "bamboo-6",
+   "bamboo-7",
+   "chars-3"
   ],
   "specials": {
    "ice": 2,
@@ -92,11 +91,11 @@
    "coin": 1,
    "seal": 1
   },
-  "seed": 790997574,
+  "seed": 929157015,
   "open": 3,
-  "spread": 0.55,
+  "spread": 0.6000000000000001,
   "difficulty": "mittel",
-  "winRate": 0.9,
+  "winRate": 0.97,
   "tiles": 54
  },
  {
@@ -104,23 +103,24 @@
   "name": "Winterfest 4",
   "layout": "stern",
   "faces": [
-   "seasons",
-   "winds-2",
-   "dots-4",
-   "dots-8",
-   "chars-5",
-   "bamboo-3",
-   "bamboo-7",
-   "bamboo-8",
-   "dots-9",
-   "dots-2",
-   "chars-8",
-   "winds-3",
-   "dots-6",
-   "bamboo-4",
-   "dots-5",
+   "winds-1",
+   "dots-7",
+   "winds-4",
+   "dots-3",
+   "bamboo-2",
    "bamboo-5",
-   "dots-3"
+   "bamboo-6",
+   "chars-6",
+   "bamboo-3",
+   "dots-4",
+   "winds-3",
+   "dots-5",
+   "bamboo-1",
+   "chars-1",
+   "bamboo-8",
+   "dots-8",
+   "chars-2",
+   "chars-5"
   ],
   "specials": {
    "ice": 3,
@@ -131,7 +131,7 @@
    "chain": 1,
    "seal": 1
   },
-  "seed": 116227494,
+  "seed": 30043629,
   "open": 4,
   "spread": 0.8500000000000001,
   "difficulty": "schwer",
@@ -143,20 +143,21 @@
   "name": "Winterfest 5",
   "layout": "tanne",
   "faces": [
-   "seasons",
-   "bamboo-9",
-   "bamboo-5",
    "dots-1",
-   "winds-4",
-   "chars-5",
-   "dots-2",
-   "bamboo-8",
-   "chars-9",
+   "bamboo-2",
    "chars-2",
-   "bamboo-7",
+   "winds-2",
+   "chars-7",
+   "bamboo-4",
+   "seasons",
    "chars-4",
-   "dots-8",
-   "bamboo-3"
+   "chars-8",
+   "winds-1",
+   "dots-5",
+   "bamboo-9",
+   "chars-6",
+   "dots-2",
+   "dots-4"
   ],
   "specials": {
    "hidden": 5,
@@ -167,11 +168,11 @@
    "seal": 1,
    "ice": 3
   },
-  "seed": 220537811,
+  "seed": 2206132,
   "open": 3,
   "spread": 0.65,
   "difficulty": "mittel",
-  "winRate": 0.8,
+  "winRate": 0.87,
   "tiles": 56
  },
  {
@@ -179,7 +180,6 @@
   "name": "Winterfest 6",
   "layout": "schneeflocke",
   "faces": [
-   "seasons",
    "chars-7",
    "dots-6",
    "dots-5",
@@ -187,14 +187,15 @@
    "dots-8",
    "bamboo-1",
    "winds-4",
-   "chars-6"
+   "chars-6",
+   "dots-4"
   ],
   "specials": {
    "ice": 3,
    "coin": 1,
    "seal": 1
   },
-  "seed": 568189573,
+  "seed": 992751028,
   "open": 2,
   "spread": 0.3,
   "difficulty": "leicht",
@@ -206,24 +207,24 @@
   "name": "Winterfest 7",
   "layout": "stern",
   "faces": [
-   "seasons",
    "chars-4",
-   "bamboo-2",
-   "bamboo-8",
-   "dots-6",
-   "bamboo-1",
-   "chars-2",
-   "dots-4",
-   "dots-7",
-   "bamboo-6",
-   "dots-3",
-   "chars-3",
+   "chars-7",
+   "chars-6",
+   "dots-9",
+   "dots-2",
+   "chars-8",
+   "bamboo-3",
+   "bamboo-5",
    "bamboo-7",
+   "dots-5",
+   "chars-3",
+   "dots-6",
+   "winds-3",
+   "dots-3",
    "dots-1",
-   "winds-4",
-   "chars-1",
+   "bamboo-4",
    "chars-9",
-   "chars-7"
+   "dots-8"
   ],
   "specials": {
    "ice": 4,
@@ -233,11 +234,11 @@
    "chain": 1,
    "seal": 1
   },
-  "seed": 892210978,
+  "seed": 162057668,
   "open": 4,
   "spread": 0.8,
   "difficulty": "schwer",
-  "winRate": 0.8,
+  "winRate": 0.73,
   "tiles": 46
  },
  {
@@ -245,13 +246,13 @@
   "name": "Winterfest 8",
   "layout": "tanne",
   "faces": [
-   "seasons",
    "chars-9",
    "bamboo-4",
    "bamboo-1",
    "dots-9",
    "chars-1",
-   "winds-1"
+   "winds-1",
+   "dots-3"
   ],
   "specials": {
    "hidden": 5,
@@ -262,7 +263,7 @@
    "seal": 1,
    "ice": 4
   },
-  "seed": 778928237,
+  "seed": 959347500,
   "open": 2,
   "spread": 0.3,
   "difficulty": "leicht",
@@ -274,18 +275,20 @@
   "name": "Winterfest 9",
   "layout": "schneeflocke",
   "faces": [
-   "seasons",
-   "dots-2",
-   "dots-8",
-   "chars-9",
-   "bamboo-5",
-   "dots-9",
-   "dots-7",
+   "dots-1",
+   "bamboo-7",
+   "bamboo-9",
+   "bamboo-8",
    "chars-4",
+   "dots-2",
+   "dots-6",
+   "bamboo-1",
+   "bamboo-4",
    "winds-1",
-   "chars-6",
-   "chars-3",
-   "winds-4"
+   "chars-7",
+   "chars-2",
+   "chars-5",
+   "dots-3"
   ],
   "specials": {
    "lock": 1,
@@ -293,11 +296,11 @@
    "seal": 1,
    "ice": 4
   },
-  "seed": 959420363,
+  "seed": 287258950,
   "open": 3,
-  "spread": 0.6000000000000001,
+  "spread": 0.65,
   "difficulty": "mittel",
-  "winRate": 0.57,
+  "winRate": 0.9,
   "tiles": 54
  },
  {
@@ -305,18 +308,18 @@
   "name": "Winterfest 10",
   "layout": "stern",
   "faces": [
-   "seasons",
-   "dots-2",
-   "chars-8",
-   "dots-3",
-   "chars-3",
+   "chars-9",
    "bamboo-3",
-   "dots-9",
-   "bamboo-5",
-   "chars-4",
+   "chars-3",
+   "dots-4",
+   "dots-3",
+   "dots-2",
+   "winds-2",
+   "dots-8",
+   "dots-5",
+   "chars-5",
    "bamboo-9",
-   "winds-3",
-   "dots-7"
+   "chars-8"
   ],
   "specials": {
    "ice": 5,
@@ -326,11 +329,11 @@
    "chain": 1,
    "seal": 1
   },
-  "seed": 397280778,
+  "seed": 157501848,
   "open": 3,
-  "spread": 0.65,
+  "spread": 0.55,
   "difficulty": "mittel",
-  "winRate": 0.93,
+  "winRate": 0.9,
   "tiles": 46
  },
  {
@@ -338,26 +341,25 @@
   "name": "Winterfest 11",
   "layout": "tanne",
   "faces": [
-   "seasons",
    "bamboo-4",
+   "winds-4",
+   "dots-9",
+   "chars-8",
    "dots-8",
-   "chars-5",
-   "winds-3",
-   "dots-2",
-   "dots-5",
    "chars-1",
    "bamboo-9",
    "dots-7",
-   "chars-9",
-   "dots-6",
-   "chars-6",
+   "bamboo-1",
    "winds-1",
    "bamboo-3",
-   "chars-2",
-   "dots-1",
-   "dots-4",
+   "winds-3",
+   "bamboo-5",
+   "dots-6",
+   "dots-5",
+   "chars-5",
    "bamboo-7",
-   "bamboo-8"
+   "chars-6",
+   "dots-4"
   ],
   "specials": {
    "ice": 5,
@@ -368,11 +370,11 @@
    "chain": 2,
    "seal": 1
   },
-  "seed": 811547867,
+  "seed": 447893945,
   "open": 4,
-  "spread": 0.8500000000000001,
+  "spread": 0.8,
   "difficulty": "schwer",
-  "winRate": 0.27,
+  "winRate": 0.53,
   "tiles": 56
  },
  {
@@ -380,12 +382,12 @@
   "name": "Winterfest 12",
   "layout": "schneeflocke",
   "faces": [
-   "seasons",
    "bamboo-7",
    "dots-3",
    "bamboo-5",
    "winds-3",
-   "dots-8"
+   "dots-8",
+   "bamboo-4"
   ],
   "specials": {
    "lock": 1,
@@ -393,7 +395,7 @@
    "seal": 1,
    "ice": 5
   },
-  "seed": 741062217,
+  "seed": 110572994,
   "open": 2,
   "spread": 0.3,
   "difficulty": "leicht",
