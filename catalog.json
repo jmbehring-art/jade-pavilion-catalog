@@ -1,5 +1,5 @@
 {
- "version": 12,
+ "version": 14,
  "packs": [
   {
    "id": "main",
@@ -19,6 +19,22 @@
    "minApp": "0.3.0",
    "skin": {
     "id": "winterfest",
+    "count": 28,
+    "cover": 2
+   }
+  },
+  {
+   "id": "neujahr-2027",
+   "title": "Chinesisches Neujahr",
+   "text": "Das Jahr der Ziege beginnt.",
+   "file": "levels/neujahr-2027.json",
+   "kind": "event",
+   "from": "2027-02-05",
+   "to": "2027-02-21",
+   "minApp": "0.3.0",
+   "skin": {
+    "cover": 1,
+    "id": "neujahr",
     "count": 28
    }
   }
